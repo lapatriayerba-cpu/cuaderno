@@ -70,13 +70,13 @@ test('text corta en palabra y agrega puntos suspensivos', () => {
   assert.ok(t.length <= 30 && t.endsWith('…'));
 });
 
-test('run genera 5 recetas y noticias variadas, y mantiene las recetas dentro del período', async () => {
+test('run genera 5 recetas y noticias variadas, y mantiene las recetas durante el mismo día', async () => {
   const dir = await tmp();
   const res = await run({ fetchImpl: makeFetch(scenario()), now: NOW, dir, log: quiet });
   assert.deepEqual(res, { recipes: true, news: true });
   const rec = JSON.parse(await fs.readFile(path.join(dir, 'public/data/recipes.json'), 'utf8'));
   assert.equal(rec.items.length, 5);
-  assert.equal(rec.period, Math.floor(dayNumber(NOW) / 4));
+  assert.equal(rec.period, dayNumber(NOW));
   for (const r of rec.items) {
     assert.ok(r.titulo && r.url.startsWith('https://') && r.ingredientes.length >= 3 && r.fuente);
   }
@@ -91,16 +91,16 @@ test('run genera 5 recetas y noticias variadas, y mantiene las recetas dentro de
   assert.ok(new Set(news.items.slice(0, 6).map(n => n.fuente + n.tema)).size >= 5, 'la primera página mezcla fuentes');
   assert.ok(news.items.some(n => n.fuente === 'Wikipedia'));
 
-  // dos días después, mismo período: no cambia
+  // unas horas después, mismo día: no cambia
   const before = await fs.readFile(path.join(dir, 'public/data/recipes.json'), 'utf8');
-  await run({ fetchImpl: makeFetch(scenario()), now: NOW + 864e5, dir, log: quiet });
+  await run({ fetchImpl: makeFetch(scenario()), now: NOW + 3 * 3600e3, dir, log: quiet });
   assert.equal(await fs.readFile(path.join(dir, 'public/data/recipes.json'), 'utf8'), before);
-  // cuatro días después: período nuevo, otras recetas, sin repetir las anteriores
-  await run({ fetchImpl: makeFetch(scenario()), now: NOW + 4 * 864e5, dir, log: quiet });
+  // al día siguiente: recetas nuevas, sin repetir las anteriores
+  await run({ fetchImpl: makeFetch(scenario()), now: NOW + 864e5, dir, log: quiet });
   const next = JSON.parse(await fs.readFile(path.join(dir, 'public/data/recipes.json'), 'utf8'));
   assert.equal(next.period, rec.period + 1);
   const first = new Set(rec.items.map(r => r.url));
-  assert.ok(next.items.every(r => !first.has(r.url)), 'no repite recetas del período anterior');
+  assert.ok(next.items.every(r => !first.has(r.url)), 'no repite recetas del día anterior');
   assert.equal(next.history.length, 10);
 });
 
@@ -112,9 +112,13 @@ test('una fuente caída no rompe nada y si cae todo se dejan los archivos como e
   const res = await run({ fetchImpl: makeFetch(routes), now: NOW, dir, log: quiet });
   assert.deepEqual(res, { recipes: true, news: true });
   const before = await fs.readFile(path.join(dir, 'public/data/news.json'), 'utf8');
+  // al día siguiente con todas las webs caídas: las noticias quedan como estaban y las recetas rotan con lo ya guardado
   const res2 = await run({ fetchImpl: makeFetch({}), now: NOW + 864e5, dir, log: quiet });
-  assert.deepEqual(res2, { recipes: false, news: false });
+  assert.deepEqual(res2, { recipes: true, news: false });
   assert.equal(await fs.readFile(path.join(dir, 'public/data/news.json'), 'utf8'), before);
+  // y el mismo día, con todo caído, no se toca nada
+  const res3 = await run({ fetchImpl: makeFetch({}), now: NOW + 864e5 + 3600e3, dir, log: quiet });
+  assert.deepEqual(res3, { recipes: false, news: false });
 });
 
 test('el filtro de BBC Mundo saca política y tragedias', async () => {
