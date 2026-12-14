@@ -1,0 +1,2 @@
+Esta carpeta la usa el flujo diario para guardar las recetas ya leidas (recipe-pool.json).
+No hace falta tocar nada.
