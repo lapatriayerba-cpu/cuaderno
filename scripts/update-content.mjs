@@ -1,5 +1,5 @@
 // Trae recetas y noticias de fuentes públicas y deja dos archivos que la app lee:
-//   public/data/recipes.json  -> 5 recetas que cambian cada 4 días
+//   public/data/recipes.json  -> 5 recetas que cambian todos los días
 //   public/data/news.json     -> noticias curiosas del día
 // Lo corre el flujo de GitHub Actions todos los días (los navegadores no pueden pedir esas webs
 // directamente por restricciones CORS, por eso se hace acá, del lado del servidor).
@@ -11,9 +11,9 @@ import { fileURLToPath } from 'node:url';
 
 const UA = 'Mozilla/5.0 (compatible; CuadernoDeADos/1.0; lector personal de RSS)';
 const TZ_OFFSET_MS = -3 * 3600 * 1000; // Argentina, UTC-3
-const PERIOD_DAYS = 4;
+const PERIOD_DAYS = 1; // las recetas se renuevan todos los días
 const POOL_CAP = 400;
-const HISTORY_CAP = 60;
+const HISTORY_CAP = 200; // para no repetir recetas durante varias semanas
 const NEWS_MAX = 30;
 
 export const RECIPE_FEEDS = [
