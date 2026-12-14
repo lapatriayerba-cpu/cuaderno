@@ -237,8 +237,7 @@ function recipeCard(r) {
 function renderRecipes() {
   const R = S.recipes, box = $('#l-recetas');
   const items = R && Array.isArray(R.items) ? R.items.filter(r => r && r.titulo) : [];
-  const left = R && Number.isFinite(R.period) ? (R.period + 1) * 4 - dayNumber() : 0;
-  $('#c-recetas').textContent = !items.length ? '' : left >= 1 ? 'Cambian ' + (left === 1 ? 'mañana' : 'en ' + left + ' días') : 'Se renuevan pronto';
+  $('#c-recetas').textContent = items.length ? 'Cambian todos los días' : '';
   if (!items.length) {
     box.replaceChildren(h('div', { class: 'card empty' }, S.loaded.recipes ? 'Todavía no hay recetas. Se cargan solas en la publicación diaria de la app.' : 'Cargando…'));
     return;
