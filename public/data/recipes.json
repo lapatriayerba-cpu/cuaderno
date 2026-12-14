@@ -1,108 +1,100 @@
 {
- "period": 5200,
+ "period": 20801,
  "items": [
   {
-   "titulo": "Cheesecake de panettone, tarta de queso al horno con aroma de naranja",
-   "resumen": "Cheesecake de panettone al horno con base de miga tostada, crema de queso y naranja. Un postre navideño para aprovechar sobras.",
+   "titulo": "Brócoli crujiente en airfryer",
+   "resumen": "Prepara brócoli en la freidora de aire en solo 10 minutos. Queda crujiente por fuera y tierno por dentro, ideal como guarnición ligera para comidas y cenas.",
    "ingredientes": [
-    "Para la base de panettone:",
-    "300 g de panettone clásico con pasas y fruta confitada",
-    "50 g de mantequilla sin sal",
-    "Para la crema de queso:",
-    "400 g de queso crema natural, entero",
-    "200 g de queso mascarpone",
-    "90 g de azúcar blanco",
-    "2 huevos medianos (M)",
-    "100 ml de nata para montar (mínimo 35 % de materia grasa)",
-    "15 g de maicena o almidón de maíz",
-    "Ralladura fina de 1 naranja, bien lavada",
-    "Para terminar la tarta:",
-    "50 g de panettone clásico, reservado del mismo panettone",
-    "Los gajos de la naranja utilizada para la ralladura"
+    "1 brócoli",
+    "2 cucharadas de aceite de oliva",
+    "1 ajo",
+    "1 cucharada de salsa de soja",
+    "1 cucharada de pimentón",
+    "3 cucharadas de semillas de sésamo, p.ej. estas",
+    "Freidora de aire, para esta receta hemos utilizado la Cosori Turbo Blaze"
    ],
-   "minutos": 30,
-   "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/cheesecake-de-panettone-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/cheesecake-de-panettone-tarta-de-queso-al-horno-con-aroma-de-naranja/182972/",
+   "minutos": 15,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/brocoli-airfryer-01973.jpg",
+   "url": "https://www.pequerecetas.com/receta/brocoli-crujiente-en-airfryer/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Chistorra a la sidra",
+   "resumen": "¿Te apetece un aperitivo rápido y lleno de sabor? Prepara chistorra a la sidra en 15 minutos con esta receta fácil y tradicional.",
+   "ingredientes": [
+    "500 g de chistorra",
+    "250 ml de sidra natural (1 vaso)",
+    "1 cucharada de aceite de oliva virgen extra"
+   ],
+   "minutos": 15,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/chistorra-a-la-sidra-receta-tradicional-asturias.jpg",
+   "url": "https://www.pequerecetas.com/receta/chistorra-a-la-sidra/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Compota navideña de frutas secas al vino tinto",
+   "resumen": "Prepara una compota navideña de frutas secas al vino tinto con orejones, ciruelas, higos, pasas, dátiles y un toque de canela.",
+   "ingredientes": [
+    "100 g de orejones de albaricoque",
+    "100 g de ciruelas pasas sin hueso",
+    "100 g de higos secos",
+    "100 g de uvas pasas sultanas",
+    "50 g de dátiles sin hueso",
+    "250 ml de vino tinto",
+    "500 ml de agua",
+    "100 g de azúcar",
+    "1 rama de canela"
+   ],
+   "minutos": 15,
+   "porciones": 6,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/compota-navidena-de-frutas-secas-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/compota-navidena-de-frutas-secas-al-vino-tinto/183119/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Espárragos verdes en airfryer (¡Crujientes en 10 minutos!)",
-   "resumen": "Receta rápida para preparar espárragos verdes en airfryer. Quedan tiernos, crujientes y deliciosos con solo aceite, sal y un toque de ajo.",
+   "titulo": "Canapés de foie y manzana caramelizada",
+   "resumen": "Canapés de foie y manzana caramelizada con mi-cuit, pan crujiente y un toque agridulce. Un aperitivo para celebrar.",
    "ingredientes": [
-    "500 gramos de espárragos verdes",
-    "1 cucharada de aceite de oliva virgen extra",
-    "1/2 cucharadita de sal",
-    "1/2 cucharadita de ajo en polvo",
-    "1/4 cucharadita de pimienta negra",
-    "Freidora de aire"
-   ],
-   "minutos": 10,
-   "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/06/esparragos-verdes-airfryer-03179.jpg",
-   "url": "https://www.pequerecetas.com/receta/esparragos-verdes-en-airfryer/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Piruletas de gofres: una receta divertida para hacer con niños",
-   "resumen": "Aprende a preparar unas divertidas piruletas de gofre con forma de corazón. Una receta fácil, rápida y perfecta para decorar con los niños. ¡Les encantará!",
-   "ingredientes": [
-    "250 g de mantequilla",
-    "240 g de azúcar",
-    "2 sobres de azúcar de vainilla",
-    "5 huevos medianos",
-    "Una pizca de ralladura de limón",
-    "500 g de harina",
-    "1 sobre de levadura química o impulsor",
-    "500 ml de leche templada",
-    "Cobertura de chocolate",
-    "Fideos de colores o bolitas de azúcar",
-    "Palitos de madera (tipo polo), p.ej. estos",
-    "Gofrera para gofres de corazón, p.ej. esta"
-   ],
-   "minutos": 20,
-   "porciones": 12,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/05/gofres-piruletas-chocolate-ninos-02882.jpg",
-   "url": "https://www.pequerecetas.com/receta/piruletas-de-gofres/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Carpaccio de gambones con lima: un entrante fresco de marisco en láminas",
-   "resumen": "Carpaccio de gambones con lima, finísimo y aliñado al momento. Aprende a prepararlo, emplatarlo y servirlo con seguridad.",
-   "ingredientes": [
-    "800 g de gambones enteros, para obtener unos 400 g de colas limpias, aptos para consumo en crudo según indicación…",
-    "1 lima (unos 10 ml de zumo y la ralladura fina de su piel)",
-    "30 ml de aceite de oliva virgen extra (5 ml para aplanar y 25 ml para el aliño)",
-    "5 g de cebollino fresco",
-    "2 g de sal en escamas, aproximadamente"
+    "160 g de foie gras entero de pato mi-cuit (dos envases de 80 g, por ejemplo)",
+    "1 manzana Granny Smith grande (unos 250 g antes de descorazonar)",
+    "16 rebanadas pequeñas de baguette o pan rústico, unos 160 g en total",
+    "15 g de mantequilla sin sal",
+    "15 g de azúcar moreno",
+    "Una pizca de sal en escamas (unos 0,5 g)"
    ],
    "minutos": 25,
-   "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/carpaccio-de-gambones-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/carpaccio-de-gambones-con-lima-un-entrante-fresco-de-marisco-en-laminas/182188/",
+   "porciones": 8,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/canapes-de-foie-y-manzana-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/canapes-de-foie-y-manzana-caramelizada/182174/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Arroz con pimientos al estilo Djuvec",
-   "resumen": "Descubre cómo hacer arroz con pimientos al estilo Djuvec, la guarnición más famosa de los Balcanes. Un arroz meloso, económico y muy fácil de preparar, ideal para acompañar carnes o como…",
+   "titulo": "Crema de calabaza y naranja",
+   "resumen": "Crema de calabaza y naranja con un toque de jengibre. Suave, especiada y perfecta para una cena de invierno rápida.",
    "ingredientes": [
-    "1 cebolla",
-    "2 dientes de ajo",
-    "1 pimiento rojo",
-    "2 tomates",
-    "150 g de Ajvar (pasta de pimiento asado)",
-    "2 cucharadas de concentrado de tomate (o pasta de tomate)",
-    "1 cucharada de pimentón",
-    "300 g de arroz de grano largo",
-    "600 ml de caldo de verduras",
-    "200 g de guisantes congelados",
-    "Sal y pimienta",
-    "Un poco de perejil"
+    "800 g de calabaza Hokkaido",
+    "1 cebolla grande (aproximadamente 150 g)",
+    "1 diente de ajo pequeño",
+    "2 cucharadas de aceite de oliva virgen extra",
+    "500 ml de caldo de verduras (bajo en sal si lo van a tomar niños pequeños)",
+    "2 naranjas ecológicas grandes (unos 200 ml de zumo y 1 cucharadita de ralladura)",
+    "½–1 cucharadita de jengibre fresco rallado",
+    "100 ml de nata para cocinar",
+    "Sal y pimienta al gusto",
+    "½ cucharadita de ralladura de naranja (la otra mitad de la indicada arriba)",
+    "Un chorrito de aceite de oliva o un poco de nata",
+    "Pipas de calabaza tostadas (picadas finas para los más pequeños)",
+    "Perejil fresco picado",
+    "Olla grande con tapa",
+    "Batidora de mano o licuadora",
+    "Exprimidor de cítricos y rallador fino"
    ],
-   "minutos": 30,
+   "minutos": 35,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/03/arroz-djuvec-pimientos-balcanes-01297.jpg",
-   "url": "https://www.pequerecetas.com/receta/arroz-con-pimientos-djuvec/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2024/11/crema-calabaza-naranja-jengibre-04214.jpg",
+   "url": "https://www.pequerecetas.com/receta/crema-de-calabaza-y-naranja/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -111,7 +103,12 @@
   "https://www.pequerecetas.com/receta/esparragos-verdes-en-airfryer/",
   "https://www.pequerecetas.com/receta/piruletas-de-gofres/",
   "https://www.abc.es/recetasderechupete/carpaccio-de-gambones-con-lima-un-entrante-fresco-de-marisco-en-laminas/182188/",
-  "https://www.pequerecetas.com/receta/arroz-con-pimientos-djuvec/"
+  "https://www.pequerecetas.com/receta/arroz-con-pimientos-djuvec/",
+  "https://www.pequerecetas.com/receta/brocoli-crujiente-en-airfryer/",
+  "https://www.pequerecetas.com/receta/chistorra-a-la-sidra/",
+  "https://www.abc.es/recetasderechupete/compota-navidena-de-frutas-secas-al-vino-tinto/183119/",
+  "https://www.abc.es/recetasderechupete/canapes-de-foie-y-manzana-caramelizada/182174/",
+  "https://www.pequerecetas.com/receta/crema-de-calabaza-y-naranja/"
  ],
- "generatedAt": "2026-12-14T22:08:17.136Z"
+ "generatedAt": "2026-12-14T22:59:25.684Z"
 }
