@@ -1,1 +1,117 @@
-{"period":null,"items":[],"history":[]}
+{
+ "period": 5200,
+ "items": [
+  {
+   "titulo": "Cheesecake de panettone, tarta de queso al horno con aroma de naranja",
+   "resumen": "Cheesecake de panettone al horno con base de miga tostada, crema de queso y naranja. Un postre navideño para aprovechar sobras.",
+   "ingredientes": [
+    "Para la base de panettone:",
+    "300 g de panettone clásico con pasas y fruta confitada",
+    "50 g de mantequilla sin sal",
+    "Para la crema de queso:",
+    "400 g de queso crema natural, entero",
+    "200 g de queso mascarpone",
+    "90 g de azúcar blanco",
+    "2 huevos medianos (M)",
+    "100 ml de nata para montar (mínimo 35 % de materia grasa)",
+    "15 g de maicena o almidón de maíz",
+    "Ralladura fina de 1 naranja, bien lavada",
+    "Para terminar la tarta:",
+    "50 g de panettone clásico, reservado del mismo panettone",
+    "Los gajos de la naranja utilizada para la ralladura"
+   ],
+   "minutos": 30,
+   "porciones": 8,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/cheesecake-de-panettone-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/cheesecake-de-panettone-tarta-de-queso-al-horno-con-aroma-de-naranja/182972/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Espárragos verdes en airfryer (¡Crujientes en 10 minutos!)",
+   "resumen": "Receta rápida para preparar espárragos verdes en airfryer. Quedan tiernos, crujientes y deliciosos con solo aceite, sal y un toque de ajo.",
+   "ingredientes": [
+    "500 gramos de espárragos verdes",
+    "1 cucharada de aceite de oliva virgen extra",
+    "1/2 cucharadita de sal",
+    "1/2 cucharadita de ajo en polvo",
+    "1/4 cucharadita de pimienta negra",
+    "Freidora de aire"
+   ],
+   "minutos": 10,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/06/esparragos-verdes-airfryer-03179.jpg",
+   "url": "https://www.pequerecetas.com/receta/esparragos-verdes-en-airfryer/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Piruletas de gofres: una receta divertida para hacer con niños",
+   "resumen": "Aprende a preparar unas divertidas piruletas de gofre con forma de corazón. Una receta fácil, rápida y perfecta para decorar con los niños. ¡Les encantará!",
+   "ingredientes": [
+    "250 g de mantequilla",
+    "240 g de azúcar",
+    "2 sobres de azúcar de vainilla",
+    "5 huevos medianos",
+    "Una pizca de ralladura de limón",
+    "500 g de harina",
+    "1 sobre de levadura química o impulsor",
+    "500 ml de leche templada",
+    "Cobertura de chocolate",
+    "Fideos de colores o bolitas de azúcar",
+    "Palitos de madera (tipo polo), p.ej. estos",
+    "Gofrera para gofres de corazón, p.ej. esta"
+   ],
+   "minutos": 20,
+   "porciones": 12,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/05/gofres-piruletas-chocolate-ninos-02882.jpg",
+   "url": "https://www.pequerecetas.com/receta/piruletas-de-gofres/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Carpaccio de gambones con lima: un entrante fresco de marisco en láminas",
+   "resumen": "Carpaccio de gambones con lima, finísimo y aliñado al momento. Aprende a prepararlo, emplatarlo y servirlo con seguridad.",
+   "ingredientes": [
+    "800 g de gambones enteros, para obtener unos 400 g de colas limpias, aptos para consumo en crudo según indicación…",
+    "1 lima (unos 10 ml de zumo y la ralladura fina de su piel)",
+    "30 ml de aceite de oliva virgen extra (5 ml para aplanar y 25 ml para el aliño)",
+    "5 g de cebollino fresco",
+    "2 g de sal en escamas, aproximadamente"
+   ],
+   "minutos": 25,
+   "porciones": 4,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/carpaccio-de-gambones-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/carpaccio-de-gambones-con-lima-un-entrante-fresco-de-marisco-en-laminas/182188/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Arroz con pimientos al estilo Djuvec",
+   "resumen": "Descubre cómo hacer arroz con pimientos al estilo Djuvec, la guarnición más famosa de los Balcanes. Un arroz meloso, económico y muy fácil de preparar, ideal para acompañar carnes o como…",
+   "ingredientes": [
+    "1 cebolla",
+    "2 dientes de ajo",
+    "1 pimiento rojo",
+    "2 tomates",
+    "150 g de Ajvar (pasta de pimiento asado)",
+    "2 cucharadas de concentrado de tomate (o pasta de tomate)",
+    "1 cucharada de pimentón",
+    "300 g de arroz de grano largo",
+    "600 ml de caldo de verduras",
+    "200 g de guisantes congelados",
+    "Sal y pimienta",
+    "Un poco de perejil"
+   ],
+   "minutos": 30,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/03/arroz-djuvec-pimientos-balcanes-01297.jpg",
+   "url": "https://www.pequerecetas.com/receta/arroz-con-pimientos-djuvec/",
+   "fuente": "Pequerecetas"
+  }
+ ],
+ "history": [
+  "https://www.abc.es/recetasderechupete/cheesecake-de-panettone-tarta-de-queso-al-horno-con-aroma-de-naranja/182972/",
+  "https://www.pequerecetas.com/receta/esparragos-verdes-en-airfryer/",
+  "https://www.pequerecetas.com/receta/piruletas-de-gofres/",
+  "https://www.abc.es/recetasderechupete/carpaccio-de-gambones-con-lima-un-entrante-fresco-de-marisco-en-laminas/182188/",
+  "https://www.pequerecetas.com/receta/arroz-con-pimientos-djuvec/"
+ ],
+ "generatedAt": "2026-12-14T22:08:17.136Z"
+}
