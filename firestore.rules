@@ -1,0 +1,77 @@
+rules_version = '2';
+
+// Cuaderno de a dos.
+// - users/{uid}: la agenda privada y el perfil. Solo la persona dueña (nadie más, ni su pareja).
+// - households/{hid}: el cuaderno compartido. El código de invitación ES el id del documento,
+//   así que solo entra quien lo recibió. Tareas y compras las leen y escriben únicamente sus integrantes.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isMember(hid) {
+      return signedIn()
+        && exists(/databases/$(database)/documents/households/$(hid))
+        && request.auth.uid in get(/databases/$(database)/documents/households/$(hid)).data.members;
+    }
+
+    // Perfil y agenda privada
+    match /users/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+      match /{document=**} {
+        allow read, write: if signedIn() && request.auth.uid == uid;
+      }
+    }
+
+    match /households/{hid} {
+      // Hay que poder leer el documento para unirse con el código (se consulta por su id exacto).
+      // Las listas de documentos no están permitidas: no se puede "explorar" cuadernos ajenos.
+      allow get: if signedIn();
+      allow list: if false;
+
+      // Crear: la persona queda como única integrante.
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['members', 'names', 'createdAt'])
+        && request.resource.data.members == [request.auth.uid];
+
+      // Actualizar:
+      //  a) un integrante cambia solo los nombres, o
+      //  b) la segunda persona se une con el código (el cuaderno tiene un solo integrante todavía).
+      allow update: if signedIn() && (
+        (request.auth.uid in resource.data.members
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['names'])
+          && request.resource.data.members == resource.data.members)
+        ||
+        (!(request.auth.uid in resource.data.members)
+          && resource.data.members.size() == 1
+          && request.resource.data.members == resource.data.members.concat([request.auth.uid])
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members', 'names']))
+      );
+
+      allow delete: if false;
+
+      // Tareas y compras: solo integrantes (se nombran las dos subcolecciones, sin comodines,
+      // para que estas reglas nunca alcancen al documento del cuaderno en sí).
+      match /tasks/{itemId} {
+        allow read, write: if isMember(hid);
+      }
+      match /shopping/{itemId} {
+        allow read, write: if isMember(hid);
+      }
+
+      // Cusi: saludos y fotos (la foto va como texto JPEG chico). Se crean con tu propio usuario,
+      // no se editan y cualquiera de los dos puede borrarlos (así se limpian los vencidos).
+      match /cusi/{postId} {
+        allow read: if isMember(hid);
+        allow create: if isMember(hid)
+          && request.resource.data.by == request.auth.uid
+          && request.resource.data.keys().hasOnly(['by', 'text', 'photo', 'createdAt', 'expiresAt'])
+          && request.resource.data.text is string && request.resource.data.text.size() <= 300
+          && request.resource.data.photo is string && request.resource.data.photo.size() <= 700000;
+        allow delete: if isMember(hid);
+      }
+    }
+  }
+}

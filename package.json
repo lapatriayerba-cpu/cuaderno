@@ -1,0 +1,23 @@
+{
+  "name": "cuaderno-de-a-dos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cuaderno de a dos: tareas, compras, agenda privada, recetas y noticias. App instalable (PWA).",
+  "scripts": {
+    "build": "node build.mjs",
+    "contenido": "node scripts/update-content.mjs",
+    "servir": "node scripts/serve.mjs",
+    "test": "node --test tests/content.test.mjs",
+    "iconos": "python3 scripts/make-icons.py"
+  },
+  "dependencies": {
+    "firebase": "^13.5.0"
+  },
+  "devDependencies": {
+    "@fontsource/albert-sans": "^5.3.1",
+    "@fontsource/young-serif": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "fast-xml-parser": "^5.12.1"
+  }
+}
