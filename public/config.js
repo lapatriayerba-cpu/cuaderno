@@ -15,4 +15,13 @@
 //   };
 //
 // Estos datos no son secretos: lo que protege tus datos son las reglas de Firestore (firestore.rules).
-window.CUADERNO_CONFIG = { firebase: null };
+window.CUADERNO_CONFIG = {
+  firebase: {
+    apiKey: "AIzaSyA4PxO1jkXPQjv0Bjr9m95Im9jzLuamq8I",
+    authDomain: "cuaderno-de-a-dos.firebaseapp.com",
+    projectId: "cuaderno-de-a-dos",
+    storageBucket: "cuaderno-de-a-dos.firebasestorage.app",
+    messagingSenderId: "1070073378717",
+    appId: "1:1070073378717:web:be08e4200dbbc0b3dde174"
+  }
+};
