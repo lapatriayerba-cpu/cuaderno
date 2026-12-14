@@ -74,7 +74,7 @@ Hacé esto **primero**, antes de crear la cuenta, porque la app instalada guarda
 
 1. **Primera persona:** tocá **Crear una cuenta** (nombre, correo, contraseña) → **Crear nuestro cuaderno**. Te muestra un **código** de 10 letras y números. Tocá **Compartir** y mandáselo a tu pareja por WhatsApp.
 2. **Segunda persona:** instalá la app, **Crear una cuenta** → **Unirme** → pegá el código. Listo.
-3. Desde ahí las tareas y las compras se ven en los dos celulares al instante. La **agenda** es privada de cada uno. Las **recetas** (5, cambian cada 4 días) y las **noticias** (cambian todos los días) se actualizan solas.
+3. Desde ahí las tareas y las compras se ven en los dos celulares al instante. La **agenda** es privada de cada uno. Las **recetas** (5, cambian todos los días) y las **noticias** (cambian todos los días) se actualizan solas.
 4. **Cusi:** es el rincón de saludos. Cada uno puede dejar una foto (sacada en el momento o de la galería), un saludo escrito o las dos cosas. Cada publicación desaparece sola **8 horas después de dejarla** (muestra cuánto falta). Aparece un puntito rojo en la pestaña cuando el otro dejó algo nuevo. Cada uno puede borrar lo suyo antes de tiempo.
 
 El código sirve **mientras el cuaderno tiene una sola persona**; cuando se une la segunda queda cerrado. Pasalo solo por un canal privado.
