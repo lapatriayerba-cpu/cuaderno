@@ -56,3 +56,29 @@ self.addEventListener('fetch', e => {
   if (!live) { e.respondWith(cacheFirst(req)); return; }
   e.respondWith(networkFirst(req, isPage ? new Request(ROOT) : req));
 });
+
+// Avisos (notificaciones push). Siempre se muestra algo: iPhone y Safari lo exigen en cada aviso.
+self.addEventListener('push', e => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (err) { d = { body: e.data ? e.data.text() : '' }; }
+  const title = typeof d.title === 'string' && d.title ? d.title.slice(0, 60) : 'Cuaderno de a dos';
+  const body = typeof d.body === 'string' ? d.body.slice(0, 200) : '';
+  const tab = ['cusi', 'tareas', 'compras'].includes(d.tab) ? d.tab : '';
+  e.waitUntil(self.registration.showNotification(title, { body, icon: ROOT + 'icons/icon-192.png', data: { tab } }));
+});
+
+// Tocar el aviso abre la app (o la trae al frente) en la pestaña que corresponde.
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const tab = (e.notification.data && e.notification.data.tab) || '';
+  e.waitUntil((async () => {
+    const wins = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const open = wins.find(c => c.url.startsWith(ROOT));
+    if (open) {
+      try { await open.focus(); } catch (err) { /* sin foco */ }
+      open.postMessage({ type: 'open-tab', tab });
+      return;
+    }
+    if (self.clients.openWindow) await self.clients.openWindow(ROOT + (tab ? '?tab=' + tab : ''));
+  })());
+});
