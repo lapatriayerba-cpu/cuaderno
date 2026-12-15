@@ -2,6 +2,7 @@ import { openStore } from './store.js';
 import { $, $$, h, icon, toast, armButton } from './dom.js';
 import { todayStr, addDaysStr, parseYmd, longDay, dayNumber } from './dates.js';
 import { showLoading, showAuth, showSetup } from './gate.js';
+import { pushStatus, enablePush, syncPush, disablePush, sendTest, announceItems, announceCusi } from './push.js';
 
 const S = {
   store: null, session: null, uid: null, hid: null, name: '', code: '', members: [],
@@ -10,7 +11,7 @@ const S = {
   got: { tasks: false, shop: false, events: false, cusi: false },
   filter: 'all', tab: 'tareas', doneOpen: { tareas: false, compras: false },
   recipes: null, news: null, loaded: { recipes: false, news: false }, newsPage: 0,
-  running: false, unsubs: [], justCreated: false, listError: '', gateKey: ''
+  running: false, unsubs: [], justCreated: false, listError: '', gateKey: '', wantTab: ''
 };
 const COL = { tareas: 'tasks', compras: 'shopping' };
 const fail = e => { console.warn(e); toast((e && e.message) || 'No se pudo guardar.'); };
@@ -94,8 +95,9 @@ function addItem(kind, inputEl, extra) {
   const text = inputEl.value.trim();
   if (!text) return;
   inputEl.value = '';
-  S.store.addItem(S.hid, COL[kind], Object.assign({ text: text.slice(0, 200), done: false, by: S.uid, createdAt: Date.now() }, extra || {}))
-    .catch(e => { inputEl.value = text; fail(e); });
+  const store = S.store, info = { hid: S.hid, name: S.name };
+  store.addItem(S.hid, COL[kind], Object.assign({ text: text.slice(0, 200), done: false, by: S.uid, createdAt: Date.now() }, extra || {}))
+    .then(() => announceItems(store, info, kind === 'tareas' ? 'task' : 'shop', text.slice(0, 200)), e => { inputEl.value = text; fail(e); });
   inputEl.focus();
 }
 
@@ -203,12 +205,14 @@ async function loadContent() {
 
 function addIngredients(r, btn) {
   const have = new Set(S.shop.filter(i => !i.done).map(i => i.text.trim().toLowerCase()));
+  const store = S.store, info = { hid: S.hid, name: S.name };
   let n = 0;
   for (const ing of r.ingredientes) {
     const k = ing.trim().toLowerCase();
     if (!k || have.has(k)) continue;
     have.add(k);
-    S.store.addItem(S.hid, 'shopping', { text: ing.slice(0, 200), done: false, by: S.uid, createdAt: Date.now() + n }).catch(fail);
+    store.addItem(S.hid, 'shopping', { text: ing.slice(0, 200), done: false, by: S.uid, createdAt: Date.now() + n })
+      .then(() => announceItems(store, info, 'shop', ing.slice(0, 200)), fail);
     n++;
   }
   btn.disabled = true;
@@ -353,7 +357,8 @@ function sendCusi(ev) {
   const now = Date.now();
   const post = { by: S.uid, text, photo, createdAt: now, expiresAt: now + CUSI_MS };
   resetDraft();
-  S.store.addItem(S.hid, 'cusi', post).then(() => toast('Listo. Se borra en 8 horas.'), e => {
+  const store = S.store, info = { hid: S.hid, name: S.name };
+  store.addItem(S.hid, 'cusi', post).then(() => { toast('Listo. Se borra en 8 horas.'); announceCusi(store, info, text, !!photo); }, e => {
     // si no se pudo guardar, se devuelve lo escrito para no perderlo
     if (!S.draft.photo && !$('#i-cusi').value) { S.draft.photo = photo; $('#i-cusi').value = text; paintDraft(); }
     fail(e);
@@ -448,7 +453,51 @@ function paintAccount() {
   m.hidden = !demo;
   m.textContent = demo ? 'Modo demo: no hay cuentas y los datos quedan solo en este celular.' : '';
 }
-function openAccount() { lastFocus = document.activeElement; paintAccount(); renderInvite(); acct.hidden = false; }
+/* ---------- avisos al celular ---------- */
+let pushPaint = 0;
+async function renderPush() {
+  const box = $('#ac-push'), mine = ++pushPaint;
+  const st = S.store ? await pushStatus(S.store).catch(() => 'off') : 'off';
+  if (mine !== pushPaint) return; // llegó una consulta más nueva
+  if (st === 'off') { box.hidden = true; box.replaceChildren(); return; }
+  const intro = h('p', null, 'Te llega un aviso cuando ' + S.partnerName + ' deja algo en Cusi o agrega una tarea o una compra. La agenda es privada y nunca avisa.');
+  const per = h('p', null, 'Cada uno los activa en su celular.');
+  let kids;
+  if (st === 'needs-install') kids = [h('p', null, 'Para recibir avisos hay que instalar la app: en Safari tocá Compartir, elegí "Agregar a inicio" y abrila desde ese ícono. Después volvé acá.')];
+  else if (st === 'unsupported') kids = [h('p', null, 'Este navegador no puede mostrar avisos. Probá con la app instalada en el inicio del celular.')];
+  else if (st === 'denied') kids = [h('p', null, 'Los avisos están bloqueados para esta app. Activalos en Ajustes del celular, Notificaciones, Cuaderno de a dos.')];
+  else if (st === 'ask') {
+    const b = h('button', { class: 'btn primary wide', type: 'button' }, 'Activar avisos');
+    b.addEventListener('click', () => enableAvisos(b));
+    kids = [intro, b, per];
+  } else {
+    const t = h('button', { class: 'btn ghost', type: 'button' }, 'Probar aviso');
+    t.addEventListener('click', () => testAvisos(t));
+    const d = h('button', { class: 'btn ghost', type: 'button' }, 'Desactivar');
+    d.addEventListener('click', () => { d.disabled = true; disablePush(S.store, S.hid, S.uid).then(() => { toast('Avisos desactivados en este celular.'); renderPush(); }); });
+    kids = [h('p', null, 'Avisos activados en este celular. ' + intro.textContent), h('div', { class: 'two' }, t, d), per];
+  }
+  box.replaceChildren(h('div', { class: 'push' }, h('h3', null, 'Avisos'), ...kids));
+  box.hidden = false;
+}
+// El permiso solo se puede pedir desde un toque: enablePush lo pide antes de cualquier espera.
+function enableAvisos(btn) {
+  btn.disabled = true;
+  enablePush(S.store, S.hid, S.uid).then(r => {
+    toast(r === 'granted' ? 'Listo. Avisos activados en este celular.' : 'No diste el permiso. Si querés, podés activarlo en Ajustes del celular.');
+  }, fail).then(renderPush);
+}
+function testAvisos(btn) {
+  btn.disabled = true;
+  sendTest(S.store, S.hid).then(out => {
+    if (out.sent) toast('Mandado. Te tiene que llegar en unos segundos.');
+    else if (out.removed) toast('Este celular ya no está registrado. Tocá Desactivar y volvé a activar.');
+    else if (!out.recipients) toast('Este celular todavía no quedó registrado. Probá de nuevo en unos segundos.');
+    else toast(out.error || 'El servicio de notificaciones no lo aceptó. Probá de nuevo en un rato.');
+  }, fail).then(() => { btn.disabled = false; });
+}
+
+function openAccount() { lastFocus = document.activeElement; paintAccount(); renderInvite(); renderPush(); acct.hidden = false; }
 function closeAccount() { acct.hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
 
 /* ---------- aviso para instalar en iPhone ---------- */
@@ -518,7 +567,13 @@ $('#ac-save').addEventListener('click', () => {
   S.name = v; paintAccount();
   S.store.setName(S.uid, S.hid, v).then(() => toast('Listo.'), fail);
 });
-armButton($('#ac-out'), '¿Cerrar sesión?', () => { closeAccount(); S.store.signOut().catch(fail); });
+armButton($('#ac-out'), '¿Cerrar sesión?', async () => {
+  closeAccount();
+  // Antes de salir, este celular deja de recibir los avisos de esta cuenta (con un tope de espera).
+  const { store, hid, uid } = { store: S.store, hid: S.hid, uid: S.uid };
+  await Promise.race([disablePush(store, hid, uid), new Promise(r => setTimeout(r, 3000))]);
+  store.signOut().catch(fail);
+});
 
 /* ---------- ciclo de vida de la sesión ---------- */
 function renderAll() {
@@ -542,6 +597,7 @@ function onHousehold(hh) {
   const me = hh.members.find(m => m.uid === S.uid);
   if (me && me.name) S.name = me.name;
   paintAccount(); buildAssignee(); renderChecklist('tareas'); renderCusi(); renderInvite();
+  if (!acct.hidden) renderPush();
 }
 const onListError = e => { S.listError = e.message; updateStatus(); };
 
@@ -559,6 +615,8 @@ function startApp(sess) {
   S.unsubs.push(S.store.watchList(S.hid, 'cusi', list => { S.got.cusi = true; S.cusi = list; renderCusi(); }, onListError));
   S.cusiTimer = setInterval(tickCusi, 30000);
   loadContent();
+  syncPush(S.store, S.hid, S.uid);
+  if (S.wantTab) { selectTab(S.wantTab); S.wantTab = ''; }
   if (S.justCreated) { S.justCreated = false; setTimeout(openAccount, 400); }
 }
 
@@ -577,6 +635,12 @@ function onSession(sess) {
 
 /* ---------- arranque ---------- */
 $('#today').textContent = longDay(new Date());
+// Si la app se abrió desde un aviso, viene la pestaña a mostrar (?tab=cusi, tareas o compras).
+try {
+  const u = new URL(location.href), t = u.searchParams.get('tab');
+  if (TABS.includes(t)) S.wantTab = t;
+  if (u.searchParams.has('tab')) { u.searchParams.delete('tab'); history.replaceState(null, '', u.pathname + u.search + u.hash); }
+} catch (e) { /* sin esa ayuda */ }
 showLoading($('#gate'));
 S.gateKey = 'loading';
 S.store = openStore();
@@ -586,6 +650,11 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;
   navigator.serviceWorker.register('sw.js').catch(e => console.warn('Sin modo sin conexión', e));
+  // Con la app abierta, tocar un aviso muestra la pestaña correspondiente.
+  navigator.serviceWorker.addEventListener('message', ev => {
+    const d = ev.data;
+    if (d && d.type === 'open-tab' && TABS.includes(d.tab) && S.running) selectTab(d.tab);
+  });
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     const typing = document.activeElement && /^(input|textarea|select)$/i.test(document.activeElement.tagName);
     if (hadController && !reloaded && !typing) { reloaded = true; location.reload(); }

@@ -125,6 +125,10 @@ textarea{padding:10px 12px;resize:vertical;min-height:84px}
 .invite .code{font:700 1.5rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;text-align:center;color:var(--accent);user-select:all}
 .invite p{margin:0;color:var(--ink2);font-size:.88rem}
 .invite .two{margin-top:2px}
+.push{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;display:grid;gap:10px}
+.push h3{margin:0;font:700 .95rem var(--body)}
+.push p{margin:0;color:var(--ink2);font-size:.88rem}
+.push .two{margin-top:2px}
 
 /* recetas y noticias */
 .cards{display:grid;gap:12px}

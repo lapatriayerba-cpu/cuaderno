@@ -4,6 +4,7 @@
 //   users/{uid}/events/{id}              agenda privada       (solo la ve cada persona)
 //   households/{hid}                     { members, names }   (hid = código de invitación)
 //   households/{hid}/tasks|shopping/{id} listas compartidas
+//   households/{hid}/push/{uid_huella}   celulares que reciben avisos (los lee quien integra el cuaderno)
 import { initializeApp } from 'firebase/app';
 import {
   getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword,
@@ -141,6 +142,11 @@ export function createFirebaseStore(config) {
     },
     addEvent: (uid, data) => wrap(() => addDoc(eventsCol(uid), data)),
     updateEvent: (uid, id, patch) => wrap(() => updateDoc(doc(db, 'users', uid, 'events', id), patch)),
-    removeEvent: (uid, id) => wrap(() => deleteDoc(doc(db, 'users', uid, 'events', id)))
+    removeEvent: (uid, id) => wrap(() => deleteDoc(doc(db, 'users', uid, 'events', id))),
+
+    // Avisos al celular: el ingreso (para identificarse ante el servidor de avisos) y el registro de cada celular.
+    idToken: () => (auth.currentUser ? auth.currentUser.getIdToken() : Promise.reject(new Error('Falta ingresar.'))),
+    savePush: (hid, id, data) => wrap(() => setDoc(doc(db, 'households', hid, 'push', id), data)),
+    removePush: (hid, id) => wrap(() => deleteDoc(doc(db, 'households', hid, 'push', id)))
   };
 }

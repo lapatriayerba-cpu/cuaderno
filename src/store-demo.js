@@ -40,6 +40,10 @@ export function createDemoStore() {
     watchEvents: (uid, cb) => watch('events', cb),
     addEvent: (uid, data) => add('events', data),
     updateEvent: (uid, itemId, p) => patch('events', itemId, p),
-    removeEvent: (uid, itemId) => remove('events', itemId)
+    removeEvent: (uid, itemId) => remove('events', itemId),
+    // Sin cuentas no hay avisos.
+    idToken: () => Promise.reject(new Error('El modo demo no tiene avisos.')),
+    savePush: () => Promise.resolve(),
+    removePush: () => Promise.resolve()
   };
 }
