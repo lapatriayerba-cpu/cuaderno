@@ -1,101 +1,122 @@
 {
- "period": 20801,
+ "period": 20802,
  "items": [
   {
-   "titulo": "Brócoli crujiente en airfryer",
-   "resumen": "Prepara brócoli en la freidora de aire en solo 10 minutos. Queda crujiente por fuera y tierno por dentro, ideal como guarnición ligera para comidas y cenas.",
+   "titulo": "Avena horneada en freidora de aire",
+   "resumen": "Descubre cómo preparar avena horneada o Baked Oats en airfryer. Un desayuno saludable, sin azúcar añadido y listo en 10 minutos.",
    "ingredientes": [
-    "1 brócoli",
-    "2 cucharadas de aceite de oliva",
-    "1 ajo",
-    "1 cucharada de salsa de soja",
-    "1 cucharada de pimentón",
-    "3 cucharadas de semillas de sésamo, p.ej. estas",
-    "Freidora de aire, para esta receta hemos utilizado la Cosori Turbo Blaze"
+    "2 plátanos grandes y maduros",
+    "2 huevos (talla M)",
+    "150 g de copos de avena",
+    "100 ml de leche o bebida vegetal",
+    "1 cucharadita de levadura química",
+    "1 cucharadita de canela en polvo",
+    "1 puñado de arándanos frescos",
+    "Freidora de aire, p.ej. esta",
+    "Moldes individuales, p.ej. estos"
    ],
-   "minutos": 15,
+   "minutos": 20,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/brocoli-airfryer-01973.jpg",
-   "url": "https://www.pequerecetas.com/receta/brocoli-crujiente-en-airfryer/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/06/avena-horneada-arandanos-platano-airfryer-02440.jpg",
+   "url": "https://www.pequerecetas.com/receta/avena-horneada-airfryer/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Chistorra a la sidra",
-   "resumen": "¿Te apetece un aperitivo rápido y lleno de sabor? Prepara chistorra a la sidra en 15 minutos con esta receta fácil y tradicional.",
+   "titulo": "Berenjenas rellenas de verduras, al horno o en freidora de aire",
+   "resumen": "Berenjenas rellenas de verduras al horno, una receta vegetal, sencilla y muy adaptable, con opción de hacerlas en freidora de aire.",
    "ingredientes": [
-    "500 g de chistorra",
-    "250 ml de sidra natural (1 vaso)",
-    "1 cucharada de aceite de oliva virgen extra"
+    "2 berenjenas medianas",
+    "1 pimiento rojo",
+    "1 pimiento amarillo",
+    "1 cebolla pequeña",
+    "2 tomates maduros",
+    "1 diente de ajo",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "Sal al gusto",
+    "Pimienta negra al gusto",
+    "Hierbas frescas al gusto (perejil o albahaca)"
    ],
-   "minutos": 15,
+   "minutos": 65,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/chistorra-a-la-sidra-receta-tradicional-asturias.jpg",
-   "url": "https://www.pequerecetas.com/receta/chistorra-a-la-sidra/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/berenjenas-rellenas-de-verduras.jpg",
+   "url": "https://www.pequerecetas.com/receta/berenjenas-rellenas-de-verduras/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Compota navideña de frutas secas al vino tinto",
-   "resumen": "Prepara una compota navideña de frutas secas al vino tinto con orejones, ciruelas, higos, pasas, dátiles y un toque de canela.",
+   "titulo": "Rotí de pavo en salsa, de la cazuela al horno",
+   "resumen": "El rotí de pavo se dora primero y termina al horno. Los jugos del asado se trituran con cebolla y zanahoria para hacer la salsa.",
    "ingredientes": [
-    "100 g de orejones de albaricoque",
-    "100 g de ciruelas pasas sin hueso",
-    "100 g de higos secos",
-    "100 g de uvas pasas sultanas",
-    "50 g de dátiles sin hueso",
-    "250 ml de vino tinto",
-    "500 ml de agua",
-    "100 g de azúcar",
-    "1 rama de canela"
-   ],
-   "minutos": 15,
-   "porciones": 6,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/compota-navidena-de-frutas-secas-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/compota-navidena-de-frutas-secas-al-vino-tinto/183119/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Canapés de foie y manzana caramelizada",
-   "resumen": "Canapés de foie y manzana caramelizada con mi-cuit, pan crujiente y un toque agridulce. Un aperitivo para celebrar.",
-   "ingredientes": [
-    "160 g de foie gras entero de pato mi-cuit (dos envases de 80 g, por ejemplo)",
-    "1 manzana Granny Smith grande (unos 250 g antes de descorazonar)",
-    "16 rebanadas pequeñas de baguette o pan rústico, unos 160 g en total",
-    "15 g de mantequilla sin sal",
-    "15 g de azúcar moreno",
-    "Una pizca de sal en escamas (unos 0,5 g)"
-   ],
-   "minutos": 25,
-   "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/canapes-de-foie-y-manzana-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/canapes-de-foie-y-manzana-caramelizada/182174/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Crema de calabaza y naranja",
-   "resumen": "Crema de calabaza y naranja con un toque de jengibre. Suave, especiada y perfecta para una cena de invierno rápida.",
-   "ingredientes": [
-    "800 g de calabaza Hokkaido",
-    "1 cebolla grande (aproximadamente 150 g)",
-    "1 diente de ajo pequeño",
-    "2 cucharadas de aceite de oliva virgen extra",
-    "500 ml de caldo de verduras (bajo en sal si lo van a tomar niños pequeños)",
-    "2 naranjas ecológicas grandes (unos 200 ml de zumo y 1 cucharadita de ralladura)",
-    "½–1 cucharadita de jengibre fresco rallado",
-    "100 ml de nata para cocinar",
-    "Sal y pimienta al gusto",
-    "½ cucharadita de ralladura de naranja (la otra mitad de la indicada arriba)",
-    "Un chorrito de aceite de oliva o un poco de nata",
-    "Pipas de calabaza tostadas (picadas finas para los más pequeños)",
-    "Perejil fresco picado",
-    "Olla grande con tapa",
-    "Batidora de mano o licuadora",
-    "Exprimidor de cítricos y rallador fino"
+    "1 kg de pechuga de pavo fresca, entera, deshuesada y sin piel",
+    "200 g de cebolla",
+    "150 g de zanahoria",
+    "10 g de ajo (unos 2 dientes)",
+    "30 ml de aceite de oliva virgen extra",
+    "100 ml de vino blanco seco",
+    "250 ml de caldo de pollo bajo en sal",
+    "1 hoja de laurel",
+    "Sal fina y pimienta negra molida, al gusto"
    ],
    "minutos": 35,
+   "porciones": 6,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/roti-de-pavo-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/roti-de-pavo-en-salsa-de-la-cazuela-al-horno/183324/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Canelones rellenos de marisco, con langostinos y mejillones",
+   "resumen": "Canelones rellenos de marisco con langostinos y mejillones, bechamel con el jugo de cocción y una capa de queso gratinado.",
+   "ingredientes": [
+    "16 placas secas para canelones (unos 100 g)",
+    "1 kg de mejillones frescos con concha",
+    "300 g de langostinos crudos pelados (peso escurrido)",
+    "120 g de cebolla",
+    "20 ml de aceite de oliva virgen extra",
+    "70 g de queso emmental rallado",
+    "Agua para abrir los mejillones y cocer la pasta",
+    "Para la bechamel:",
+    "40 g de mantequilla",
+    "40 g de harina de trigo",
+    "350 ml de leche entera",
+    "150 ml del líquido de abrir los mejillones (completamos con agua si hace falta)",
+    "Nuez moscada, pimienta negra y sal al gusto (también para cocer la pasta)"
+   ],
+   "minutos": 45,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2024/11/crema-calabaza-naranja-jengibre-04214.jpg",
-   "url": "https://www.pequerecetas.com/receta/crema-de-calabaza-y-naranja/",
-   "fuente": "Pequerecetas"
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/canelones-rellenos-de-marisco-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/canelones-rellenos-de-marisco-con-langostinos-y-mejillones/183361/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Roscón de Reyes casero y muy esponjoso. Nuestra mejor receta",
+   "resumen": "Como hacer un Roscón de Reyes casero tradicional. Receta preparada con éxito por miles de nuestras seguidoras desde hace 10 años. Con vídeo.",
+   "ingredientes": [
+    "Para hacer el prefermento o biga: 150 g de harina de fuerza W220, harina 000 o harina de trigo con 11,5 - 12,5 % de…",
+    "100 ml de leche entera tibia",
+    "1 cucharadita de azúcar",
+    "12,5 g. de levadura prensada de panadería o 4,5 g. de levadura seca de panadero",
+    "Para hacer la masa del roscón: 550 g de harina de fuerza W220, harina 000 o harina de trigo con 11,5 - 12,5 % de…",
+    "25 g de levadura fresca de panadería o 8 g. de levadura seca de panadero",
+    "3 huevos M",
+    "La ralladura de una naranja",
+    "La ralladura de un limón",
+    "100 g de mantequilla en pomada",
+    "30 ml de agua de Azahar",
+    "2 cucharadas de ron añejo",
+    "Una cucharada de esencia de vainilla",
+    "200 g de azúcar",
+    "1/2 cucharada de sal",
+    "Para la decoración: 2 huevos",
+    "1 cucharada de leche",
+    "100 g de azúcar",
+    "2 cucharadas de agua",
+    "150 g de almendras laminadas",
+    "Naranja confitada, fruta confitada o escarchada (opcional)"
+   ],
+   "minutos": 360,
+   "porciones": 10,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2017/12/Roscón-de-Reyes.jpg",
+   "url": "https://www.abc.es/recetasderechupete/roscon-de-reyes-receta-navidena/2740/",
+   "fuente": "Recetas de Rechupete"
   }
  ],
  "history": [
@@ -108,7 +129,12 @@
   "https://www.pequerecetas.com/receta/chistorra-a-la-sidra/",
   "https://www.abc.es/recetasderechupete/compota-navidena-de-frutas-secas-al-vino-tinto/183119/",
   "https://www.abc.es/recetasderechupete/canapes-de-foie-y-manzana-caramelizada/182174/",
-  "https://www.pequerecetas.com/receta/crema-de-calabaza-y-naranja/"
+  "https://www.pequerecetas.com/receta/crema-de-calabaza-y-naranja/",
+  "https://www.pequerecetas.com/receta/avena-horneada-airfryer/",
+  "https://www.pequerecetas.com/receta/berenjenas-rellenas-de-verduras/",
+  "https://www.abc.es/recetasderechupete/roti-de-pavo-en-salsa-de-la-cazuela-al-horno/183324/",
+  "https://www.abc.es/recetasderechupete/canelones-rellenos-de-marisco-con-langostinos-y-mejillones/183361/",
+  "https://www.abc.es/recetasderechupete/roscon-de-reyes-receta-navidena/2740/"
  ],
- "generatedAt": "2026-12-14T22:59:25.684Z"
+ "generatedAt": "2026-12-15T08:13:42.795Z"
 }

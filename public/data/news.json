@@ -1,122 +1,42 @@
 {
- "day": 20801,
+ "day": 20802,
  "items": [
   {
-   "titulo": "Un día como hoy, en 1782",
-   "resumen": "en Aviñón (Francia), los hermanos Montgolfier realizan el primer vuelo de prueba de su primer globo aerostático.",
-   "url": "https://es.wikipedia.org/wiki/Hermanos_Montgolfier",
+   "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+   "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los…",
+   "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-06"
+  },
+  {
+   "titulo": "Un día como hoy, en 1946",
+   "resumen": "Tailandia se convierte en el miembro número 55 de la ONU.",
+   "url": "https://es.wikipedia.org/wiki/Tailandia",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Reaparece el manuscrito de uno de los discursos más importantes del siglo XX y en sus siete páginas falta precisamente la frase que hizo historia",
-   "resumen": "El único borrador final manuscrito conocido del célebre discurso de Martin Luther King de 1963 reaparece décadas después y revela la sorprendente ausencia de sus palabras más recordadas.",
-   "url": "https://muyinteresante.okdiario.com/historia/manuscrito-original-discurso-martin-luther-king-1963.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores",
-   "resumen": "El aerogenerador llevaba al menos tres años sin funcionar y las autoridades del distrito alemán de Aurich habían solicitado su retirada. La empresa propietaria de la instalación había…",
-   "url": "https://www.genbeta.com/actualidad/agricultor-derriba-molino-eolico-37-toneladas-instalado-sus-tierras-tirando-varios-tractores",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-13"
-  },
-  {
-   "titulo": "Los caballos recurren al azufre cuando se les acaba el oxígeno",
-   "resumen": "Un gen duplicado hace millones de años les permite aprovechar sulfuros que en el resto de mamíferos pueden provocar muerte celular",
-   "url": "https://elpais.com/ciencia/2026-12-08/los-caballos-recurren-al-azufre-cuando-se-les-acaba-el-oxigeno.html",
+   "titulo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
+   "resumen": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
+   "url": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
    "fuente": "El País",
    "tema": "Ciencia",
-   "fecha": "2026-12-08"
+   "fecha": "2026-12-11"
   },
   {
-   "titulo": "De \"El gran debut\" a \"La bola negra\": las 26 mejores películas de 2026, según los críticos de la BBC",
-   "resumen": "Los críticos de cine de la BBC Caryn James y Nicholas Barber eligen lo más destacado del año en el ámbito cinematográfico: desde una comedia dramática con Julianne Moore que ha cautivado…",
-   "url": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
+   "titulo": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
+   "resumen": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos.",
+   "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
-   "fecha": "2026-12-13"
-  },
-  {
-   "titulo": "Australia cumple un año con las redes prohibidas a menores de 16 años: “Nuestra hija nos contó lo fácil que fue falsear su edad”",
-   "resumen": "Pese al optimismo inicial, el Ejecutivo ha endurecido la legislación y recurre a una nueva ley que obligará a las tecnológicas a crear espacios seguros en Internet. Los expertos coinciden…",
-   "url": "https://elpais.com/tecnologia/2026-12-09/australia-cumple-un-ano-con-las-redes-prohibidas-a-menores-de-16-anos-nuestra-hija-nos-conto-lo-facil-que-fue-falsear-su-edad.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-09"
+   "fecha": "2026-12-14"
   },
   {
    "titulo": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
    "resumen": "Tras el apagón del 28 de abril de 2025 que sumió a la Península Ibérica en el cero eléctrico, varios fueron los mecanismos que se pusieron en marcha para evitar repetir un acontecimiento…",
    "url": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "La mejor serie de terror y ciencia ficción llega al completo a Disney+ y te decimos por qué debes verla",
-   "resumen": "Disney+ acaba de estrenar las temporadas completas de un clásico del terror y la ciencia ficción. Pero además, permitir que una de las series más emblemáticas e influyentes de los últimos…",
-   "url": "https://hipertextual.com/cine-television/la-mejor-serie-de-terror-y-ciencia-ficcion-llega-al-completo-a-disney-y-te-decimos-por-que-debes-verla/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-13"
-  },
-  {
-   "titulo": "Un día como hoy, en 2025",
-   "resumen": "en la playa de Bondi Beach, en Sídney (Australia), un tiroteo durante una celebración del Janucá deja 16 muertos y 40 heridos.",
-   "url": "https://es.wikipedia.org/wiki/Bondi_Beach",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "La serpiente hocico de cerdo finge morir, pero ¿es peligrosa para las personas?",
-   "resumen": "Bufa, golpea como una víbora y, si eso no basta, se tumba panza arriba. Detrás del espectáculo hay una serpiente norteamericana cuya mordedura rara vez va más allá de una lesión local.",
-   "url": "https://muyinteresante.okdiario.com/naturaleza/que-animal-es-serpiente-hocico-cerdo.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "RTVE paga 7.260 euros por capturar los conejos silvestres de un recinto de 27 hectáreas en Majadahonda",
-   "resumen": "El pasado 7 de julio, RTVE abrió un concurso para encontrar una empresa que se encargase de reducir la población de conejos silvestres de su centro emisor de Las Rozas-Majadahonda. La…",
-   "url": "https://www.genbeta.com/actualidad/rtve-paga-7-260-euros-capturar-conejos-silvestres-recinto-27-hectareas-majadahonda",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
-   "resumen": "El nuevo observatorio espacial cartografiará más de mil millones de galaxias para entender cómo la materia oscura da forma al cosmos y por qué la energía oscura acelera su expansión",
-   "url": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-07"
-  },
-  {
-   "titulo": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
-   "resumen": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\".",
-   "url": "https://www.bbc.com/mundo/articles/c3qj51nw5k4jo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-13"
-  },
-  {
-   "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
-   "resumen": "Las compañías no darán detalles sobre qué avances ha logrado la inteligencia artificial en este campo para no ayudar a actores maliciosos",
-   "url": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-04"
-  },
-  {
-   "titulo": "Una hidrolimpiadora Kärcher por menos de 50 euros: este modelo compacto es un chollo hoy",
-   "resumen": "Si tienes que hacer un regalo en Navidad o vives en una casa con patio, terraza o quieres limpiar la bici o el mobiliario de jardín sin tener que guardar en el trastero una máquina…",
-   "url": "https://www.xataka.com/seleccion/hidrolimpiadora-karcher-50-euros-este-modelo-compacto-chollo-hoy",
    "fuente": "Xataka",
    "tema": "Tecnología",
    "fecha": "2026-12-14"
@@ -130,17 +50,9 @@
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "Un día como hoy, en 1942",
-   "resumen": "en España se aprueba la ley del Seguro Obligatorio de Enfermedad.",
-   "url": "https://es.wikipedia.org/wiki/Historia_de_la_medicina_general_en_Espa%C3%B1a",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "El grupo AB es poco común, pero puede recibir glóbulos rojos de los otros tres",
-   "resumen": "Quien tiene sangre AB admite en una transfusión glóbulos rojos de cualquier grupo ABO, siempre que el Rh encaje. La misma razón convierte su plasma en un comodín.",
-   "url": "https://muyinteresante.okdiario.com/salud/por-que-es-raro-sangre-tipo-ab.html",
+   "titulo": "Reaparece el manuscrito de uno de los discursos más importantes del siglo XX y en sus siete páginas falta precisamente la frase que hizo historia",
+   "resumen": "El único borrador final manuscrito conocido del célebre discurso de Martin Luther King de 1963 reaparece décadas después y revela la sorprendente ausencia de sus palabras más recordadas.",
+   "url": "https://muyinteresante.okdiario.com/historia/manuscrito-original-discurso-martin-luther-king-1963.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
    "fecha": "2026-12-14"
@@ -154,22 +66,6 @@
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "El desarrollo de embriones de ratón fuera del útero hasta la mitad de la gestación abre la posibilidad de hacerlo en humanos",
-   "resumen": "Los métodos reproducen en el laboratorio hasta nueve días y medio de desarrollo embrionario, cuando el corazón ya late y la sangre circula",
-   "url": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
-   "resumen": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
-   "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-14"
-  },
-  {
    "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
    "resumen": "Muse, lanzada en Europa el 7 de diciembre, promete ayudar con múltiples aspectos de la vida digital: desde organizar calendarios hasta hacer la compra",
    "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
@@ -178,52 +74,84 @@
    "fecha": "2026-12-09"
   },
   {
-   "titulo": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
-   "resumen": "Cuando compramos por internet, normalmente sabemos a qué comercio estamos pagando y qué entidad bancaria ha emitido nuestra tarjeta, pero no siempre conocemos a las empresas que hacen…",
-   "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "Olvídate de los MacBook Pro sin pantalla táctil: pagar por el touch dejará de ser opcional",
-   "resumen": "Apple trabaja para eliminar los MacBook Pro sin pantalla táctil de su catálogo, según Mark Gurman. En la edición más reciente de su newsletter Power On, el periodista de Bloomberg habló…",
-   "url": "https://hipertextual.com/apple/apple-podria-eliminar-macbook-pro-sin-pantalla-tactil/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "Un día como hoy, en 2003",
-   "resumen": "en un puente cerca del cuartel general del ejército, en Rawalpindi, 25 km de Islamabad (capital de Pakistán), una bomba explota minutos después de que la caravana presidencial cruzara el…",
-   "url": "https://es.wikipedia.org/wiki/Pervez_Musharraf",
+   "titulo": "Un día como hoy, en 1995",
+   "resumen": "en Madrid (España), los Estados miembros de la Unión Europea acuerdan la creación de una moneda común europea, el euro.",
+   "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Europea",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Qué hay detrás de los 7 años de garantía de Kia: las claves para elegir entre tantos formatos y tecnologías",
-   "resumen": "De los trayectos urbanos a las escapadas en familia, Kia ofrece coches para distintas etapas y una garantía de hasta siete años o 150.000 kilómetros. Un respaldo que acompaña mientras…",
-   "url": "https://muyinteresante.okdiario.com/actualidad/kia-para-familias-gama-y-garantia-de-7-anos.html",
+   "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
+   "resumen": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
+   "url": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-13"
+  },
+  {
+   "titulo": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
+   "resumen": "Raoni se convirtió en un ícono dentro y fuera de Brasil de la lucha de las comunidades indígenas por su territorio.",
+   "url": "https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Este año triunfa en las cenas familiares con un jersey feo navideño: cinco ideas basadas en películas míticas, ideales para llevar en Navidad",
+   "resumen": "Las luces, el árbol, los regalos y las cenas familiares, los dulces y, por supuesto, los bonitos jerseys... La Navidad está a la vuelta de la esquina y un año más volvemos a adentrarnos en…",
+   "url": "https://www.xataka.com/seleccion/este-ano-triunfa-cenas-familiares-jersey-feo-navideno-cinco-ideas-basadas-peliculas-miticas-ideales-para-llevar-navidad",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Lo que debes saber para ver ‘Avengers: Doomsday’ (si no te da tiempo para ver todo Marvel)",
+   "resumen": "El estreno de Avengers: Doomsday está a la vuelta de la esquina. Y lo cierto es que el gran evento del Universo Cinematográfico de Marvel se convirtió ya en una de las grandes películas…",
+   "url": "https://hipertextual.com/cine-television/lo-que-debes-saber-para-ver-avengers-doomsday-si-no-te-da-tiempo-para-ver-todo-marvel/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-13"
+  },
+  {
+   "titulo": "¿Y si Cristóbal Colón no hubiera sido genovés? La hipótesis que lo vincula con una familia noble del Piamonte",
+   "resumen": "Los documentos que podrían cambiar la historia familiar de Colón. ¿Pertenecía Colón a una familia noble del Piamonte?",
+   "url": "https://muyinteresante.okdiario.com/historia/origen-piamontes-cristobal-colon.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "María Cristina Clemente, notaria: “Nunca aconsejaría a una persona de 70 u 80 años que haga donación de sus bienes”",
-   "resumen": "Cuando le preguntan por la posibilidad de adelantar una herencia a los hijos, la notaria María Cristina Clemente Buendía plantea una cuestión que poco tiene que ver con los impuestos: qué…",
-   "url": "https://www.genbeta.com/actualidad/maria-cristina-clemente-notaria-nunca-aconsejaria-a-persona-70-u-80-anos-que-haga-donacion-sus-bienes",
+   "titulo": "Cataluña libera 52 náyades criadas durante diez años en un laboratorio: son indicadores de la calidad del agua del río Fluvià",
+   "resumen": "En el fondo del Fluvià viven unas pequeñas criaturas que son muy difíciles de ver. Se trata de los moluscos náyades (un tipo de mejillones que habitan en agua dulce) que tienen la…",
+   "url": "https://www.genbeta.com/ciencia-1/cataluna-libera-52-nayades-criadas-durante-diez-anos-laboratorio-indicadores-calidad-agua-rio-fluvia",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-14"
+   "fecha": "2026-12-15"
   },
   {
-   "titulo": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
-   "resumen": "Si la sonda ‘Tianwen-2’ logra regresar con éxito en 2027, será la tercera nación en traer material de una roca espacial tras Japón y EE UU",
-   "url": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
+   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
+   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
+   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-12"
+  },
+  {
+   "titulo": "Un día como hoy, en 1959",
+   "resumen": "entre Madrid y Barcelona (España) se inaugura el Talgo.",
+   "url": "https://es.wikipedia.org/wiki/Madrid",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Europa lidera una maniobra espacial inédita en la hostilidad de Mercurio",
+   "resumen": "En una operación conjunta con Japón, desplegará dos sondas robóticas que retratarán el planeta más cercano al Sol con un detalle sin precedentes",
+   "url": "https://elpais.com/ciencia/2026-12-09/europa-lidera-una-maniobra-espacial-inedita-en-la-hostilidad-de-mercurio.html",
    "fuente": "El País",
    "tema": "Ciencia",
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-09"
   },
   {
    "titulo": "4 consejos de expertos para protegerte del \"apocalipsis de hackeos\" impulsado por la IA",
@@ -234,13 +162,85 @@
    "fecha": "2026-12-11"
   },
   {
-   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
-   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
+   "titulo": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+   "resumen": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién…",
+   "url": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "TikTok llega a Disney+ con vídeos cortos de ‘Avengers: Doomsday’",
+   "resumen": "Disney ha anunciado una colaboración con TikTok para añadir vídeos cortos a su servicio de streaming. El gigante de Hollywood lanzó una iniciativa conocida como TikTok on Disney+, la cual…",
+   "url": "https://hipertextual.com/cine-television/tiktok-disney-plus-videos-app/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Grabar en 360 grados cuesta en diciembre mucho menos gracias a la rebaja de la Insta360 X4 Air",
+   "resumen": "Con dos sensores CMOS de 1/1,8'', capaz de grabar vídeos en 360 grados con resolución 8K, lentes reemplazables y FlowState por sólo 247€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/grabar-en-360-grados-cuesta-en-diciembre-mucho-menos-gracias-a-la-rebaja-de-la-insta360-x4-air.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "David Bowie, músico: \"Cuando eres joven, piensas que muchas cosas son importantes, incluso tú mismo. Pero a medida que envejeces, creo que te das…",
+   "resumen": "David Bowie tenía 52 años cuando concedió una entrevista a la revista estadounidense Gear en 1999. Al recordar sus comienzos en la música, reconoció que había sido bastante arrogante en su…",
+   "url": "https://www.genbeta.com/actualidad/david-bowie-musico-cuando-eres-joven-piensas-que-muchas-cosas-importantes-incluso-tu-a-medida-que-envejeces-creo-que-te-das-cuenta-que-cada-vez-hay",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
    "fuente": "El País",
    "tema": "Tecnología",
-   "fecha": "2026-12-12"
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Un día como hoy, en 2006",
+   "resumen": "Air Madrid deja de funcionar dejando a 300 000 pasajeros varados en todo el mundo.",
+   "url": "https://es.wikipedia.org/wiki/Air_Madrid",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "BepiColombo: Europa y Japón hacen historia al desplegar dos sondas espaciales en Mercurio",
+   "resumen": "Éxito de la misión que explorará el planeta más desconocido del interior del sistema solar con una precisión sin precedentes",
+   "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-10"
+  },
+  {
+   "titulo": "El jefe de Anthropic dice que \"no sabemos cómo funcionan\" los modelos de IA",
+   "resumen": "\"Se parece un poco más a cultivar una planta que a diseñar un puente\", le dijo Amodei a CBS, socio informativo estadounidense de la BBC.",
+   "url": "https://www.bbc.com/mundo/articles/c6074lld43xgo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Muchos padres dejan probar un sorbo de alcohol a sus hijos para \"quitarles la curiosidad\": la ciencia tiene malas noticias",
+   "resumen": "Hay algunos padres que ven inofensivo ofrecer un poco de alcohol a los más pequeños de la casa con el objetivo de quitarles esa \"curiosidad\" que pueden tener por las bebidas que toman los…",
+   "url": "https://www.xataka.com/medicina-y-salud/muchos-padres-dejan-probar-sorbo-alcohol-a-sus-hijos-para-quitarles-curiosidad-ciencia-tiene-malas-noticias",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "5 momentos del cine que hicieron historia en 2026",
+   "resumen": "El año 2026 ha tenido momentos para la historia del cine contemporáneo. Del éxito de La Odisea, en medio de la controversia, hasta la llegada de Avengers: Doomsday, como el gran evento del…",
+   "url": "https://hipertextual.com/cine-television/5-momentos-del-cine-que-hicieron-historia-en-2026/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-13"
   }
  ],
- "generatedAt": "2026-12-14T23:00:09.097Z"
+ "generatedAt": "2026-12-15T08:13:42.795Z"
 }
