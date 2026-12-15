@@ -2,12 +2,12 @@
  "day": 20802,
  "items": [
   {
-   "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-   "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los…",
-   "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+   "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
+   "resumen": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
+   "url": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
    "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-06"
+   "tema": "Ciencia",
+   "fecha": "2026-12-13"
   },
   {
    "titulo": "Un día como hoy, en 1946",
@@ -18,28 +18,12 @@
    "fecha": ""
   },
   {
-   "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
-   "resumen": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
-   "url": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
+   "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+   "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los…",
+   "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
    "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-13"
-  },
-  {
-   "titulo": "Un fósil de hace 45 millones de años hallado en las mismas rocas de la Esfinge de Giza revela un linaje perdido de cocodrilos",
-   "resumen": "El análisis mediante rayos X de un fósil egipcio de hace 45 millones de años revela un género desconocido de cocodrilos con una curiosa conexión con la Gran Esfinge de Guiza.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/cocodrilo-prehistorico-egipto-esfinge-guiza-45-millones-anos.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Amazon se asegura al menos 70 lanzamientos en un cohete que no ha volado nunca",
-   "resumen": "Amazon Leo quiere plantar cara a Starlink, pero la industria no se lo está poniendo fácil. De los cuatro cohetes que está utilizando últimamente para sus lanzamientos, actualmente hay dos…",
-   "url": "https://www.xataka.com/espacio/amazon-se-asegura-al-70-lanzamientos-cohete-que-no-ha-volado-nunca",
-   "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-06"
   },
   {
    "titulo": "El testamento de Warren Buffett revela cómo se distribuirá la enorme fortuna del fallecido multimillonario",
@@ -47,6 +31,14 @@
    "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Uno de los lagos más altos del mundo está desapareciendo. El problema no es que llueva menos, sino que el 93% de su agua se evapora",
+   "resumen": "A 3810 metros de altitud, entre Perú y Bolivia, se extiende una masa de agua de unos 8.500 kilómetros cuadrados que durante milenios ha actuado como un regulador climático y despensa del…",
+   "url": "https://www.xataka.com/ecologia-y-naturaleza/uno-lagos-altos-mundo-esta-desapareciendo-problema-no-que-llueva-sino-que-93-su-agua-se-evapora",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
    "fecha": "2026-12-15"
   },
   {
@@ -58,28 +50,20 @@
    "fecha": "2026-12-15"
   },
   {
+   "titulo": "Un fósil de hace 45 millones de años hallado en las mismas rocas de la Esfinge de Giza revela un linaje perdido de cocodrilos",
+   "resumen": "El análisis mediante rayos X de un fósil egipcio de hace 45 millones de años revela un género desconocido de cocodrilos con una curiosa conexión con la Gran Esfinge de Guiza.",
+   "url": "https://muyinteresante.okdiario.com/ciencia/cocodrilo-prehistorico-egipto-esfinge-guiza-45-millones-anos.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-15"
+  },
+  {
    "titulo": "Pilar Rubio, sobre su patrimonio con Sergio Ramos: \"Viví hasta los 24 años en Torrejón de Ardoz; hoy en día, mi casa está donde esté mi familia\"",
    "resumen": "Pilar Rubio se crio en Torrejón de Ardoz, una ciudad de la que siempre ha hablado con cariño. Su día a día transcurre lejos de allí, en una finca a las afueras de Sevilla que comparte con…",
    "url": "https://www.genbeta.com/hogar/pilar-rubio-su-patrimonio-sergio-ramos-vivi-24-anos-torrejon-ardoz-hoy-dia-mi-casa-esta-donde-este-mi-familia",
    "fuente": "Genbeta",
    "tema": "Internet",
    "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
-   "resumen": "Muse, lanzada en Europa el 7 de diciembre, promete ayudar con múltiples aspectos de la vida digital: desde organizar calendarios hasta hacer la compra",
-   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-09"
-  },
-  {
-   "titulo": "Un día como hoy, en 1995",
-   "resumen": "en Madrid (España), los Estados miembros de la Unión Europea acuerdan la creación de una moneda común europea, el euro.",
-   "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Europea",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
   },
   {
    "titulo": "Descubierto un pariente lejano de las aves que tenía brazos de tiranosaurio: “La evolución no es tan simple”",
@@ -90,20 +74,20 @@
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "Una especie de nieve de arcilla pudo reunir los ingredientes que dieron origen a la vida en la Tierra",
-   "resumen": "Una reciente hipótesis aborda uno de los grandes enigmas de la Tierra primitiva: ¿cómo se encontraron los ingredientes de la vida si se formaron en lugares distantes?",
-   "url": "https://muyinteresante.okdiario.com/ciencia/particulas-arcilla-origen-vida-tierra.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-14"
+   "titulo": "Un día como hoy, en 1995",
+   "resumen": "en Madrid (España), los Estados miembros de la Unión Europea acuerdan la creación de una moneda común europea, el euro.",
+   "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Europea",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
   },
   {
-   "titulo": "Manuela Carmena, sobre el problema de la vivienda: “Franco construyó muchas casas y respetó mucho los alquileres”",
-   "resumen": "España tiene un enorme (y creciente) déficit residencial que lleva años tensionando el mercado , algo que se traduce en escasez de oferta y subida de precios . El problema es tan grave que…",
-   "url": "https://www.xataka.com/magnet/manuela-carmena-problema-vivienda-franco-construyo-muchas-casas-respeto-mucho-alquileres",
-   "fuente": "Xataka",
+   "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
+   "resumen": "Muse, lanzada en Europa el 7 de diciembre, promete ayudar con múltiples aspectos de la vida digital: desde organizar calendarios hasta hacer la compra",
+   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
+   "fuente": "El País",
    "tema": "Tecnología",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-09"
   },
   {
    "titulo": "Por qué el kril antártico es una de las criaturas más importantes del planeta (aunque mucha gente nunca ha oído hablar de él)",
@@ -111,6 +95,14 @@
    "url": "https://www.bbc.com/mundo/articles/cmn0dg9jxk86o?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Indra ha tenido que desconectar su plataforma de pagos: un ciberataque ha puesto en jaque a Nuek",
+   "resumen": "Nuek, la empresa de pagos de Minsait, filial tecnológica de Indra, ha sufrido un incidente de ciberseguridad en algunos de sus servidores que ha obligado a interrumpir el servicio de forma…",
+   "url": "https://www.xataka.com/seguridad/indra-ha-tenido-que-desconectar-su-plataforma-pagos-ciberataque-ha-puesto-jaque-a-nuek",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
    "fecha": "2026-12-15"
   },
   {
@@ -122,28 +114,20 @@
    "fecha": "2026-12-13"
   },
   {
+   "titulo": "Una especie de nieve de arcilla pudo reunir los ingredientes que dieron origen a la vida en la Tierra",
+   "resumen": "Una reciente hipótesis aborda uno de los grandes enigmas de la Tierra primitiva: ¿cómo se encontraron los ingredientes de la vida si se formaron en lugares distantes?",
+   "url": "https://muyinteresante.okdiario.com/ciencia/particulas-arcilla-origen-vida-tierra.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-14"
+  },
+  {
    "titulo": "Jesús Calleja, sobre sus estudios: \"No fui a la universidad, porque mi universidad ha sido la vida. Pero me hice piloto de aviones y de helicópteros\"",
    "resumen": "Jesús Calleja no necesitó pasar por una facultad para convertirse en el avanturero más conocido de la televisión española. En vez de eso, el presentador fue encadenando distintos oficios…",
    "url": "https://www.genbeta.com/protagonista/jesus-calleja-sus-estudios-no-fui-a-universidad-porque-mi-universidad-ha-sido-vida-me-hice-piloto-aviones-helicopteros",
    "fuente": "Genbeta",
    "tema": "Internet",
    "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
-   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-12"
-  },
-  {
-   "titulo": "Un día como hoy, en 1959",
-   "resumen": "entre Madrid y Barcelona (España) se inaugura el Talgo.",
-   "url": "https://es.wikipedia.org/wiki/Madrid",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
   },
   {
    "titulo": "Buscando materia oscura encontré un cometa",
@@ -154,20 +138,20 @@
    "fecha": "2026-12-09"
   },
   {
-   "titulo": "Ni como los humanos ni como los simios: así caminaba Homo naledi hace 300.000 años",
-   "resumen": "Un estudio analiza los huesos del pie de Homo naledi y revela cómo caminaba este hominino, entre la locomoción humana y la de los grandes simios.",
-   "url": "https://muyinteresante.okdiario.com/historia/locomocion-pie-homo-naledi.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
+   "titulo": "Un día como hoy, en 1959",
+   "resumen": "entre Madrid y Barcelona (España) se inaugura el Talgo.",
+   "url": "https://es.wikipedia.org/wiki/Madrid",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
   },
   {
-   "titulo": "Cómo activar ChatGPT Skydive en España: requisitos y pasos para controlar el Mac solo con la voz",
-   "resumen": "Para manejar un ordenador es necesario utilizar dos elementos: el teclado y el ratón. Puede sustituirse el primero por la voz y el segundo por un touchpad (o una pantalla táctil), pero…",
-   "url": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
-   "fuente": "Xataka",
+   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
+   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
+   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
+   "fuente": "El País",
    "tema": "Tecnología",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-12"
   },
   {
    "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
@@ -178,11 +162,27 @@
    "fecha": "2026-12-14"
   },
   {
+   "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
+   "resumen": "Google ha empezado a desplegar la nueva interfaz de Android Auto que presentó en mayo. El rediseño es de los más profundos que la plataforma ha recibido en mucho tiempo, y de momento solo…",
+   "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
    "titulo": "Ojo, tu próximo teléfono podría tener RAM y almacenamiento de segunda mano",
    "resumen": "La crisis de la RAM y el almacenamiento está llevando a fabricantes de móviles a tomar medidas drásticas para tratar de mitigar el impacto sobre sus productos. Un reciente reporte de…",
    "url": "https://hipertextual.com/mobile/mas-moviles-usaran-ram-de-segunda-mano-en-2027/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Ni como los humanos ni como los simios: así caminaba Homo naledi hace 300.000 años",
+   "resumen": "Un estudio analiza los huesos del pie de Homo naledi y revela cómo caminaba este hominino, entre la locomoción humana y la de los grandes simios.",
+   "url": "https://muyinteresante.okdiario.com/historia/locomocion-pie-homo-naledi.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
    "fecha": "2026-12-15"
   },
   {
@@ -194,12 +194,12 @@
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
-   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+   "titulo": "El hombre que abrió el sepulcro de Cristóbal Colón: ni un dato publicado en 23 años y acusaciones de vender humo",
+   "resumen": "El científico José Antonio Lorente, que extrajo el supuesto ADN del navegante en 2003 y sugiere que era valenciano, sigue retrasando la publicación de sus análisis",
+   "url": "https://elpais.com/ciencia/2026-12-12/el-hombre-que-oculta-el-supuesto-adn-de-cristobal-colon-desde-hace-23-anos.html",
    "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-14"
+   "tema": "Ciencia",
+   "fecha": "2026-12-12"
   },
   {
    "titulo": "Un día como hoy, en 2006",
@@ -210,28 +210,12 @@
    "fecha": ""
   },
   {
-   "titulo": "El hombre que abrió el sepulcro de Cristóbal Colón: ni un dato publicado en 23 años y acusaciones de vender humo",
-   "resumen": "El científico José Antonio Lorente, que extrajo el supuesto ADN del navegante en 2003 y sugiere que era valenciano, sigue retrasando la publicación de sus análisis",
-   "url": "https://elpais.com/ciencia/2026-12-12/el-hombre-que-oculta-el-supuesto-adn-de-cristobal-colon-desde-hace-23-anos.html",
+   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
    "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-12"
-  },
-  {
-   "titulo": "¿Afecta el estado del animal a la calidad de la carne?",
-   "resumen": "El estrés previo al sacrificio puede cambiar el color, la jugosidad y la textura de la carne. No siempre lo hace igual, y a veces el paladar ni lo nota.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/estado-animal-calidad-carne.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "OPPO Watch 5, análisis: cuando ser un reloj correcto empieza a jugar en tu contra",
-   "resumen": "Hay relojes que te recuerdan constantemente que los llevas puestos y otros ( los mejores , si me preguntáis a mí) que desaparecen de la muñeca. El OPPO Watch 5 es de los segundos. El nuevo…",
-   "url": "https://www.xataka.com/analisis/oppo-watch-5-analisis-caracteristicas-precio-especificaciones",
-   "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-14"
   },
   {
    "titulo": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
@@ -240,7 +224,23 @@
    "fuente": "BBC Mundo",
    "tema": "Mundo",
    "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Juan Garat, almirante de la Armada española: “El 15 o el 20% de la dotación, a la hora de salir a las operaciones, decide que no va porque prefiere…",
+   "resumen": "España está invirtiendo miles de millones de euros en construir una de las flotas militares más avanzadas de Europa. Sin embargo, en opinión del almirante retirado Juan Rodríguez Garat…",
+   "url": "https://www.xataka.com/magnet/juan-garat-almirante-armada-espanola-15-20-dotacion-a-hora-salir-a-operaciones-decide-que-no-va-porque-prefiere-quedarse-familia",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Ahora tienes que pagar para jugar al Solitario de Windows sin ver anuncios",
+   "resumen": "El Solitario de Windows supo ser un juego extremadamente adictivo para cualquiera con acceso a un PC, especialmente durante la década del noventa. Fue un favorito de los usuarios desde su…",
+   "url": "https://hipertextual.com/software/solitario-de-windows-anuncios-suscripcion/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-14"
   }
  ],
- "generatedAt": "2026-12-15T15:18:01.026Z"
+ "generatedAt": "2026-12-15T15:19:34.643Z"
 }
