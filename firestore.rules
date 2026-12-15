@@ -72,6 +72,20 @@ service cloud.firestore {
           && request.resource.data.photo is string && request.resource.data.photo.size() <= 700000;
         allow delete: if isMember(hid);
       }
+
+      // Avisos: cada celular registra su suscripción con el id "{uid}_{huella}". La leen los dos integrantes
+      // (el servidor de avisos la consulta con el ingreso de quien llama) y cualquiera de los dos puede
+      // borrar registros viejos. Solo se puede escribir un registro propio.
+      match /push/{subId} {
+        allow read: if isMember(hid);
+        allow create, update: if isMember(hid)
+          && request.resource.data.uid == request.auth.uid
+          && subId.matches(request.auth.uid + '_[0-9a-f]{12}')
+          && request.resource.data.keys().hasOnly(['uid', 'subJson', 'updatedAt'])
+          && request.resource.data.subJson is string && request.resource.data.subJson.size() < 2000
+          && request.resource.data.updatedAt is number;
+        allow delete: if isMember(hid);
+      }
     }
   }
 }

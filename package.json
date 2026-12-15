@@ -8,7 +8,7 @@
     "build": "node build.mjs",
     "contenido": "node scripts/update-content.mjs",
     "servir": "node scripts/serve.mjs",
-    "test": "node --test tests/content.test.mjs",
+    "test": "node --test tests/content.test.mjs tests/push.test.mjs tests/client-push.test.mjs tests/sw.test.mjs",
     "iconos": "python3 scripts/make-icons.py"
   },
   "dependencies": {

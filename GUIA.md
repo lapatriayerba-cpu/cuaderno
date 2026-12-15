@@ -79,6 +79,20 @@ Hacé esto **primero**, antes de crear la cuenta, porque la app instalada guarda
 
 El código sirve **mientras el cuaderno tiene una sola persona**; cuando se une la segunda queda cerrado. Pasalo solo por un canal privado.
 
+## Paso 6 · Avisos al celular (opcional)
+
+Cuando uno deja algo en **Cusi** o agrega una **tarea** o una **compra**, al otro le llega una notificación. La agenda es privada y nunca avisa. Funciona con un mini servidor gratis en Cloudflare (`worker/avisos.js`), sin tarjeta.
+
+1. Cuenta gratis en [cloudflare.com](https://dash.cloudflare.com/sign-up) y, en **Workers & Pages**, **Create** → **Hello World** → nombre `avisos` → **Deploy** → **Edit code**.
+2. Borrá todo el código de ejemplo, pegá el contenido de `worker/avisos.js` y tocá **Deploy**.
+3. En **Settings** → **Variables and Secrets** → **Add**: tipo **Secret**, nombre `VAPID_PRIVATE_KEY`, y como valor la clave privada de los avisos (no está en el repositorio: se guarda aparte). **Deploy**.
+4. Abrí `https://avisos.TU-SUBDOMINIO.workers.dev/selftest`: tiene que decir `"ok": true`.
+5. En `public/config.js`, agregá dentro de `window.CUADERNO_CONFIG` la línea `push: { workerUrl: "https://avisos.TU-SUBDOMINIO.workers.dev", vapidPublicKey: "..." }` (la clave pública es la que aparece en `worker/avisos.js`).
+6. En Firebase, publicá las reglas de `firestore.rules` (se agregó la parte de `push`).
+7. **En cada iPhone:** abrí la app desde el ícono del inicio (no desde Safari) → tu inicial arriba → **Activar avisos** → **Permitir**. Después **Probar aviso**.
+
+Requisitos: iPhone con iOS 16.4 o más nuevo y la app agregada al inicio. Si un celular no activó los avisos, a ese celular no le llega nada. Si estás sin internet cuando dejás algo, el aviso sale cuando vuelve la conexión.
+
 ---
 
 ## Si algo no anda
@@ -86,6 +100,8 @@ El código sirve **mientras el cuaderno tiene una sola persona**; cuando se une 
 - **Dice "Modo demo" arriba:** `config.js` todavía tiene `firebase: null` o los datos pegados están incompletos.
 - **"Firebase no dejó guardar" o "Missing or insufficient permissions":** las reglas del paso 2.6 no están publicadas o se pegaron cortadas.
 - **Las recetas o noticias dicen "Todavía no hay":** en el repositorio, pestaña **Actions** → **Publicar** → **Run workflow**. Mirá el registro del paso *Traer recetas y noticias*: ahí figura qué fuente falló y por qué. Si una web cambió su dirección de feed, se corrige en `scripts/update-content.mjs` (listas `RECIPE_FEEDS` y `NEWS_FEEDS`).
+- **"Activar avisos" no aparece en la cuenta:** falta el paso 6 (`push` en `config.js`) o la app no se abrió desde el ícono del inicio.
+- **Los avisos no llegan:** en la cuenta tocá **Probar aviso**. Si no llega, revisá `.../selftest` del servidor y que los dos hayan tocado **Activar avisos**. En el iPhone, Ajustes → Notificaciones → Cuaderno de a dos tiene que estar permitido (y sin Modo Concentración).
 - **Cambió algo en la app y no lo ves:** cerrá la app desde el selector de apps del iPhone y abrila de nuevo. Se actualiza sola en el siguiente arranque.
 - **Si un nombre de menú de GitHub o Firebase cambió,** buscá el equivalente: ambos mueven botones de vez en cuando.
 
@@ -97,7 +113,7 @@ Requiere [Node.js](https://nodejs.org) 22 o más nuevo.
 npm install
 npm run build
 npm run servir     # abre http://localhost:4173/  (agregá ?demo al final para el modo demo)
-npm test           # prueba el script de recetas y noticias
+npm test           # prueba el script de recetas y noticias, el servidor de avisos y la parte de avisos de la app
 ```
 
 ## Qué es y qué no es
