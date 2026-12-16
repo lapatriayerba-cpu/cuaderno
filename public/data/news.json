@@ -1,21 +1,21 @@
 {
- "day": 20802,
+ "day": 20803,
  "items": [
   {
-   "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
-   "resumen": "Para profesionales como médicos o programadores, depender de la inteligencia artificial erosiona habilidades que costó años adquirir. Los expertos alertan de un riesgo aún mayor: que los…",
-   "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-06"
+   "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
+   "resumen": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
+   "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-15"
   },
   {
-   "titulo": "Un día como hoy, en 1946",
-   "resumen": "Tailandia se convierte en el miembro número 55 de la ONU.",
-   "url": "https://es.wikipedia.org/wiki/Tailandia",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
+   "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
+   "resumen": "Muse, lanzada en Europa el 7 de diciembre, promete ayudar con múltiples aspectos de la vida digital: desde organizar calendarios hasta hacer la compra",
+   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-09"
   },
   {
    "titulo": "El desarrollo de embriones de ratón fuera del útero hasta la mitad de la gestación abre la posibilidad de hacerlo en humanos",
@@ -26,17 +26,161 @@
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "Por qué el kril antártico es una de las criaturas más importantes del planeta (aunque mucha gente nunca ha oído hablar de él)",
-   "resumen": "De él depende buena parte de la vida de Antártida: sostiene una cadena alimentaria esencial y desempeña un papel clave en el equilibrio del planeta.",
-   "url": "https://www.bbc.com/mundo/articles/cmn0dg9jxk86o?at_medium=RSS&at_campaign=rss",
+   "titulo": "Un día como hoy, en 1935",
+   "resumen": "en España se constituye el Frente Popular, liderado por Manuel Azaña y formado por republicanos, socialistas, comunistas y nacionalistas vascos.",
+   "url": "https://es.wikipedia.org/wiki/Frente_popular",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Juan José Ebenezer, mecánico: \"Lo que nosotros los técnicos te aconsejamos\" es cambiar la correa de distribución cada 100.000 kilómetros o cada 5 años",
+   "resumen": "La correa de distribución es una de las piezas de tu coche que conviene tener revisada y cambiada, porque si se rompe con el motor en marcha puedes terminar teniendo una avería grave del…",
+   "url": "https://www.genbeta.com/truco/juan-jose-ebenezer-mecanico-que-nosotros-tecnicos-te-aconsejamos-cambiar-correa-distribucion-cada-100-000-kilometros-cada-5-anos",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "LG pone más fácil estrenar monitor gaming esta Navidad con la rebaja de su UltraGear 27GX704A-B",
+   "resumen": "Con un panel OLED QHD de 2560 x 1440 píxeles con tecnología Micro Lens Array, frecuencia de actualización de 240 Hz y un tiempo de respuesta de apenas 0,03 ms GtG por sólo 349€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/lg-pone-mas-facil-estrenar-monitor-gaming-esta-navidad-con-la-rebaja-de-su-ultragear-27gx704a-b.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Javier Pastor, dueño de un coche eléctrico sin cargador en casa: \"Jamás me he arrepentido, el estrés de las cargas se desvaneció enseguida\"",
+   "resumen": "Javier Pastor es, desde hace unos meses, orgulloso propietario de un Tesla Model Y. Pero si eres un habitual lector de Xataka seguro que ya sabrás que no sólo es nuestro compañero, es uno…",
+   "url": "https://www.xataka.com/movilidad/javier-pastor-dueno-coche-electrico-cargador-casa-jamas-me-he-arrepentido-estres-cargas-se-desvanecio-enseguida",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
+   "resumen": "Un nuevo NVIDIA Shield TV estaría en camino. Un repositorio de YouTube en GitHub ha revelado la existencia de un dispositivo impulsado por Android 16 que sería el sucesor del reproductor…",
+   "url": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
+   "resumen": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos.",
+   "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "España y Europa tratan de acelerar su paso a la criptografía postcuántica tras la alerta de EE UU",
+   "resumen": "El anuncio de que la IA amenaza con romper la seguridad de internet en breve pone contra las cuerdas los planes nacionales",
+   "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-07"
+  },
+  {
+   "titulo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
+   "resumen": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
+   "url": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-11"
+  },
+  {
+   "titulo": "Un día como hoy, en 1914",
+   "resumen": "Reino Unido convierte a la fuerza a Egipto en un «protectorado».",
+   "url": "https://es.wikipedia.org/wiki/Reino_Unido",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Lara Ferreiro, psicóloga: “La casa en Moaña de Feijóo refleja la 'teoría de la restauración mental', porque favorece su recuperación mental gracias…",
+   "resumen": "La casa de Moaña en la que Alberto Núñez Feijóo pasa temporadas con Eva Cárdenas tiene un jardín y está cerca del mar. A partir de ello, la psicóloga Lara Ferreiro explica cómo puede ser…",
+   "url": "https://www.genbeta.com/protagonista/lara-ferreiro-psicologa-casa-moana-feijoo-refleja-teoria-restauracion-mental-porque-favorece-su-recuperacion-mental-gracias-a-algunos-paisajes-como-mar-jardin",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "El Mediterráneo devuelve parte de una antigua ciudad de la Edad del Bronce que escondía un auténtico «tesoro» de piedra bajo sus aguas",
+   "resumen": "Las corrientes marinas han dejado al descubierto parte de un antiguo enclave comercial de la Edad del Bronce, con viviendas, tumbas y evidencias de una intensa actividad marítima.",
+   "url": "https://muyinteresante.okdiario.com/historia/ciudad-sumergida-mediterraneo-edad-bronce-tel-nami.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
+   "resumen": "En los últimos días hemos hablado de tarjetas robadas, de aerolíneas con datos en manos de terceros y de ministerios desconectados de urgencia. Es normal sentirse inseguro si la…",
+   "url": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
+   "resumen": "OpenAI ha lanzado una actualización para ChatGPT que le permitirá controlar tu ordenador a una velocidad nunca antes vista. Conocida como Skydive, esta interfaz puede controlar…",
+   "url": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
+   "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo.",
+   "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "La \"borrasca más potente\" llega a España este fin de semana: frío polar, lluvias intensas y hasta 30 cm de nieve en la montaña",
-   "resumen": "Vienen días duros. Por un lado, España sufrirá el sábado 19 de diciembre \"la borrasca más potente\", según Meteored . Por el otro, la nieve tiene otros planes. Según los modelos, el sábado…",
-   "url": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
+   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Europa da el primer paso para tener su propia nave espacial tripulada",
+   "resumen": "Los 23 países de la Agencia Espacial Europea acuerdan un proyecto para ganar independencia frente a Estados Unidos",
+   "url": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Un día como hoy, en 1773",
+   "resumen": "en Boston (Estados Unidos), un grupo de colonos disfrazados de indios mohawk escalan los navíos británicos cargados de cajas de té y las arrojan al mar, lo que supone el inicio de la…",
+   "url": "https://es.wikipedia.org/wiki/Boston",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Dario Amodei, Persona del Año de TIME, maneja el estrés alimentando a sus gallinas y hablando con su caballo",
+   "resumen": "Cuando Dario Amodei pasa unos días en su casa de vacaciones en Italia y tiene que tomar alguna decisión importante, le gusta pasar un rato con Calypso, su caballo. El director ejecutivo de…",
+   "url": "https://www.genbeta.com/actualidad/dario-amodei-persona-ano-time-maneja-estres-alimentando-a-sus-gallinas-hablando-su-caballo",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "¿Cuál sería el aspecto de las formas de vida de otro planeta?",
+   "resumen": "Nadie sabe qué aspecto tendría un ser vivo de otro mundo, pero la física, la química y la evolución permiten descartar algunas cosas y apostar, con prudencia, por otras.",
+   "url": "https://muyinteresante.okdiario.com/ciencia/aspecto-vida-otro-planeta.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
+   "resumen": "Si algo caracteriza a la Unión Europea es que no suele darse prisa al tomar decisiones. Todo lo contrario: Bruselas es aficionada a los tiempos pausados y la burocracia, a menudo a costa…",
+   "url": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
    "fuente": "Xataka",
    "tema": "Tecnología",
    "fecha": "2026-12-15"
@@ -50,164 +194,20 @@
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "Ni como los humanos ni como los simios: así caminaba Homo naledi hace 300.000 años",
-   "resumen": "Un estudio analiza los huesos del pie de Homo naledi y revela cómo caminaba este hominino, entre la locomoción humana y la de los grandes simios.",
-   "url": "https://muyinteresante.okdiario.com/historia/locomocion-pie-homo-naledi.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El ganadero que tiene que derribar su plaza privada para capeas por ilegal, pero que quiere moverla unos metros en un terreno protegido de la sierra…",
-   "resumen": "En la finca El Prado de la Guapa , en las afueras de Los Molinos (Madrid), hay una pequeña plaza de toros. Está cerca de las vías del tren. Se han celebrado capeas y otros festejos…",
-   "url": "https://www.genbeta.com/espana/ganadero-que-tiene-que-derribar-su-plaza-privada-para-capeas-ilegal-que-quiere-moverla-unos-metros-terreno-protegido-sierra-guadarrama",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
-   "resumen": "Muse, lanzada en Europa el 7 de diciembre, promete ayudar con múltiples aspectos de la vida digital: desde organizar calendarios hasta hacer la compra",
-   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-09"
-  },
-  {
-   "titulo": "Un día como hoy, en 1995",
-   "resumen": "en Madrid (España), los Estados miembros de la Unión Europea acuerdan la creación de una moneda común europea, el euro.",
-   "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Europea",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Las nubes tropicales salen cada vez más de noche y eso no es bueno para el planeta",
-   "resumen": "La radiación solar aumenta durante el día y la superficie no puede disipar el calor por la nubosidad nocturna",
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/las-nubes-tropicales-salen-cada-vez-mas-de-noche-y-eso-no-es-bueno-para-el-planeta.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Más venezolanos regresando que saliendo de su país: qué hay detrás de esta nueva tendencia",
-   "resumen": "Por segundo año consecutivo, fueron más los venezolanos que retornaron al país que los que se fueron.",
-   "url": "https://www.bbc.com/mundo/watch/cmz74xl3x7eeo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Ahora sí que sí: SpaceX ha anunciado la fecha del vuelo 16 de Starship (y será pronto)",
-   "resumen": "Por fin, SpaceX ha anunciado una fecha para el vuelo 16 de Starship. Si bien había conjeturas que apuntaban al 16 de diciembre, la compañía de Elon Musk ha anunciado que, si reciben la…",
-   "url": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
-   "resumen": "Dario Amodei, uno de los personajes más influyentes en el desarrollo de la inteligencia artificial, admitió que no entiende del todo esa tecnología. El director ejecutivo de Anthropic…",
-   "url": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "La leucemia puede tener una historia oculta de más de 50 años que comienza con una mutación genética antes de los 20",
-   "resumen": "Un estudio reconstruye la evolución de las células precursoras de la leucemia y revela cómo la acumulación de mutaciones acelera su expansión durante décadas.",
-   "url": "https://muyinteresante.okdiario.com/salud/leucemia-mieloide-aguda-mutaciones-geneticas-evolucion-celular.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Detienen a un hombre por hacerse pasar durante 12 años por estudiante para evitar pagar el impuesto municipal: utilizaba documentos falsos para…",
-   "resumen": "El 9 de mayo de 2013, Vishal Kumar Gandhi terminó sus estudios en la London School of Business and Finance, donde llevaba matriculado desde septiembre de 2011. Sin embargo, durante los…",
-   "url": "https://www.genbeta.com/actualidad/detienen-a-hombre-hacerse-pasar-durante-12-anos-estudiante-para-evitar-pagar-impuesto-municipal-utilizaba-documentos-falsos-para-reclamar-descuentos-valor-17-880-euros",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
-   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-12"
-  },
-  {
-   "titulo": "Un día como hoy, en 1959",
-   "resumen": "entre Madrid y Barcelona (España) se inaugura el Talgo.",
-   "url": "https://es.wikipedia.org/wiki/Madrid",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Qué tienen en común el rey Arturo, Edipo, Māui y Krishna: esta es la receta usada para fabricar a (casi) todos los héroes",
-   "resumen": "Un nuevo estudio compara las historias de 36 grandes héroes y concluye que la hazaña lo define, que la fórmula nació en el Mediterráneo oriental y que solo uno de ellos podría haber existido",
-   "url": "https://elpais.com/ciencia/2026-12-09/que-tienen-en-comun-el-rey-arturo-edipo-maui-y-krishna-esta-es-la-receta-usada-para-fabricar-a-casi-todos-los-heroes.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-09"
-  },
-  {
-   "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
-   "resumen": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración.",
-   "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
+   "titulo": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
+   "resumen": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
+   "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "Los mejores chollos en Amazon hoy, 15 de diciembre",
-   "resumen": "La semana previa a la Navidad sigue repleta de chollos en Amazon que llegan a tiempo para Nochebuena. Estas son las mejores ofertas disponibles hoy, martes 15 de diciembre. Amazon Alexa…",
-   "url": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "La nueva función de Claude convierte la IA en widgets para tu móvil",
-   "resumen": "Claude ahora puede crear widgets personalizados para la pantalla de inicio de tu iPhone o Android a partir de instrucciones en lenguaje natural. Anthropic lanzó una nueva función con la…",
-   "url": "https://hipertextual.com/inteligencia-artificial/claude-crea-widgets-iphone-android-ia/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El Xiaomi Electric Scooter 6 Pro baja de precio en los últimos días del año y refuerza su dominio",
-   "resumen": "Con una potencia máxima de 1.000 W, neumáticos todoterreno de 12'', tres modos de conducción y una autonomía de hasta 70 km por sólo 349€.",
-   "url": "https://muyinteresante.okdiario.com/bazar/el-xiaomi-electric-scooter-6-pro-baja-de-precio-en-los-ultimos-dias-del-ano-y-refuerza-su-dominio.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Dario Amodei, Persona del Año de TIME, maneja el estrés alimentando a sus gallinas y hablando con su caballo",
-   "resumen": "Cuando Dario Amodei pasa unos días en su casa de vacaciones en Italia y tiene que tomar alguna decisión importante, le gusta pasar un rato con Calypso, su caballo. El director ejecutivo de…",
-   "url": "https://www.genbeta.com/actualidad/dario-amodei-persona-ano-time-maneja-estres-alimentando-a-sus-gallinas-hablando-su-caballo",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
-   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+   "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
+   "resumen": "Los agentes de IA pueden navegar por Internet, organizar documentos, rellenar formularios y manejar aplicaciones. He probado dos alternativas, una gratuita y otra de pago, para descubrir…",
+   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
    "fuente": "El País",
    "tema": "Tecnología",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "Un día como hoy, en 2006",
-   "resumen": "Air Madrid deja de funcionar dejando a 300 000 pasajeros varados en todo el mundo.",
-   "url": "https://es.wikipedia.org/wiki/Air_Madrid",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
+   "fecha": "2026-12-15"
   },
   {
    "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
@@ -218,29 +218,29 @@
    "fecha": "2026-12-13"
   },
   {
-   "titulo": "US$3 millones para su asistente y sus acciones a obras benéficas: cómo se distribuirá la fortuna del fallecido multimillonario Warren Buffett",
-   "resumen": "Buffett deja una fortuna estimada en US$157.000 millones y sus tres hijos heredarán solo una fracción.",
-   "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
+   "titulo": "Un día como hoy, en 1966",
+   "resumen": "en Nueva York, la Asamblea General de las Naciones Unidas adopta el Pacto Internacional de Derechos Civiles y Políticos y Pacto Internacional de Derechos Económicos, Sociales y Culturales.",
+   "url": "https://es.wikipedia.org/wiki/Nueva_York",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Sonia Ferrer, presentadora (49 años): “Convivo con cuatro perros, dos caballos, un poni, dos cabras y cinco gallinas”",
+   "resumen": "Sonia Ferrer nació y creció en Barcelona, cerca del mar, y cuando se trasladó a Madrid por trabajo no terminó de acostumbrarse a la vida en la capital. Decidió comprarse una casa en la…",
+   "url": "https://www.genbeta.com/actualidad/sonia-ferrer-presentadora-49-anos-convivo-cuatro-perros-dos-caballos-poni-dos-cabras-cinco-gallinas",
+   "fuente": "Genbeta",
+   "tema": "Internet",
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
-   "resumen": "Hoy en día, no es tan habitual como nos gustaría que los teléfonos incluyan espacio para tarjetas microSD. De hecho, los mejores móviles del mercado rara vez suelen ofrecer este tipo de…",
-   "url": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
+   "titulo": "Ni como los humanos ni como los simios: así caminaba Homo naledi hace 300.000 años",
+   "resumen": "Un estudio analiza los huesos del pie de Homo naledi y revela cómo caminaba este hominino, entre la locomoción humana y la de los grandes simios.",
+   "url": "https://muyinteresante.okdiario.com/historia/locomocion-pie-homo-naledi.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
    "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "TikTok llega a Disney+ con vídeos cortos de ‘Avengers: Doomsday’",
-   "resumen": "Disney ha anunciado una colaboración con TikTok para añadir vídeos cortos a su servicio de streaming. El gigante de Hollywood lanzó una iniciativa conocida como TikTok on Disney+, la cual…",
-   "url": "https://hipertextual.com/cine-television/tiktok-disney-plus-videos-app/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-14"
   }
  ],
- "generatedAt": "2026-12-15T20:12:10.096Z"
+ "generatedAt": "2026-12-16T07:14:21.844Z"
 }
