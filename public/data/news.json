@@ -1,132 +1,148 @@
 {
- "day": 20803,
+ "day": 20804,
  "items": [
   {
-   "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
-   "resumen": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
-   "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
+   "titulo": "Muse, el agente de IA de Meta, ya tiene app para Windows",
+   "resumen": "La apuesta de Meta por Muse, su agente de IA dotado de funciones muy versátiles y dueño de un avatar adorable, está pagando con creces. Si bien su despliegue se dio originalmente en…",
+   "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
-   "resumen": "Muse, lanzada en Europa el 7 de diciembre, promete ayudar con múltiples aspectos de la vida digital: desde organizar calendarios hasta hacer la compra",
-   "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
+   "titulo": "Una inteligencia artificial ayuda a crear una aleación metálica que conserva una gran resistencia a casi 2.000 grados",
+   "resumen": "En el taller queremos que el metal cambie de forma sin romperse. Dentro de un motor de avión, que la mantenga pese al calor. ¿Cómo se concilian dos exigencias tan distintas?",
+   "url": "https://muyinteresante.okdiario.com/ciencia/inteligencia-artificial-aleacion-metalica-resiste-2000-grados.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "\"Avengers Doomsday es una película perezosa, pero ofrece a los fans justo lo que quieren\": la crítica de la BBC sobre la nueva entrega de Marvel",
+   "resumen": "El reencuentro más reciente del equipo de los \"Vengadores\" reúne a casi todos los personajes de Marvel que han aparecido en pantalla, pero \"peca de ser conservador\".",
+   "url": "https://www.bbc.com/mundo/articles/cmrlgywpr3rxo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Las brechas de datos en las empresas se triplican en un año: “Los ciberataques constantes ya son la normalidad”",
+   "resumen": "Dos incidentes sacuden los sistemas de pago en España, ¿por qué se dispara la ciberdelincuencia en los pagos digitales? ¿Están en peligro nuestros pagos con tarjeta?",
+   "url": "https://elpais.com/tecnologia/2026-12-16/las-brechas-de-datos-en-las-empresas-se-triplican-en-un-ano-los-ciberataques-constantes-ya-son-la-normalidad.html",
    "fuente": "El País",
    "tema": "Tecnología",
-   "fecha": "2026-12-09"
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "El desarrollo de embriones de ratón fuera del útero hasta la mitad de la gestación abre la posibilidad de hacerlo en humanos",
-   "resumen": "Los métodos reproducen en el laboratorio hasta nueve días y medio de desarrollo embrionario, cuando el corazón ya late y la sangre circula",
-   "url": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-14"
+   "titulo": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
+   "resumen": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en…",
+   "url": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "Un día como hoy, en 1935",
-   "resumen": "en España se constituye el Frente Popular, liderado por Manuel Azaña y formado por republicanos, socialistas, comunistas y nacionalistas vascos.",
-   "url": "https://es.wikipedia.org/wiki/Frente_popular",
+   "titulo": "Sanidad anuncia casi seis meses de desabastecimiento para uno de los fármacos más usados en la hipertensión",
+   "resumen": "En los últimos meses estamos viendo cómo en las farmacias españolas hay desabastecimiento de algunos fármacos que son muy usados entre la población, como por ejemplo ocurre con el…",
+   "url": "https://www.xataka.com/medicina-y-salud/sanidad-anuncia-casi-seis-meses-desabastecimiento-para-uno-farmacos-usados-hipertension",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-17"
+  },
+  {
+   "titulo": "Un día como hoy, en 1973",
+   "resumen": "en el Aeropuerto de Roma-Fiumicino un atentado contra un vuelo de Pan American World Airways provoca 32 muertos.",
+   "url": "https://es.wikipedia.org/wiki/Aeropuerto_de_Roma-Fiumicino",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Juan José Ebenezer, mecánico: \"Lo que nosotros los técnicos te aconsejamos\" es cambiar la correa de distribución cada 100.000 kilómetros o cada 5 años",
-   "resumen": "La correa de distribución es una de las piezas de tu coche que conviene tener revisada y cambiada, porque si se rompe con el motor en marcha puedes terminar teniendo una avería grave del…",
-   "url": "https://www.genbeta.com/truco/juan-jose-ebenezer-mecanico-que-nosotros-tecnicos-te-aconsejamos-cambiar-correa-distribucion-cada-100-000-kilometros-cada-5-anos",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-15"
+   "titulo": "El mapa más detallado del cerebro del ratón revela reglas geométricas ocultas en el órgano del pensamiento",
+   "resumen": "Una iniciativa milmillonaria ilumina los circuitos neuronales de un ser vivo con una profundidad sin precedentes",
+   "url": "https://elpais.com/ciencia/2026-12-16/el-mapa-mas-detallado-del-cerebro-del-raton-revela-reglas-geometricas-ocultas-en-el-organo-del-pensamiento.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "LG pone más fácil estrenar monitor gaming esta Navidad con la rebaja de su UltraGear 27GX704A-B",
-   "resumen": "Con un panel OLED QHD de 2560 x 1440 píxeles con tecnología Micro Lens Array, frecuencia de actualización de 240 Hz y un tiempo de respuesta de apenas 0,03 ms GtG por sólo 349€.",
-   "url": "https://muyinteresante.okdiario.com/bazar/lg-pone-mas-facil-estrenar-monitor-gaming-esta-navidad-con-la-rebaja-de-su-ultragear-27gx704a-b.html",
+   "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
+   "resumen": "Apple parece estar dejando morir al Vision Pro, sin que por ahora exista un anuncio o despedida formal. Un nuevo reporte de Bloomberg indica que apenas un puñado tiendas de la empresa en…",
+   "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Arqueólogos descubren que las inquietantes máscaras de bronce de una antigua civilización china no tenían el aspecto que imaginábamos",
+   "resumen": "El análisis de 101 objetos de Sanxingdui revela la importancia de la seda en los rituales del antiguo reino de Shu y abre nuevas preguntas sobre su posible escritura.",
+   "url": "https://muyinteresante.okdiario.com/historia/mascaras-bronce-sanxingdui-seda-rituales-antigua-china.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "Javier Pastor, dueño de un coche eléctrico sin cargador en casa: \"Jamás me he arrepentido, el estrés de las cargas se desvaneció enseguida\"",
-   "resumen": "Javier Pastor es, desde hace unos meses, orgulloso propietario de un Tesla Model Y. Pero si eres un habitual lector de Xataka seguro que ya sabrás que no sólo es nuestro compañero, es uno…",
-   "url": "https://www.xataka.com/movilidad/javier-pastor-dueno-coche-electrico-cargador-casa-jamas-me-he-arrepentido-estres-cargas-se-desvanecio-enseguida",
+   "titulo": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
+   "resumen": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
+   "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+   "resumen": "El físico y emprendedor ha logrado que su startup, que protagonizó la mayor salida a Bolsa de la historia, adelante a gigantes como Google o OpenAI en la carrera de la inteligencia…",
+   "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-11"
+  },
+  {
+   "titulo": "Paloma San Miguel, fontanera: \"Se gana mucho dinero; nuestros jóvenes que se metan en oficios, si pueden en fontanería mejor\"",
+   "resumen": "Hace cuatro años, Paloma San Miguel compró una casa en ruinas en Segovia por 18.000 euros. Hasta entonces se había dedicado al sector textil, pero quería encargarse ella misma de parte de…",
+   "url": "https://www.genbeta.com/actualidad/paloma-san-miguel-fontanera-se-gana-mucho-dinero-nuestros-jovenes-que-se-metan-oficios-pueden-fontaneria-mejor",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
+   "resumen": "Si pagaste por internet a finales de noviembre tecleando los datos de tu tarjeta, es posible que estos días te preguntes si sigue siendo segura. Redsys, la empresa de los bancos que…",
+   "url": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
    "fuente": "Xataka",
    "tema": "Tecnología",
    "fecha": "2026-12-16"
   },
   {
-   "titulo": "Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
-   "resumen": "Un nuevo NVIDIA Shield TV estaría en camino. Un repositorio de YouTube en GitHub ha revelado la existencia de un dispositivo impulsado por Android 16 que sería el sucesor del reproductor…",
-   "url": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
-   "resumen": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos.",
-   "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "España y Europa tratan de acelerar su paso a la criptografía postcuántica tras la alerta de EE UU",
-   "resumen": "El anuncio de que la IA amenaza con romper la seguridad de internet en breve pone contra las cuerdas los planes nacionales",
-   "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-07"
-  },
-  {
-   "titulo": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
-   "resumen": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
-   "url": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-11"
-  },
-  {
-   "titulo": "Un día como hoy, en 1914",
-   "resumen": "Reino Unido convierte a la fuerza a Egipto en un «protectorado».",
-   "url": "https://es.wikipedia.org/wiki/Reino_Unido",
+   "titulo": "Un día como hoy, en 546",
+   "resumen": "en Italia, los ostrogodos del rey Totila conquistan Roma.",
+   "url": "https://es.wikipedia.org/wiki/Pueblo_ostrogodo",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Lara Ferreiro, psicóloga: “La casa en Moaña de Feijóo refleja la 'teoría de la restauración mental', porque favorece su recuperación mental gracias…",
-   "resumen": "La casa de Moaña en la que Alberto Núñez Feijóo pasa temporadas con Eva Cárdenas tiene un jardín y está cerca del mar. A partir de ello, la psicóloga Lara Ferreiro explica cómo puede ser…",
-   "url": "https://www.genbeta.com/protagonista/lara-ferreiro-psicologa-casa-moana-feijoo-refleja-teoria-restauracion-mental-porque-favorece-su-recuperacion-mental-gracias-a-algunos-paisajes-como-mar-jardin",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-15"
+   "titulo": "‘Nature’ retira el estudio que vendió como un éxito la terapia génica que mató a una niña en China",
+   "resumen": "El máximo responsable del ensayo, que recibió dinero de la familia para realizar el tratamiento experimental, ha sido despedido e inhabilitado durante cinco años",
+   "url": "https://elpais.com/ciencia/2026-12-16/nature-retira-el-estudio-que-vendio-como-un-exito-la-terapia-genica-que-mato-a-una-nina-en-china.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "El Mediterráneo devuelve parte de una antigua ciudad de la Edad del Bronce que escondía un auténtico «tesoro» de piedra bajo sus aguas",
-   "resumen": "Las corrientes marinas han dejado al descubierto parte de un antiguo enclave comercial de la Edad del Bronce, con viviendas, tumbas y evidencias de una intensa actividad marítima.",
-   "url": "https://muyinteresante.okdiario.com/historia/ciudad-sumergida-mediterraneo-edad-bronce-tel-nami.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
-   "resumen": "En los últimos días hemos hablado de tarjetas robadas, de aerolíneas con datos en manos de terceros y de ministerios desconectados de urgencia. Es normal sentirse inseguro si la…",
-   "url": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
-   "resumen": "OpenAI ha lanzado una actualización para ChatGPT que le permitirá controlar tu ordenador a una velocidad nunca antes vista. Conocida como Skydive, esta interfaz puede controlar…",
-   "url": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
+   "titulo": "‘Avengers: Doomsday’ (★★★☆☆): al caos de Marvel le pueden las prisas pero Chris Evans salva el regreso de los Vengadores",
+   "resumen": "Fans de Marvel, reuníos. Siete largos años después de Endgame, los Vengadores están de vuelta con el estreno de Avengers: Doomsday. La esperada quinta entrega de los Héroes Más Poderosos…",
+   "url": "https://hipertextual.com/cine-television/avengers-doomsday-critica/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-15"
+  },
+  {
+   "titulo": "El Xiaomi Electric Scooter 6 Pro baja de precio en los últimos días del año y refuerza su dominio",
+   "resumen": "Con una potencia máxima de 1.000 W, neumáticos todoterreno de 12'', tres modos de conducción y una autonomía de hasta 70 km por sólo 349€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/el-xiaomi-electric-scooter-6-pro-baja-de-precio-en-los-ultimos-dias-del-ano-y-refuerza-su-dominio.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
    "fecha": "2026-12-15"
   },
   {
@@ -138,109 +154,93 @@
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
-   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+   "titulo": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
+   "resumen": "Una investigación desvela cómo funcionaba una herramienta que seleccionaba de forma autónoma a las víctimas y las atacaba sin que el usuario tuviera que hacer casi nada",
+   "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
    "fuente": "El País",
    "tema": "Tecnología",
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "Europa da el primer paso para tener su propia nave espacial tripulada",
-   "resumen": "Los 23 países de la Agencia Espacial Europea acuerdan un proyecto para ganar independencia frente a Estados Unidos",
-   "url": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Un día como hoy, en 1773",
-   "resumen": "en Boston (Estados Unidos), un grupo de colonos disfrazados de indios mohawk escalan los navíos británicos cargados de cajas de té y las arrojan al mar, lo que supone el inicio de la…",
-   "url": "https://es.wikipedia.org/wiki/Boston",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Dario Amodei, Persona del Año de TIME, maneja el estrés alimentando a sus gallinas y hablando con su caballo",
-   "resumen": "Cuando Dario Amodei pasa unos días en su casa de vacaciones en Italia y tiene que tomar alguna decisión importante, le gusta pasar un rato con Calypso, su caballo. El director ejecutivo de…",
-   "url": "https://www.genbeta.com/actualidad/dario-amodei-persona-ano-time-maneja-estres-alimentando-a-sus-gallinas-hablando-su-caballo",
+   "titulo": "Ya es oficial: Europa cambia las normas y, antes del 24 de diciembre de 2026, los españoles llevarán el DNI, el carnet de conducir y documentos…",
+   "resumen": "Si tenemos instaladas las aplicaciones MiDNI y miDGT en nuestro teléfono, podemos identificarnos ante un agente de policía y mostrarle nuestro permiso de conducir sin sacar la cartera del…",
+   "url": "https://www.genbeta.com/actualidad/oficial-europa-cambia-normas-antes-24-diciembre-2026-espanoles-llevaran-dni-carnet-conducir-documentos-oficiales-cartera-digital-movil",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "¿Cuál sería el aspecto de las formas de vida de otro planeta?",
-   "resumen": "Nadie sabe qué aspecto tendría un ser vivo de otro mundo, pero la física, la química y la evolución permiten descartar algunas cosas y apostar, con prudencia, por otras.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/aspecto-vida-otro-planeta.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
-   "resumen": "Si algo caracteriza a la Unión Europea es que no suele darse prisa al tomar decisiones. Todo lo contrario: Bruselas es aficionada a los tiempos pausados y la burocracia, a menudo a costa…",
-   "url": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
+   "titulo": "Han llegado a Action todas estas luces LED navideñas (desde 0,99 euros) a tiempo para rematar la decoración de casa antes de Nochebuena",
+   "resumen": "Hoy, miércoles 16 de diciembre, como cada semana, Action acaba de renovar su catálogo con las ofertas que estarán disponibles justo siete días. Y siendo esta la semana previa a Nochebuena…",
+   "url": "https://www.xataka.com/seleccion/han-llegado-a-action-todas-estas-luces-led-navidenas-0-99-euros-a-tiempo-para-rematar-decoracion-casa-antes-nochebuena",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-16"
   },
   {
-   "titulo": "Nuevo tráiler de ‘Narnia: El sobrino del mago’ por fin muestra a Aslan, con la voz de Meryl Streep",
-   "resumen": "Narnia: El sobrino del mago acaba de lanzar un nuevo tráiler donde por fin muestra a Aslan, interpretado por Meryl Streep. El avance no solo permite apreciar la apariencia elegida para el…",
-   "url": "https://hipertextual.com/cine-television/narnia-el-sobrino-del-mago-nuevo-trailer-aslan-meryl-streep-voz/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
-   "resumen": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
-   "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-14"
-  },
-  {
-   "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-   "resumen": "Los agentes de IA pueden navegar por Internet, organizar documentos, rellenar formularios y manejar aplicaciones. He probado dos alternativas, una gratuita y otra de pago, para descubrir…",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Colette Delawalla, la científica que lidera el juicio político contra Kennedy: “Aconsejo a los científicos en España que digan no al fascismo”",
-   "resumen": "La psicóloga aparcó su carrera académica para organizar las protestas contra los recortes en ciencia del Gobierno de Trump",
-   "url": "https://elpais.com/ciencia/2026-12-13/colette-delawalla-la-cientifica-que-lidera-el-juicio-politico-contra-kennedy-aconsejo-a-los-cientificos-en-espana-que-digan-no-al-fascismo.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-13"
-  },
-  {
-   "titulo": "Un día como hoy, en 1966",
-   "resumen": "en Nueva York, la Asamblea General de las Naciones Unidas adopta el Pacto Internacional de Derechos Civiles y Políticos y Pacto Internacional de Derechos Económicos, Sociales y Culturales.",
-   "url": "https://es.wikipedia.org/wiki/Nueva_York",
+   "titulo": "Un día como hoy, en 1538",
+   "resumen": "en Roma, el papa Paulo III excomulga a Enrique VIII de Inglaterra.",
+   "url": "https://es.wikipedia.org/wiki/Paulo_III",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Sonia Ferrer, presentadora (49 años): “Convivo con cuatro perros, dos caballos, un poni, dos cabras y cinco gallinas”",
-   "resumen": "Sonia Ferrer nació y creció en Barcelona, cerca del mar, y cuando se trasladó a Madrid por trabajo no terminó de acostumbrarse a la vida en la capital. Decidió comprarse una casa en la…",
-   "url": "https://www.genbeta.com/actualidad/sonia-ferrer-presentadora-49-anos-convivo-cuatro-perros-dos-caballos-poni-dos-cabras-cinco-gallinas",
-   "fuente": "Genbeta",
-   "tema": "Internet",
+   "titulo": "Corchos como proyectiles o por qué hay que tener más cuidado al destapar una botella de champán",
+   "resumen": "Una investigación detalla el caso de un hombre que sufrió una lesión ocular grave por el impacto del tapón de una de estas bebidas espumosas",
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-15/corchos-como-proyectiles-o-por-que-hay-que-tener-mas-cuidado-al-destapar-una-botella-de-champan.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Seis productos Dreame con descuentos de mil euros para regalar estas Navidades: aspiradores, secadores y una máscara antienvejecimiento",
+   "resumen": "Dreame hace tiempo que dejó de ser únicamente una empresa de robots aspiradores. El potencial de la marca es enorme y ya se puede ver el resultado en otras categorías de producto como la…",
+   "url": "https://hipertextual.com/brands/productos-dreame-navidades/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Revolucionario avance tecnológico: científicos del MIT desafían 20 años de ingeniería de nanomateriales y consiguen fabricar estructuras cristalinas…",
+   "resumen": "Investigadores del MIT consiguen fabricar estructuras cristalinas inéditas mediante una técnica de ensamblaje molecular que desafía dos décadas de ingeniería de nanomateriales.",
+   "url": "https://muyinteresante.okdiario.com/tecnologia/mit-descubrimiento-nanoparticulas-oro-nuevos-materiales-cristalinos.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+   "resumen": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
+   "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "Ni como los humanos ni como los simios: así caminaba Homo naledi hace 300.000 años",
-   "resumen": "Un estudio analiza los huesos del pie de Homo naledi y revela cómo caminaba este hominino, entre la locomoción humana y la de los grandes simios.",
-   "url": "https://muyinteresante.okdiario.com/historia/locomocion-pie-homo-naledi.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-15"
+   "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+   "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
+   "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Hipólito, funcionario: “Mi jubilación pintaba fatal, pero vi que era una buena salida en vez de hundirme”",
+   "resumen": "Hipólito había estudiado Arquitectura y, tras trabajar en varios estudios, llegó a montar su propio despacho. Sin embargo, acabó dedicándose a algo bastante diferente: la iluminación en el…",
+   "url": "https://www.genbeta.com/actualidad/hipolito-funcionario-mi-jubilacion-pintaba-fatal-vi-que-era-buena-salida-vez-hundirme",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+   "resumen": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas…",
+   "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-16"
   }
  ],
- "generatedAt": "2026-12-16T07:14:21.844Z"
+ "generatedAt": "2026-12-17T07:14:59.286Z"
 }
