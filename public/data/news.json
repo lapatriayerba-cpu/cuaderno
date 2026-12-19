@@ -1,178 +1,194 @@
 {
- "day": 20805,
+ "day": 20806,
  "items": [
   {
-   "titulo": "Tener un mayordomo siempre me ha parecido cosa de ricos. Ahora tengo tres en el móvil y dos me salen gratis",
-   "resumen": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno…",
-   "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
+   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
+   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-12"
+  },
+  {
+   "titulo": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros",
+   "resumen": "Los mini PC suelen asociarse a equipos de oficina o centros multimedia baratos, pero el nuevo Asus ProArt GR1X juega en una liga completamente distinta: es una estación de trabajo…",
+   "url": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "\"Nos despedimos de ella porque pensábamos que se moría\": la bebé española salvada gracias a unos diminutos pulmones de una donante",
-   "resumen": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más…",
-   "url": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Adobe por fin te dejará desactivar la IA en Photoshop y Lightroom",
-   "resumen": "Adobe añadirá una nueva opción para desactivar la inteligencia artificial de sus aplicaciones Creative Cloud. En un paso que podría parecer extraño si consideramos la inversión en esta…",
-   "url": "https://hipertextual.com/inteligencia-artificial/adobe-desactivar-ia-photoshop-lightroom/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
+   "titulo": "¿Caníbales o algo más? El misterio de los cazadores neandertales que arrancaban la carne y el cerebro de sus semejantes",
+   "resumen": "Hallan en el sur de Francia una ‘carnicería’ prehistórica con decenas de huesos humanos procesados, pero los científicos dudan de que se los comieran",
+   "url": "https://elpais.com/ciencia/2026-12-16/canibales-o-algo-mas-el-misterio-de-los-cazadores-neandertales-que-arrancaban-la-carne-y-el-cerebro-de-sus-semejantes.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
    "fecha": "2026-12-16"
   },
   {
-   "titulo": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
-   "resumen": "Un nuevo estudio invalida todas las explicaciones sobre cometas, supernovas o conjunciones planetarias vinculadas al relato bíblico de una señal en el cielo que guió a los Reyes Magos",
-   "url": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "La regla Goldwater o por qué un psiquiatra no puede diagnosticar a un político sin examinarlo bien",
-   "resumen": "Un psiquiatra de la APA no debe opinar sobre la salud mental de un político al que no ha examinado. La regla nació de una polémica de 1964 y sigue dividiendo a los profesionales.",
-   "url": "https://muyinteresante.okdiario.com/salud/regla-goldwater-psiquiatria-figuras-publicas.html",
+   "titulo": "LG revoluciona el mercado de los televisores gigantes con un descuento en su NANO81A6A de 86 pulgadas",
+   "resumen": "Con una pantalla NanoCell LED de 86'', procesador α7 Gen8 4K, Dynamic Tone Mapping, webOS 25 y funciones de inteligencia artificial por sólo 829€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/lg-revoluciona-el-mercado-de-los-televisores-gigantes-con-un-descuento-en-su-nano81a6a-de-86-pulgadas.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
    "fecha": "2026-12-17"
   },
   {
-   "titulo": "Un día como hoy, en 1979",
-   "resumen": "en España entra en vigor el segundo Estatuto de Autonomía de Cataluña.",
-   "url": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-   "resumen": "Los agentes de IA pueden navegar por Internet, organizar documentos, rellenar formularios y manejar aplicaciones. He probado dos alternativas, una gratuita y otra de pago, para descubrir…",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Miguel de Unamuno, sobre cómo ayudar a los demás: “No des a nadie lo que te pida, sino lo que entiendas que necesita”",
-   "resumen": "Cuando un familiar o amigo nos pide algún tipo de ayuda, tendemos a acceder. Miguel de Unamuno se paró a pensar en aquello de que en ocasiones lo que nos piden no es lo que necesita el…",
-   "url": "https://www.genbeta.com/protagonista/miguel-unamuno-como-ayudar-a-demas-no-des-a-nadie-que-te-pida-sino-que-entiendas-que-necesita",
+   "titulo": "Multas de hasta 10.000 euros si no devuelve una acera de la calle que convirtió en terraza de su casa en Vigo",
+   "resumen": "En marzo de 2019, los vecinos de la rúa do Xuncal, en el barrio vigués de Navia, podían caminar por la acera que discurría junto a una de las viviendas de la calle. En noviembre de ese…",
+   "url": "https://www.genbeta.com/actualidad/multas-10-000-euros-no-devuelve-acera-calle-que-convirtio-terraza-su-casa-vigo",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "John Ternus sabe arreglar casi cualquier hardware. El problema de las Vision Pro es que el hardware funciona perfectamente",
-   "resumen": "Según ha explicado Mark Gurman en Bloomberg , solo tres de las 269 Apple Store de Estados Unidos permiten recoger unas Vision Pro , y no antes de febrero. Los empleados no esperan…",
-   "url": "https://www.xataka.com/realidad-virtual-aumentada/john-ternus-sabe-arreglar-casi-cualquier-hardware-problema-vision-pro-que-hardware-funciona-perfectamente",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
-   "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo.",
-   "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
+   "titulo": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+   "resumen": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.",
+   "url": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo",
-   "resumen": "SpaceX estaría desarrollando su primer chip de IA en colaboración con Broadcom. La compañía liderada por Elon Musk quiere reducir su dependencia de NVIDIA y fabricar sus propios…",
-   "url": "https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/",
+   "titulo": "David Corenswet cree que la secuela ‘Man of Tomorrow’ será mucho mejor que ‘Superman’: el motivo",
+   "resumen": "La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la compañía. Es un hecho que Man…",
+   "url": "https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela-mejor-que-superman/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "Corchos como proyectiles o por qué hay que tener más cuidado al destapar una botella de champán",
-   "resumen": "Una investigación detalla el caso de un hombre que sufrió una lesión ocular grave por el impacto del tapón de una de estas bebidas espumosas",
-   "url": "https://elpais.com/salud-y-bienestar/2026-12-15/corchos-como-proyectiles-o-por-que-hay-que-tener-mas-cuidado-al-destapar-una-botella-de-champan.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-16"
-  },
-  {
-   "titulo": "Las mandíbulas de espinosaurio con marcas de mordeduras sugieren que protagonizaban peleas cara a cara",
-   "resumen": "Una mandíbula fósil de Spinosaurus conserva once lesiones profundas, la mayoría ya cicatrizadas. Sus autores creen que son mordiscos de otro individuo de su especie y que el animal…",
-   "url": "https://muyinteresante.okdiario.com/ciencia/espinosaurio-mandibula-mordeduras-peleas.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Un día como hoy, en 1856",
-   "resumen": "cerca de Buenos Aires (Argentina) se funda la villa de San Martín, cabecera del partido homónimo.",
-   "url": "https://es.wikipedia.org/wiki/Buenos_Aires",
+   "titulo": "Un día como hoy, en 1961",
+   "resumen": "La República de la India recupera Goa, Damán y Diu de manos de los portugueses.",
+   "url": "https://es.wikipedia.org/wiki/India",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
-   "resumen": "Una investigación desvela cómo funcionaba una herramienta que seleccionaba de forma autónoma a las víctimas y las atacaba sin que el usuario tuviera que hacer casi nada",
-   "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
+   "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+   "resumen": "Una investigación en la que ha participado EL PAÍS revela las repercusiones climáticas de los planes de la UE para acelerar la construcción de estas infraestructuras clave para la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
    "fuente": "El País",
    "tema": "Tecnología",
    "fecha": "2026-12-14"
   },
   {
-   "titulo": "María Ventura, española viviendo en Islandia: \"Aquí un día de trabajo dura doce horas. A cambio, tengo muchos días libres\"",
-   "resumen": "María Ventura se marchó de Mallorca con la intención de pasar unos meses en Islandia. Allí comenzó a trabajar en una pizzería situada en un pequeño pueblo del sur del país, una experiencia…",
-   "url": "https://www.genbeta.com/actualidad/maria-ventura-espanola-viviendo-islandia-aqui-dia-trabajo-dura-doce-horas-a-cambio-tengo-muchos-dias-libres",
+   "titulo": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
+   "resumen": "Quizá hoy estemos un poco más cerca de desarrollar futuras centrales de fusión nuclear. En China, acaban de sumar un nuevo hito, gracias al reactor experimental HH70, desarrollado por la…",
+   "url": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "Descubierto un pariente lejano de las aves que tenía brazos de tiranosaurio: “La evolución no es tan simple”",
+   "resumen": "‘Vividavenatrix pandonyx’ es uno de los ejemplares de troodóntido más grandes y completos encontrados hasta ahora",
+   "url": "https://elpais.com/ciencia/2026-12-14/descubierto-un-pariente-lejano-de-las-aves-con-brazos-de-tiranosaurio-la-evolucion-no-es-tan-simple.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "Ser pelirrojo implica mucho más que tener el pelo rojo: el genetista del CSIC Lluís Montoliu explica sus sorprendentes particularidades",
+   "resumen": "El investigador del CSIC Lluís Montoliu explica cómo las variantes genéticas asociadas al cabello pelirrojo pueden influir en la percepción del dolor y la respuesta a determinados…",
+   "url": "https://muyinteresante.okdiario.com/ciencia/lluis-montoliu-genetista-csic-pelirrojos-dolor-anestesia-genetica.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "La asociación de guardias civiles de Tráfico denuncia que les han propuesto un bonus más por poner multas que por hacer controles",
+   "resumen": "El pasado 12 de noviembre, las asociaciones profesionales de la Guardia Civil se reunieron con la Jefatura de la Agrupación de Tráfico para estudiar una modificación del sistema que…",
+   "url": "https://www.genbeta.com/actualidad/asociacion-guardias-civiles-trafico-denuncia-que-les-han-propuesto-bonus-poner-multas-que-hacer-controles",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
+   "resumen": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
+   "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-14"
+  },
+  {
+   "titulo": "El Google Pixel 11a se filtra con varias mejoras muy interesantes",
+   "resumen": "Una filtración ha revelado las principales mejoras que traerá el Pixel 11a, el próximo móvil barato de Google. Si bien el dispositivo no saldrá a la venta hasta entrado el primer trimestre…",
+   "url": "https://hipertextual.com/mobile/el-google-pixel-11a-se-filtra-con-varias-mejoras-muy-interesantes/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "Un día como hoy, en 1912",
+   "resumen": "En los Estados Unidos, el presidente William Howard Taft otorga una amnistía y libera a William H. Van Schaick, encarcelado desde hace tres años por negligencia ante el incendio de su…",
+   "url": "https://es.wikipedia.org/wiki/William_Howard_Taft",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
+   "resumen": "Cancelar Google One, iCloud+ o OneDrive no significa necesariamente perder las fotos y los documentos almacenados. Sin embargo, puede limitar el acceso, impedir hacer copias de seguridad…",
+   "url": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-17"
+  },
+  {
+   "titulo": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+   "resumen": "Cuando hablamos de proteger nuestros datos en Internet , solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar reutilizarlas, activar la…",
+   "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "El mapa más detallado del cerebro del ratón revela reglas geométricas ocultas en el órgano del pensamiento",
+   "resumen": "Una iniciativa milmillonaria ilumina los circuitos neuronales de un ser vivo con una profundidad sin precedentes",
+   "url": "https://elpais.com/ciencia/2026-12-16/el-mapa-mas-detallado-del-cerebro-del-raton-revela-reglas-geometricas-ocultas-en-el-organo-del-pensamiento.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-16"
+  },
+  {
+   "titulo": "Sorprendente hallazgo en Mongolia: un gigantesco dinosaurio carnívoro llevaba décadas confundido con otro pariente del T. rex",
+   "resumen": "La revisión de fósiles recuperados hace décadas en Mongolia revela una nueva especie de tiranosáurido y cuestiona el parentesco evolutivo de los grandes depredadores del Cretácico.",
+   "url": "https://muyinteresante.okdiario.com/ciencia/descubren-nuevo-dinosaurio-carnivoro-tarbosaurus-khaan-mongolia.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una…",
+   "resumen": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los…",
+   "url": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
    "fuente": "Genbeta",
    "tema": "Internet",
    "fecha": "2026-12-17"
   },
   {
-   "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
-   "resumen": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en…",
-   "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-   "resumen": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
-   "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
+   "titulo": "Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos",
+   "resumen": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido.",
+   "url": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien»",
-   "resumen": "Los rumores sobre la PlayStation 6 o PS6 llevan un par de años en circulación, alimentados por algún que otro comentario esporádico de Sony respecto de su desarrollo. La compañía japonesa…",
-   "url": "https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/",
+   "titulo": "¡Ya es oficial! ‘Ataque a los Titanes’ tendrá una película live-action con uno de los mejores directores españoles del siglo",
+   "resumen": "El proyecto que millones de personas llevaban años pidiendo por fin se hará realidad. Ataque a los Titanes tendrá una película live-action. Considerado como uno de los mejores mangas y…",
+   "url": "https://hipertextual.com/cine-television/ya-es-oficial-ataque-a-los-titanes-tendra-una-pelicula-live-action-con-uno-de-los-mejores-directores-espanoles-del-siglo/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "El Colegio de Médicos de Madrid desobedece la orden de la ministra de Ciencia de dejar sitio en su sede para el futuro Museo Cajal",
-   "resumen": "La familia del ganador del Nobel de Medicina urge a las autoridades a que desatasquen la situación: “¡Ni pleitos, ni bloqueos, ni más demoras!”",
-   "url": "https://elpais.com/ciencia/2026-12-15/el-colegio-de-medicos-de-madrid-desobedece-la-orden-de-la-ministra-de-ciencia-de-dejar-sitio-en-su-sede-para-el-futuro-museo-cajal.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Una función bacteriana observada en personas centenarias mejora la salud metabólica en ratones viejos",
-   "resumen": "Un estudio de UC San Diego sugiere que una función de las bacterias intestinales, más frecuente en centenarios, mejoró el metabolismo de ratones envejecidos, aunque no se ha probado que…",
-   "url": "https://muyinteresante.okdiario.com/salud/microbiota-centenarios-acidos-biliares.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Un día como hoy, en 1973",
-   "resumen": "la Unión Soviética lanza la Soyuz 13.",
-   "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Sovi%C3%A9tica",
+   "titulo": "Un día como hoy, en 1980",
+   "resumen": "En México, D. F. fallece el expresidente peronista Héctor José Cámpora, que estuvo asilado cuatro años en la embajada de México en Buenos Aires y a quien la dictadura cívico-militar…",
+   "url": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
@@ -186,61 +202,45 @@
    "fecha": "2026-12-17"
   },
   {
-   "titulo": "Alba, 34 años: \"Era ingeniera aeronáutica y lo dejé para trabajar en una fábrica de mantecados. Quería seguir la tradición familiar y ser feliz\"",
-   "resumen": "Cuando Alba de la Cruz empezó a trabajar como ingeniera aeronáutica en una multinacional en Sevilla, su hermana Elena estudiaba Ingeniería de Telecomunicaciones en Málaga. Las dos habían…",
-   "url": "https://www.genbeta.com/actualidad/alba-34-anos-era-ingeniera-aeronautica-deje-para-trabajar-fabrica-mantecados-queria-seguir-tradicion-familiar-ser-feliz",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-   "resumen": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los…",
-   "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+   "titulo": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
+   "resumen": "\"Me he acordado de ti al ver esto\". Ese es el mensaje que mi compañero César Muela me ha mandado esta mañana junto a un tweet de Monos Estocásticos en el que, medio en broma, medio en…",
+   "url": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "\"Apología de la traición\": el psicoanalista que normaliza el deseo de ser infiel a nuestra pareja",
-   "resumen": "Lucas Bulamah, autor de \"Sobre el amor y su reverso: una apología de la traición\", propone otorgar un lugar destacado a la infidelidad no solo en el psicoanálisis, sino también en la…",
-   "url": "https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-16"
-  },
-  {
-   "titulo": "Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast",
-   "resumen": "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio…",
-   "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-16"
-  },
-  {
-   "titulo": "La paradoja de la alimentación: comemos peor, pero muere menos gente por una mala dieta",
-   "resumen": "Un estudio asocia casi el 15% de las muertes en todo el mundo a la mala alimentación, que está empeorando en muchos países, incluida España",
-   "url": "https://elpais.com/salud-y-bienestar/2026-12-16/la-paradoja-de-la-alimentacion-comemos-peor-pero-muere-menos-gente-por-una-mala-dieta.html",
+   "titulo": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico: “Es incompatible con un objeto celeste natural”",
+   "resumen": "Un nuevo estudio invalida todas las explicaciones sobre cometas, supernovas o conjunciones planetarias vinculadas al relato bíblico de una señal en el cielo que guió a los Reyes Magos",
+   "url": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
    "fuente": "El País",
    "tema": "Ciencia",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "Dyson rebaja su robot aspirador R1 Nurovi Dry en uno de los momentos clave de las compras navideñas",
-   "resumen": "Con el sistema de limpieza Twin-capture, potente succión de 21.000 Pa, sensor piezoeléctrico, tecnología LiDAR y base ciclónica por sólo 367€.",
-   "url": "https://muyinteresante.okdiario.com/bazar/dyson-rebaja-su-robot-aspirador-r1-nurovi-dry-en-uno-de-los-momentos-clave-de-las-compras-navidenas.html",
+   "titulo": "El láser que analiza un coche entero en 30 minutos y detecta diferencias de apenas 0,025 milímetros se utiliza en España para fabricar este eléctrico",
+   "resumen": "En la fábrica de Martorell, los ingenieros pueden analizar un automóvil completo en media hora y comprobar cómo encajarán componentes que todavía no han montado. Así funciona la…",
+   "url": "https://muyinteresante.okdiario.com/actualidad/como-se-fabrica-el-cupra-raval-con-precision-de-25-micras.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
   },
   {
-   "titulo": "Un día como hoy, en 1996",
-   "resumen": "en Perú, miembros del MRTA asaltan la embajada japonesa en Lima, provocando la muerte de dos policías y un magistrado; en el asalto para liberar a los rehenes, murieron los catorce…",
-   "url": "https://es.wikipedia.org/wiki/Per%C3%BA",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
+   "titulo": "Pilar Rubio, 48 años, sobre su infancia en un pueblo de Madrid: «Es el mejor sitio para crecer, se podía jugar en la calle. A mis hijos los criaré…",
+   "resumen": "Mucho antes de convertirse en una de las reporteras más conocidas de la televisión española, Pilar Rubio jugaba a dar clase en casa. Sentaba a su hermano en un pupitre y ella hacía de…",
+   "url": "https://www.genbeta.com/actualidad/pilar-rubio-48-anos-su-infancia-pueblo-madrid-mejor-sitio-para-crecer-se-podia-jugar-calle-a-mis-hijos-criare-afueras",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
+   "resumen": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género.",
+   "url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-18"
   }
  ],
- "generatedAt": "2026-12-18T07:19:19.759Z"
+ "generatedAt": "2026-12-19T07:02:32.723Z"
 }
