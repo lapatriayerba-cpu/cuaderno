@@ -1,107 +1,94 @@
 {
- "period": 20807,
+ "period": 20808,
  "items": [
   {
-   "titulo": "Pan de calabaza casero al horno o en freidora de aire",
-   "resumen": "El pan de calabaza casero tiene ese punto dulce y tierno que encaja con todo. Perfecto para aprovechar la temporada y llenar la casa de aroma a otoño.",
+   "titulo": "Caldo de huesos casero",
+   "resumen": "Prepara un caldo de huesos sabroso y nutritivo: receta paso a paso en olla tradicional y variantes en olla exprés y lenta.",
    "ingredientes": [
-    "500 g de harina de fuerza (unas 4 tazas)",
-    "250 g de puré de calabaza (1 taza)",
-    "25 g de levadura fresca o 7 g de seca",
-    "50 g de azúcar moreno (3 cucharadas)",
-    "50 ml de aceite de oliva (¼ de taza) o mantequilla derretida",
-    "100 ml de leche tibia (½ taza)",
-    "½ cucharadita de sal",
-    "½ cucharadita de canela (opcional)"
-   ],
-   "minutos": 180,
-   "porciones": 8,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/pan-de-calabaza-casero.jpg",
-   "url": "https://www.pequerecetas.com/receta/pan-de-calabaza-casero/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Shepherd’s Pie: el pastel de cordero y patata irlandés",
-   "resumen": "¿Te apetece un plato tradicional irlandés? Aprende a hacer shepherd’s pie, el clásico pastel de patatas y carne de cordero, fácil y muy casero.",
-   "ingredientes": [
-    "800 g de carne picada de cordero",
-    "1 cebolla grande",
-    "2 zanahorias medianas",
-    "100 g de guisantes",
+    "1 kg de huesos de ternera (hueso de caña con tuétano y/o rodilla)",
+    "500 g de huesos de cerdo (espinazo o punta de jamón)",
+    "2 zanahorias grandes",
+    "1 cebolla",
+    "1 nabo",
     "2 dientes de ajo",
-    "2 cucharadas de concentrado de tomate",
-    "1 cucharada de salsa Worcestershire",
-    "1 cucharada de harina",
-    "250 ml de caldo de carne",
-    "3 cucharadas de aceite de oliva o 30 g de mantequilla",
-    "Sal",
-    "Pimienta negra",
-    "1 kg de patatas",
-    "50 g de mantequilla",
-    "100 ml de leche",
-    "Pimienta",
-    "Una pizca de nuez moscada",
-    "Pimentón (opcional)"
+    "2 ramas de apio",
+    "2 cucharadas de vinagre (de manzana o blanco)",
+    "1 hoja de laurel",
+    "Sal al gusto",
+    "Agua suficiente para cubrir (aprox. 4–5 litros)"
    ],
-   "minutos": 85,
-   "porciones": 6,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/pastel-shepherds-pie-irlandes.jpg",
-   "url": "https://www.pequerecetas.com/receta/shepherds-pie-pastel-de-cordero-y-patata-irlandes/",
+   "minutos": 320,
+   "porciones": 10,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/como-hacer-caldo-de-huesos.jpg",
+   "url": "https://www.pequerecetas.com/receta/caldo-de-huesos/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Patatas Anna, la guarnición francesa con una corteza dorada y crujiente",
-   "resumen": "Prepara las patatas Anna, una guarnición francesa de patatas y mantequilla, con capas tiernas y una corteza dorada y crujiente.",
+   "titulo": "Pizza de boniato en freidora de aire o al horno, fácil y saludable",
+   "resumen": "¿Buscas una pizza diferente? Esta pizza con base de boniato se hace en freidora de aire o al horno y es ideal para niños y toda la familia.",
    "ingredientes": [
-    "1,6 kg de patatas Agria",
-    "160 g de mantequilla sin sal",
-    "5 g de sal fina",
-    "¼ de cucharadita de pimienta blanca molida"
+    "150 g de boniato asado (peso ya pelado)",
+    "1 huevo M",
+    "60 g de harina de almendras (unas 6 cucharadas colmadas)",
+    "Una pizca de sal (opcional, si no es para bebés)",
+    "2 cucharadas de puré de tomate natural",
+    "1 cucharada de queso rallado",
+    "1 cucharada de pechuga de pollo cocido y desmenuzado"
    ],
-   "minutos": 35,
-   "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/patatas-anna-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/patatas-anna-la-guarnicion-francesa-con-una-corteza-dorada-y-crujiente/183053/",
-   "fuente": "Recetas de Rechupete"
+   "minutos": 45,
+   "porciones": 2,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/pizza-de-boniato-receta-en-freidora-de-aire.jpg",
+   "url": "https://www.pequerecetas.com/receta/pizza-de-boniato/",
+   "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Minihojaldres de piquillo y anchoa, el primer crujido de la fiesta",
-   "resumen": "Minihojaldres de piquillo y anchoa con crema de feta y nueces. Corta 20 bases, hornéalas y móntalas al servir para que crujan.",
+   "titulo": "Pastel de puerros y gambas, el entrante que ya está listo cuando llaman al timbre",
+   "resumen": "Pastel de puerros y gambas jugoso, con trocitos de marisco y sin masa. Déjalo preparado con tiempo y sírvelo templado o frío.",
    "ingredientes": [
-    "1 lámina rectangular de hojaldre refrigerado, de unos 230 g",
-    "250 g de pimientos del piquillo en conserva, ya escurridos",
-    "100 g de nueces peladas sin sal",
-    "100 g de queso feta",
-    "½ limón",
-    "20 filetes de anchoa en aceite",
-    "10 ml de aceite de oliva virgen extra",
-    "4 tallos de cebollino fresco (opcional)"
+    "300 g de puerro limpio, de la parte blanca y la verde tierna",
+    "250 g de gambas crudas peladas (peso escurrido)",
+    "4 huevos grandes",
+    "200 ml de nata líquida para cocinar",
+    "20 ml de aceite de oliva virgen extra",
+    "5 g de mantequilla para el molde",
+    "Sal, pimienta negra y nuez moscada al gusto"
    ],
    "minutos": 25,
-   "porciones": 10,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/minihojaldres-de-piquillo-y-anchoa-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/minihojaldres-de-piquillo-y-anchoa-el-primer-crujido-de-la-fiesta/184090/",
+   "porciones": 6,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/pastel-de-puerros-y-gambas-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/pastel-de-puerros-y-gambas-el-entrante-que-ya-esta-listo-cuando-llaman-al-timbre/183448/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Sopa italiana de espelta y lentejas",
-   "resumen": "Descubre cómo preparar esta sopa italiana de lentejas y espelta. Una alternativa saludable, saciante y fácil de cocinar para toda la familia.",
+   "titulo": "Salsa de pescado casera, un toque que se nota",
+   "resumen": "Con anchoas y un colador tendrás una salsa de pescado casera, rápida y sin fermentar pescado en casa. Úsala de cucharadita en cucharadita.",
    "ingredientes": [
-    "160 g de lentejas pardinas",
-    "160 g de espelta perlada, p.ej.",
-    "4 patatas medianas",
-    "2 litros de caldo de verduras",
-    "2 cucharadas de concentrado de tomate",
-    "1 cebolla",
-    "2 ramos de apio",
-    "2 zanahorias pequeñas",
-    "Aceite de oliva virgen extra",
-    "Sal y pimienta"
+    "1 lata pequeña de filetes de anchoa en aceite de oliva",
+    "4 aceitunas negras sin hueso",
+    "1 diente de ajo pequeño",
+    "20 ml de salsa de soja normal (no dulce)",
+    "20 ml de agua",
+    "1 cucharadita rasa de miel"
    ],
-   "minutos": 60,
+   "minutos": 10,
+   "porciones": 11,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-pescado-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/salsa-de-pescado-casera-un-toque-que-se-nota/183938/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Sabayón casero (receta del tradicional Zabaione italiano)",
+   "resumen": "Sabayón casero al estilo italiano, cremoso y ligero, con vino Marsala y listo en pocos minutos al baño maría.",
+   "ingredientes": [
+    "4 yemas de huevo",
+    "100 g de azúcar",
+    "120 ml de vino Marsala",
+    "Ralladura fina de ½ limón (opcional)"
+   ],
+   "minutos": 20,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/sopa-italiana-lentejas-espelta-02094.jpg",
-   "url": "https://www.pequerecetas.com/receta/sopa-italiana-de-espelta-y-lentejas/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/sabayon-zabaione.jpg",
+   "url": "https://www.pequerecetas.com/receta/sabayon-zabaione-italiano/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -145,7 +132,12 @@
   "https://www.pequerecetas.com/receta/shepherds-pie-pastel-de-cordero-y-patata-irlandes/",
   "https://www.abc.es/recetasderechupete/patatas-anna-la-guarnicion-francesa-con-una-corteza-dorada-y-crujiente/183053/",
   "https://www.abc.es/recetasderechupete/minihojaldres-de-piquillo-y-anchoa-el-primer-crujido-de-la-fiesta/184090/",
-  "https://www.pequerecetas.com/receta/sopa-italiana-de-espelta-y-lentejas/"
+  "https://www.pequerecetas.com/receta/sopa-italiana-de-espelta-y-lentejas/",
+  "https://www.pequerecetas.com/receta/caldo-de-huesos/",
+  "https://www.pequerecetas.com/receta/pizza-de-boniato/",
+  "https://www.abc.es/recetasderechupete/pastel-de-puerros-y-gambas-el-entrante-que-ya-esta-listo-cuando-llaman-al-timbre/183448/",
+  "https://www.abc.es/recetasderechupete/salsa-de-pescado-casera-un-toque-que-se-nota/183938/",
+  "https://www.pequerecetas.com/receta/sabayon-zabaione-italiano/"
  ],
- "generatedAt": "2026-12-20T07:05:34.172Z"
+ "generatedAt": "2026-12-21T07:39:52.288Z"
 }

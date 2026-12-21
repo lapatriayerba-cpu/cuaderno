@@ -1,50 +1,194 @@
 {
- "day": 20807,
+ "day": 20808,
  "items": [
   {
-   "titulo": "Joan, fontanero con 18 años de experiencia: \"Diga lo que diga la normativa no te voy a forrar las tuberías en una reforma\"",
-   "resumen": "Llamas a un fontanero para reformar el baño, te cambia las tuberías de esa estancia y, cuando las deja metidas en la pared lo hace sin ningún forro aislante alrededor. Y lo hace a…",
-   "url": "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el…",
-   "resumen": "Hace más de medio siglo, Corea del Norte se proclamó el primer país del mundo libre de impuestos . Sin embargo, aquello nunca significó que sus ciudadanos dejaran de contribuir…",
-   "url": "https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos",
-   "fuente": "Xataka",
+   "titulo": "Instagram, WhatsApp y Facebook sufren una caída que afecta a miles de usuarios",
+   "resumen": "Meta no ha dado explicaciones del fallo en su servicio, que ya se ha restablecido",
+   "url": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html",
+   "fuente": "El País",
    "tema": "Tecnología",
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-14"
   },
   {
-   "titulo": "La evolución de los mamíferos sufrió un insólito giro en plena era de los dinosaurios",
-   "resumen": "Una reconstrucción biomecánica de cuatro especies extintas revela que los antepasados de los mamíferos recuperaron temporalmente una postura similar a la de los lagartos.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/evolucion-antepasados-mamiferos-postura-locomocion-prehistorica.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Las nubes tropicales salen cada vez más de noche y eso no es bueno para el planeta",
-   "resumen": "La radiación solar aumenta durante el día y la superficie no puede disipar el calor por la nubosidad nocturna",
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/las-nubes-tropicales-salen-cada-vez-mas-de-noche-y-eso-no-es-bueno-para-el-planeta.html",
+   "titulo": "La paradoja de la alimentación: comemos peor, pero muere menos gente por una mala dieta",
+   "resumen": "Un estudio asocia casi el 15% de las muertes en todo el mundo a la mala alimentación, que está empeorando en muchos países, incluida España",
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-16/la-paradoja-de-la-alimentacion-comemos-peor-pero-muere-menos-gente-por-una-mala-dieta.html",
    "fuente": "El País",
    "tema": "Ciencia",
    "fecha": "2026-12-15"
   },
   {
-   "titulo": "Ubuntu ya se prepara para una amenaza que todavía no existe, pero preocupa a toda la industria",
-   "resumen": "Canonical está trabajando para ofrecer soporte para criptografía poscuántica en Ubuntu. La compañía ha publicado un archivo PPA de prueba para que los usuarios comiencen a experimentar con…",
-   "url": "https://hipertextual.com/seguridad/ubuntu-24-04-lts-criptografia-postcuantica/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
+   "titulo": "Emilio Monagas, fontanero: \"Para desatascar un fregadero en casa hay que usar el típico chupón y cinta americana\"",
+   "resumen": "Si tenemos un fregadero de dos cubetas y queremos desatascarlo con una ventosa, es importante que nos fijemos también en la pila que tenemos al lado. De poco sirve colocar el desatascador…",
+   "url": "https://www.genbeta.com/actualidad/emilio-monagas-fontanero-para-desatascar-fregadero-casa-hay-que-usar-tipico-chupon-cinta-americana",
+   "fuente": "Genbeta",
+   "tema": "Internet",
    "fecha": "2026-12-19"
   },
   {
-   "titulo": "Un día como hoy, en 2003",
-   "resumen": "en Barcelona (Cataluña), tras 23 años como presidente de la Generalidad de Cataluña, Jordi Pujol cede su cargo a Pasqual Maragall.",
-   "url": "https://es.wikipedia.org/wiki/Barcelona",
+   "titulo": "La persona con la que más hablo en WhatsApp no es una persona",
+   "resumen": "Durante los últimos meses, una persona me ha ayudado a gestionar las siguientes tareas: una solicitud en el Registro Civil, un viaje a la otra punta del mundo, la búsqueda y compra de…",
+   "url": "https://www.xataka.com/opinion/persona-que-hablo-whatsapp-no-persona",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "La Vía Láctea está llena de gigantescas burbujas que han transformado su estructura",
+   "resumen": "¿Hasta dónde llega la influencia de una estrella cuando muere? Un mapa tridimensional del polvo que rodea al Sistema Solar permite investigar qué huellas dejan las explosiones estelares en…",
+   "url": "https://muyinteresante.okdiario.com/ciencia/via-lactea-gigantescas-burbujas-transformado-estructura.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "Los mejores animes del año 2026",
+   "resumen": "Los mejores animes del año 2026 son algo más, además de una colección de buenas historias. Se trata de la demostración de que el formato consolidó su posición como uno de los pilares más…",
+   "url": "https://hipertextual.com/cine-television/los-mejores-animes-del-ano-2026/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
+   "resumen": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad.",
+   "url": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "Un día como hoy, en 1994",
+   "resumen": "en México, el volcán Popocatépetl registra una explosión que esparció cenizas y gas a más de 25 km de distancia.",
+   "url": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad",
+   "resumen": "Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?",
+   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-12"
+  },
+  {
+   "titulo": "‘Nature’ retira el estudio sobre una terapia génica que mató a una niña en China",
+   "resumen": "El máximo responsable del ensayo, que recibió dinero de la familia para realizar el tratamiento experimental, ha sido despedido e inhabilitado durante cinco años",
+   "url": "https://elpais.com/ciencia/2026-12-16/nature-retira-el-estudio-que-vendio-como-un-exito-la-terapia-genica-que-mato-a-una-nina-en-china.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "John Wayne llegó en 1963 a España a bordo de su yate para rodar una película y se pasó el verano disfrutando de nuestras costas",
+   "resumen": "En agosto de 1963, John Wayne visita el puerto de Barcelona . El actor llega en el Wild Goose. Procedía de Palma de Mallorca. Su siguiente parada prevista era Marsella. Con él viajaban su…",
+   "url": "https://www.genbeta.com/celebrities/john-wayne-llego-1963-a-espana-a-bordo-su-yate-para-rodar-pelicula-se-paso-verano-disfrutando-nuestras-costas",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "La IA acaba de resolver el tercer problema del milenio en tres meses. Y los expertos ya temen por la seguridad de nuestros mensajes",
+   "resumen": "A lo largo de estos últimos meses, la inteligencia artificial ha provocado un auténtico terremoto en el mundo de las matemáticas al resolver problemas que durante muchos años no han tenido…",
+   "url": "https://www.xataka.com/investigacion/ia-acaba-resolver-tercer-problema-milenio-tres-meses-expertos-temen-seguridad-nuestros-mensajes",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-21"
+  },
+  {
+   "titulo": "Los científicos esperaban encontrar un patrón cerebral común en las personas autistas, pero descubrieron precisamente lo contrario",
+   "resumen": "Un estudio de neuroimagen con 138 adultos revela una sorprendente diversidad en los patrones de respuesta cerebral de las personas autistas.",
+   "url": "https://muyinteresante.okdiario.com/ciencia/autismo-diversidad-cerebral-neurociencia-resonancia-magnetica.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "Así puedes utilizar Gemini para crear documentos desde cero",
+   "resumen": "Gemini está en todas partes. Si por todas partes entendemos los productos y servicios de Google. Alguno se salva, de momento, pero la IA de Google está ya presente en su buscador, con el…",
+   "url": "https://hipertextual.com/guias/crear-documentos-con-gemini-gratis-editar-guardar-compartir/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos",
+   "resumen": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido.",
+   "url": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "Un día como hoy, en 1991",
+   "resumen": "en Taiwán se celebran las primeras elecciones legislativas en 40 años, con amplia victoria del gubernamental Kuomintang (Partido Nacionalista), que reformará la Constitución.",
+   "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_China",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+   "resumen": "La revista ‘Science’ elige como avance del año la irrupción de la inteligencia artificial en las matemáticas y destaca además un fármaco contra el cáncer de páncreas, implantes cerebrales…",
+   "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-17"
+  },
+  {
+   "titulo": "Por qué queremos crear embriones humanos de 30 días en el laboratorio",
+   "resumen": "El autor valora la extensión de los límites legales para investigar cuestiones fundamentales de la fertilidad",
+   "url": "https://elpais.com/ciencia/2026-12-17/por-que-queremos-crear-embriones-humanos-de-30-dias-en-el-laboratorio.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-17"
+  },
+  {
+   "titulo": "Hemos estado midiendo mal la muerte: la ciencia cree ahora que nuestra fecha de caducidad biológica es más hereditaria de lo que creíamos",
+   "resumen": "Por ejemplo, si un gemelo murió de cáncer a los 90 años y al otro le tocó morir en un atropello a los 30, es evidente que uno vivió 60 años más que el otro. Por ello, la edad a la que…",
+   "url": "https://www.genbeta.com/ciencia-1/hemos-estado-midiendo-mal-muerte-ciencia-cree-nuestra-fecha-caducidad-biologica-hereditaria-que-creiamos",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+   "resumen": "En las últimas semanas hemos conocido varios incidentes de seguridad que han afectado a empresas que operan en España, entre ellas la plataforma de pagos Redsys . Quizás hayas recibido…",
+   "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "Las patatas fritas podrían tener un origen mucho más antiguo de lo que pensamos: una crónica chilena apunta a 1629",
+   "resumen": "Una crónica chilena de 1629 menciona las papas fritas. ¿Podría estar en América el origen de uno de los platos más populares del mundo?",
+   "url": "https://muyinteresante.okdiario.com/historia/origen-patatas-fritas-chile.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "Una de las herramientas más populares para ejecutar otros sistemas en tu PC está a punto de desaparecer",
+   "resumen": "VirtualBox podría estar llegando a su fin. El popular programa de virtualización estaría a punto de desaparecer luego de que Oracle abandonara su desarrollo. Aunque la empresa no ha hecho…",
+   "url": "https://hipertextual.com/software/virtualbox-fin-oracle-alternativas/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-20"
+  },
+  {
+   "titulo": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
+   "resumen": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión.",
+   "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "Un día como hoy, en 1911",
+   "resumen": "se otorga al escritor español José de Echegaray el Toisón de Oro.",
+   "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Echegaray",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
@@ -58,189 +202,45 @@
    "fecha": "2026-12-16"
   },
   {
-   "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
-   "resumen": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
-   "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el…",
-   "resumen": "El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar…",
-   "url": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Yo no odio la Navidad pero Vigo me ha obligado a hacerlo",
-   "resumen": "Las cartas sobre la mesa. Además de ser periodista, un servidor vive en Vigo, así que puede hablar de las Navidades en su triple faceta de observador, vecino de la autoproclamada capital…",
-   "url": "https://www.xataka.com/opinion/yo-no-odio-navidad-vigo-me-ha-obligado-a-hacerlo",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "La Tierra pudo recibir uno de los ingredientes esenciales para la vida desde los confines del sistema solar hace 4.500 millones de años",
-   "resumen": "Una singular huella química conservada en rocas volcánicas de Hawái apunta a que antiguos meteoritos suministraron buena parte del carbono terrestre durante la formación del planeta.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/origen-carbono-tierra-meteoritos-sistema-solar-nucleo-terrestre.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "‘Nature’ retira el estudio sobre una terapia génica que mató a una niña en China",
-   "resumen": "El máximo responsable del ensayo, que recibió dinero de la familia para realizar el tratamiento experimental, ha sido despedido e inhabilitado durante cinco años",
-   "url": "https://elpais.com/ciencia/2026-12-16/nature-retira-el-estudio-que-vendio-como-un-exito-la-terapia-genica-que-mato-a-una-nina-en-china.html",
+   "titulo": "Corchos como proyectiles o por qué hay que tener más cuidado al destapar una botella de champán",
+   "resumen": "Una investigación detalla el caso de un hombre que sufrió una lesión ocular grave por el impacto del tapón de una de estas bebidas espumosas",
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-15/corchos-como-proyectiles-o-por-que-hay-que-tener-mas-cuidado-al-destapar-una-botella-de-champan.html",
    "fuente": "El País",
    "tema": "Ciencia",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Google podría obligarte a iniciar sesión para ver los resultados de su buscador web",
-   "resumen": "Usar el buscador de Google podría volverse bastante más molesto si no inicias sesión con tu cuenta. Usuarios reportan que la plataforma ha comenzado a pedirles que se logueen con su correo…",
-   "url": "https://hipertextual.com/internet/usuarios-buscador-google-iniciar-sesion-para-ver-resultados/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Un día como hoy, en 1994",
-   "resumen": "en México, Jaime Serra Puche ―secretario de Hacienda y Crédito Público del gobierno del presidente Ernesto Zedillo― devalúa la moneda de 3,50 a 6,50 pesos por dólar. El expresidente Carlos…",
-   "url": "https://es.wikipedia.org/wiki/Jaime_Serra_Puche",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
-   "resumen": "Los agentes de IA pueden navegar por Internet, organizar documentos, rellenar formularios y manejar aplicaciones. He probado dos alternativas, una gratuita y otra de pago, para descubrir…",
-   "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
-   "resumen": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?",
-   "url": "https://www.bbc.com/mundo/articles/c6lyw041y30zo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
-   "resumen": "¿Qué hay de malo en desayunar un bocadillo de jamón serrano? Para Borja Quiroga, nefrólogo del Hospital Universitario de La Princesa, en Madrid, la frecuencia con la que comemos este tipo…",
-   "url": "https://www.genbeta.com/ciencia-1/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
-   "resumen": "¿Qué le exigimos a la cámara de un teléfono móvil? La pregunta parece sencilla de resolver: una serie de especificaciones, una serie de avances técnicos, una serie de soluciones de…",
-   "url": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Un sorprendente hallazgo entre los huesos de 86 renos cazados hace más de 51.000 años revela cómo los neandertales se preparaban para el frío",
-   "resumen": "Unas diminutas partículas minerales atrapadas en tres herramientas de hueso revelan una sofisticada técnica de preparación de pieles utilizada por los neandertales durante la última…",
-   "url": "https://muyinteresante.okdiario.com/historia/neandertales-tecnologia-preparacion-pieles-supervivencia-edad-hielo.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Europa da el primer paso para tener su propia nave espacial tripulada",
-   "resumen": "Los 23 países de la Agencia Espacial Europea acuerdan un proyecto para ganar independencia frente a Estados Unidos",
-   "url": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Activision recluta a un veterano de ‘Halo’ para relanzar la saga",
-   "resumen": "El relanzamiento de Halo ahora está en manos de Activision, que ya ha puesto en marcha el próximo juego de la saga. La compañía ha delegado el desarrollo de la nueva entrega a Methodical…",
-   "url": "https://hipertextual.com/videojuegos/activision-recluta-a-un-veterano-de-halo-para-relanzar-la-saga/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Un día como hoy, en 1494",
-   "resumen": "los Reyes Católicos dictan el fuero para Las Palmas, capital del archipiélago canario.",
-   "url": "https://es.wikipedia.org/wiki/Reyes_Cat%C3%B3licos",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
-   "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
-   "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
    "fecha": "2026-12-16"
   },
   {
-   "titulo": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
-   "resumen": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia.",
-   "url": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-18"
-  },
-  {
-   "titulo": "Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel: «Tenemos cuentas separadas. Él cobra derechos de autor de más de 600 canciones»",
-   "resumen": "En 1990, Isabel Pantoja y José Coronado protagonizaron Yo soy esa , una película con la que Víctor Manuel ganó bastante dinero como productor cinematográfico. Animado por aquel éxito…",
-   "url": "https://www.genbeta.com/actualidad/ana-belen-75-anos-su-patrimonio-victor-manuel-tenemos-cuentas-separadas-cobra-derechos-autor-600-canciones",
+   "titulo": "Javier Gutiérrez: «Tengo dos hijos, uno de 5 años y otro de 17 con una discapacidad, y cada vez se me hace más cuesta arriba irme dos meses a rodar…",
+   "resumen": "La madre de Javier Gutiérrez le prestó dinero para que pudiera trasladarse a Madrid cuando tenía 18 años, aunque no terminaba de ver con buenos ojos que su hijo quisiera dedicarse a la…",
+   "url": "https://www.genbeta.com/actualidad/javier-gutierrez-tengo-dos-hijos-uno-5-anos-otro-17-discapacidad-cada-vez-se-me-hace-cuesta-arriba-irme-dos-meses-a-rodar-pelicula",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-20"
   },
   {
-   "titulo": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
-   "resumen": "A la Estación Espacial Internacional (EEI) le quedan pocos años operativa . En principio, su encendido final de reentrada se llevará a cabo a finales de 2030, aunque ya se ha hablado de…",
-   "url": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
+   "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
+   "resumen": "Por situarnos en el mapa: Qatar está a algo menos de 200 kilómetros de Irán, al otro lado del Golfo Pérsico y, por decirlo cortita y al pie: esa zona es un avispero para Estados Unidos…",
+   "url": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-20"
   },
   {
-   "titulo": "El primer coche del mundo con Google integrado se despide tras siete años, 200.000 unidades y más de 25 actualizaciones por internet",
-   "resumen": "El Polestar 2 pone fin a la producción de su primera generación después de haber protagonizado algunos de los cambios tecnológicos más interesantes de la industria del automóvil. Durante…",
-   "url": "https://muyinteresante.okdiario.com/actualidad/polestar-2-el-primer-coche-con-google-integrado-se-despide.html",
+   "titulo": "TCL da el último empujón del año y rebaja considerablemente su Smart TV 65P6K de 65 pulgadas",
+   "resumen": "Con panel LED 4K, Google TV, Dolby Audio, HDR10, interpolación de movimiento PPI 2500 y triple sintonizador DVB por sólo 323€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/tcl-da-el-ultimo-empujon-del-ano-y-rebaja-considerablemente-su-smart-tv-65p6k-de-65-pulgadas.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
    "fecha": "2026-12-19"
   },
   {
-   "titulo": "La paradoja de la alimentación: comemos peor, pero muere menos gente por una mala dieta",
-   "resumen": "Un estudio asocia casi el 15% de las muertes en todo el mundo a la mala alimentación, que está empeorando en muchos países, incluida España",
-   "url": "https://elpais.com/salud-y-bienestar/2026-12-16/la-paradoja-de-la-alimentacion-comemos-peor-pero-muere-menos-gente-por-una-mala-dieta.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-15"
-  },
-  {
-   "titulo": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido",
-   "resumen": "Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no son capaces de respetar las…",
-   "url": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/",
+   "titulo": "Actualiza tu PC ahora: Windows 11 resuelve un fallo que rompe el arranque",
+   "resumen": "Windows 11 ha recibido en los últimos días una importante actualización de emergencia que soluciona un fallo que rompe el arranque. Microsoft indica que el problema se ha observado en un…",
+   "url": "https://hipertextual.com/software/actualiza-tu-pc-ahora-windows-11-resuelve-un-fallo-que-rompe-el-arranque/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-18"
-  },
-  {
-   "titulo": "Un día como hoy, en 1832",
-   "resumen": "en el mar Argentino, el buque de guerra HMS Clio al mando del capitán Onslow (1796-1856) llega a las ruinas de la aldea británica de Puerto Egmont ―de donde el Imperio británico había sido…",
-   "url": "https://es.wikipedia.org/wiki/Puerto_Egmont",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
+   "fecha": "2026-12-20"
   }
  ],
- "generatedAt": "2026-12-20T07:05:34.172Z"
+ "generatedAt": "2026-12-21T07:39:52.288Z"
 }
