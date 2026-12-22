@@ -1,94 +1,93 @@
 {
- "period": 20808,
+ "period": 20809,
  "items": [
   {
-   "titulo": "Caldo de huesos casero",
-   "resumen": "Prepara un caldo de huesos sabroso y nutritivo: receta paso a paso en olla tradicional y variantes en olla exprés y lenta.",
+   "titulo": "Brazo de gitano salado de patata y atún",
+   "resumen": "Brazo de gitano salado de patata y atún con huevo duro, tomate y mayonesa. Aprende a darle forma para servirlo frío en rodajas.",
    "ingredientes": [
-    "1 kg de huesos de ternera (hueso de caña con tuétano y/o rodilla)",
-    "500 g de huesos de cerdo (espinazo o punta de jamón)",
-    "2 zanahorias grandes",
-    "1 cebolla",
-    "1 nabo",
-    "2 dientes de ajo",
-    "2 ramas de apio",
-    "2 cucharadas de vinagre (de manzana o blanco)",
-    "1 hoja de laurel",
-    "Sal al gusto",
-    "Agua suficiente para cubrir (aprox. 4–5 litros)"
+    "1 kg de patatas para cocer, pesadas con piel",
+    "156 g de atún claro en aceite de oliva, peso escurrido (3 latas de 52 g escurridos)",
+    "2 huevos M",
+    "70 g de tomate frito",
+    "120 g de mayonesa comercial clásica (30 g para el relleno y 90 g para la cobertura)",
+    "30 g de pimientos del piquillo asados, en tiras y escurridos",
+    "20 g de aceitunas verdes sin hueso, escurridas",
+    "8 g de sal fina (6 g para la cocción y 2 g para el puré)"
    ],
-   "minutos": 320,
-   "porciones": 10,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/como-hacer-caldo-de-huesos.jpg",
-   "url": "https://www.pequerecetas.com/receta/caldo-de-huesos/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Pizza de boniato en freidora de aire o al horno, fácil y saludable",
-   "resumen": "¿Buscas una pizza diferente? Esta pizza con base de boniato se hace en freidora de aire o al horno y es ideal para niños y toda la familia.",
-   "ingredientes": [
-    "150 g de boniato asado (peso ya pelado)",
-    "1 huevo M",
-    "60 g de harina de almendras (unas 6 cucharadas colmadas)",
-    "Una pizca de sal (opcional, si no es para bebés)",
-    "2 cucharadas de puré de tomate natural",
-    "1 cucharada de queso rallado",
-    "1 cucharada de pechuga de pollo cocido y desmenuzado"
-   ],
-   "minutos": 45,
-   "porciones": 2,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/pizza-de-boniato-receta-en-freidora-de-aire.jpg",
-   "url": "https://www.pequerecetas.com/receta/pizza-de-boniato/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Pastel de puerros y gambas, el entrante que ya está listo cuando llaman al timbre",
-   "resumen": "Pastel de puerros y gambas jugoso, con trocitos de marisco y sin masa. Déjalo preparado con tiempo y sírvelo templado o frío.",
-   "ingredientes": [
-    "300 g de puerro limpio, de la parte blanca y la verde tierna",
-    "250 g de gambas crudas peladas (peso escurrido)",
-    "4 huevos grandes",
-    "200 ml de nata líquida para cocinar",
-    "20 ml de aceite de oliva virgen extra",
-    "5 g de mantequilla para el molde",
-    "Sal, pimienta negra y nuez moscada al gusto"
-   ],
-   "minutos": 25,
+   "minutos": 40,
    "porciones": 6,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/pastel-de-puerros-y-gambas-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/pastel-de-puerros-y-gambas-el-entrante-que-ya-esta-listo-cuando-llaman-al-timbre/183448/",
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/brazo-de-gitano-salado-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/brazo-de-gitano-salado-de-patata-y-atun/183076/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Salsa de pescado casera, un toque que se nota",
-   "resumen": "Con anchoas y un colador tendrás una salsa de pescado casera, rápida y sin fermentar pescado en casa. Úsala de cucharadita en cucharadita.",
+   "titulo": "Salsa de cebolla, de las que pasan de una cocina a otra",
+   "resumen": "Salsa de cebolla casera, suave y cremosa, con ideas para servirla con carne o pescado y ajustar el espesor sin que salgan grumos.",
    "ingredientes": [
-    "1 lata pequeña de filetes de anchoa en aceite de oliva",
-    "4 aceitunas negras sin hueso",
-    "1 diente de ajo pequeño",
-    "20 ml de salsa de soja normal (no dulce)",
-    "20 ml de agua",
-    "1 cucharadita rasa de miel"
+    "300 g de cebolla blanca una vez pelada",
+    "30 ml de aceite de oliva virgen extra (2 cucharadas)",
+    "8 g de harina de trigo (1 cucharada rasa aproximadamente)",
+    "50 ml de vino blanco seco",
+    "200 ml de caldo de verduras poco salado",
+    "Hasta 1 g de sal fina, solo si hace falta",
+    "1 pizca de pimienta negra molida"
    ],
-   "minutos": 10,
-   "porciones": 11,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-pescado-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/salsa-de-pescado-casera-un-toque-que-se-nota/183938/",
+   "minutos": 15,
+   "porciones": 4,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-cebolla-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/salsa-de-cebolla-de-las-que-pasan-de-una-cocina-a-otra/183861/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Sabayón casero (receta del tradicional Zabaione italiano)",
-   "resumen": "Sabayón casero al estilo italiano, cremoso y ligero, con vino Marsala y listo en pocos minutos al baño maría.",
+   "titulo": "Champiñones con jamón en freidora de aire",
+   "resumen": "Anímate a preparar estos champiñones con jamón en freidora de aire: rápidos, ligeros, y perfectos para un aperitivo o para acompañar una comida lista en minutos.",
    "ingredientes": [
-    "4 yemas de huevo",
-    "100 g de azúcar",
-    "120 ml de vino Marsala",
-    "Ralladura fina de ½ limón (opcional)"
+    "400 g de champiñones frescos",
+    "80 g de jamón serrano en dados o tiras",
+    "1 cucharada de aceite de oliva virgen extra (15 ml)",
+    "1 diente de ajo pequeño, picado",
+    "Pimienta negra al gusto",
+    "Perejil fresco picado (opcional)"
+   ],
+   "minutos": 15,
+   "porciones": 2,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/champinones-con-jamon-en-freidora-de-aire.jpg",
+   "url": "https://www.pequerecetas.com/receta/champinones-con-jamon-en-freidora-de-aire/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Pak choi salteado con sésamo y salsa de soja",
+   "resumen": "Pak choi salteado con sésamo, ajo y jengibre, una receta rápida y ligera que funciona como guarnición o plato vegetal.",
+   "ingredientes": [
+    "400 g de pak choi",
+    "1 cucharada de aceite vegetal (girasol o similar)",
+    "1 diente de ajo",
+    "10 g de jengibre fresco",
+    "2 cucharadas de salsa de soja",
+    "1 cucharadita de aceite de sésamo (puedes comprar aquí)",
+    "1 cucharada de semillas de sésamo",
+    "Chile fresco o seco al gusto (opcional)"
    ],
    "minutos": 20,
-   "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/sabayon-zabaione.jpg",
-   "url": "https://www.pequerecetas.com/receta/sabayon-zabaione-italiano/",
+   "porciones": 3,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/pak-choi-salteado.jpg",
+   "url": "https://www.pequerecetas.com/receta/pak-choi-salteado/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Mini Croissants de chocolate en airfryer – Listos en 10 minutos",
+   "resumen": "¿Buscáis un desayuno o merienda rápida? Estos Mini Croissants de Nutella en Airfryer se hacen con solo 3 ingredientes y en 10 minutos.",
+   "ingredientes": [
+    "1 pack de masa de hojaldre (de la sección de refrigerados)",
+    "Crema de cacao, p.ej. Nutella (unos 80g aprox.)",
+    "Azúcar glass para decorar",
+    "1 yema de huevo con un chorrito de leche",
+    "Freidora de aire, p.ej. esta"
+   ],
+   "minutos": 15,
+   "porciones": 10,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/04/croissants-hojaldre-nutella-chocolate-airfryer-02378.jpg",
+   "url": "https://www.pequerecetas.com/receta/croissants-nutella-chocolate-airfryer/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -137,7 +136,12 @@
   "https://www.pequerecetas.com/receta/pizza-de-boniato/",
   "https://www.abc.es/recetasderechupete/pastel-de-puerros-y-gambas-el-entrante-que-ya-esta-listo-cuando-llaman-al-timbre/183448/",
   "https://www.abc.es/recetasderechupete/salsa-de-pescado-casera-un-toque-que-se-nota/183938/",
-  "https://www.pequerecetas.com/receta/sabayon-zabaione-italiano/"
+  "https://www.pequerecetas.com/receta/sabayon-zabaione-italiano/",
+  "https://www.abc.es/recetasderechupete/brazo-de-gitano-salado-de-patata-y-atun/183076/",
+  "https://www.abc.es/recetasderechupete/salsa-de-cebolla-de-las-que-pasan-de-una-cocina-a-otra/183861/",
+  "https://www.pequerecetas.com/receta/champinones-con-jamon-en-freidora-de-aire/",
+  "https://www.pequerecetas.com/receta/pak-choi-salteado/",
+  "https://www.pequerecetas.com/receta/croissants-nutella-chocolate-airfryer/"
  ],
- "generatedAt": "2026-12-21T07:39:52.288Z"
+ "generatedAt": "2026-12-22T07:24:46.789Z"
 }
