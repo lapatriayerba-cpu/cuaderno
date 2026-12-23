@@ -1,93 +1,105 @@
 {
- "period": 20809,
+ "period": 20810,
  "items": [
   {
-   "titulo": "Brazo de gitano salado de patata y atún",
-   "resumen": "Brazo de gitano salado de patata y atún con huevo duro, tomate y mayonesa. Aprende a darle forma para servirlo frío en rodajas.",
+   "titulo": "Crema de setas y castañas, un entrante de otoño sin nata",
+   "resumen": "Prepara una crema de setas y castañas sin nata, con una guarnición dorada de ambos ingredientes. Un primer plato perfecto para Navidad.",
    "ingredientes": [
-    "1 kg de patatas para cocer, pesadas con piel",
-    "156 g de atún claro en aceite de oliva, peso escurrido (3 latas de 52 g escurridos)",
-    "2 huevos M",
-    "70 g de tomate frito",
-    "120 g de mayonesa comercial clásica (30 g para el relleno y 90 g para la cobertura)",
-    "30 g de pimientos del piquillo asados, en tiras y escurridos",
-    "20 g de aceitunas verdes sin hueso, escurridas",
-    "8 g de sal fina (6 g para la cocción y 2 g para el puré)"
+    "200 g de champiñones Portobello",
+    "100 g de setas shiitake",
+    "150 g de castañas cocidas y peladas",
+    "100 g de puerro (parte blanca)",
+    "150 g de patata pelada",
+    "500 ml de caldo de verduras",
+    "25 g de aceite de oliva virgen extra",
+    "Sal (al gusto)",
+    "Pimienta negra molida (al gusto)"
+   ],
+   "minutos": 30,
+   "porciones": 4,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/crema-de-setas-y-castanas-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/crema-de-setas-y-castanas-un-entrante-de-otono-sin-nata/183291/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Risotto de boletus o ceps",
+   "resumen": "Prepara un risotto de boletus cremoso y lleno de sabor, con el toque aromático de los funghi porcini ¡este risotto te va a conquistar!",
+   "ingredientes": [
+    "320 g de arroz arborio o carnaroli (unas 2 tazas)",
+    "300 g de boletus frescos o 30 g de boletus secos (rehidratados)",
+    "1 cebolla mediana (150 g aprox.)",
+    "1 diente de ajo",
+    "100 ml de vino blanco (½ vaso)",
+    "1 litro de caldo de verduras o de pollo",
+    "40 g de mantequilla (2 cucharadas)",
+    "40 g de queso parmesano rallado (4 cucharadas)",
+    "3 cucharadas de aceite de oliva virgen extra",
+    "Sal y pimienta al gusto",
+    "(Opcional) perejil fresco picado para decorar"
    ],
    "minutos": 40,
-   "porciones": 6,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/brazo-de-gitano-salado-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/brazo-de-gitano-salado-de-patata-y-atun/183076/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Salsa de cebolla, de las que pasan de una cocina a otra",
-   "resumen": "Salsa de cebolla casera, suave y cremosa, con ideas para servirla con carne o pescado y ajustar el espesor sin que salgan grumos.",
-   "ingredientes": [
-    "300 g de cebolla blanca una vez pelada",
-    "30 ml de aceite de oliva virgen extra (2 cucharadas)",
-    "8 g de harina de trigo (1 cucharada rasa aproximadamente)",
-    "50 ml de vino blanco seco",
-    "200 ml de caldo de verduras poco salado",
-    "Hasta 1 g de sal fina, solo si hace falta",
-    "1 pizca de pimienta negra molida"
-   ],
-   "minutos": 15,
    "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-cebolla-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/salsa-de-cebolla-de-las-que-pasan-de-una-cocina-a-otra/183861/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Champiñones con jamón en freidora de aire",
-   "resumen": "Anímate a preparar estos champiñones con jamón en freidora de aire: rápidos, ligeros, y perfectos para un aperitivo o para acompañar una comida lista en minutos.",
-   "ingredientes": [
-    "400 g de champiñones frescos",
-    "80 g de jamón serrano en dados o tiras",
-    "1 cucharada de aceite de oliva virgen extra (15 ml)",
-    "1 diente de ajo pequeño, picado",
-    "Pimienta negra al gusto",
-    "Perejil fresco picado (opcional)"
-   ],
-   "minutos": 15,
-   "porciones": 2,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/champinones-con-jamon-en-freidora-de-aire.jpg",
-   "url": "https://www.pequerecetas.com/receta/champinones-con-jamon-en-freidora-de-aire/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/risotto-de-boletus.jpg",
+   "url": "https://www.pequerecetas.com/receta/risotto-de-boletus/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Pak choi salteado con sésamo y salsa de soja",
-   "resumen": "Pak choi salteado con sésamo, ajo y jengibre, una receta rápida y ligera que funciona como guarnición o plato vegetal.",
+   "titulo": "Lasaña de berenjenas en freidora de aire",
+   "resumen": "Una forma sencilla de preparar lasaña de berenjenas en freidora de aire, con carne picada y queso cottage. Más ligera que la versión clásica y con mucho sabor.",
    "ingredientes": [
-    "400 g de pak choi",
-    "1 cucharada de aceite vegetal (girasol o similar)",
+    "½ kg de carne picada de ternera o mixta",
+    "1 berenjena grande",
+    "½ cebolla",
     "1 diente de ajo",
-    "10 g de jengibre fresco",
-    "2 cucharadas de salsa de soja",
-    "1 cucharadita de aceite de sésamo (puedes comprar aquí)",
-    "1 cucharada de semillas de sésamo",
-    "Chile fresco o seco al gusto (opcional)"
+    "1 zanahoria",
+    "200 g de queso cottage",
+    "390 g de tomate tamizado o tomate triturado",
+    "Queso mozzarella rallado o cualquier otro queso que gratine bien",
+    "1 cucharadita de orégano",
+    "Sal al gusto",
+    "Pimienta negra al gusto",
+    "Aceite de oliva virgen extra"
+   ],
+   "minutos": 35,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/03/lasana-de-berenjenas-receta-freidora-de-aire.jpg",
+   "url": "https://www.pequerecetas.com/receta/lasana-de-berenjenas-airfryer/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Brioche con anchoa del Cantábrico y mantequilla de ajo asado",
+   "resumen": "Brioche dorado en sartén con mantequilla de ajo asado, una anchoa del Cantábrico y cebollino. Ocho tostas para el aperitivo.",
+   "ingredientes": [
+    "4 rebanadas gruesas de pan brioche",
+    "8 filetes de anchoa del Cantábrico en aceite de oliva",
+    "50 g de mantequilla sin sal",
+    "1 cabeza mediana de ajo",
+    "5 ml de aceite de oliva virgen extra",
+    "4 tallos de cebollino fresco",
+    "1 pizca de sal"
    ],
    "minutos": 20,
-   "porciones": 3,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/pak-choi-salteado.jpg",
-   "url": "https://www.pequerecetas.com/receta/pak-choi-salteado/",
-   "fuente": "Pequerecetas"
+   "porciones": 4,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/brioche-con-anchoa-del-cantabrico-y-mantequilla-de-ajo-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/brioche-con-anchoa-del-cantabrico-y-mantequilla-de-ajo-asado/184034/",
+   "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Mini Croissants de chocolate en airfryer – Listos en 10 minutos",
-   "resumen": "¿Buscáis un desayuno o merienda rápida? Estos Mini Croissants de Nutella en Airfryer se hacen con solo 3 ingredientes y en 10 minutos.",
+   "titulo": "Bechamel para croquetas cremosa y fácil",
+   "resumen": "Descubre cómo preparar la bechamel para croquetas perfecta, cremosa y lista para cualquier relleno.",
    "ingredientes": [
-    "1 pack de masa de hojaldre (de la sección de refrigerados)",
-    "Crema de cacao, p.ej. Nutella (unos 80g aprox.)",
-    "Azúcar glass para decorar",
-    "1 yema de huevo con un chorrito de leche",
-    "Freidora de aire, p.ej. esta"
+    "1 litro de leche entera",
+    "100 g de mantequilla",
+    "100 g de harina de trigo",
+    "Sal al gusto",
+    "Nuez moscada (una pizca)",
+    "Pimienta blanca (opcional)",
+    "Un chorrito de aceite de oliva virgen extra"
    ],
-   "minutos": 15,
-   "porciones": 10,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/04/croissants-hojaldre-nutella-chocolate-airfryer-02378.jpg",
-   "url": "https://www.pequerecetas.com/receta/croissants-nutella-chocolate-airfryer/",
+   "minutos": 35,
+   "porciones": 25,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/receta-bechamel-para-croquetas.jpg",
+   "url": "https://www.pequerecetas.com/escuela-de-cocina/bechamel-para-croquetas/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -141,7 +153,12 @@
   "https://www.abc.es/recetasderechupete/salsa-de-cebolla-de-las-que-pasan-de-una-cocina-a-otra/183861/",
   "https://www.pequerecetas.com/receta/champinones-con-jamon-en-freidora-de-aire/",
   "https://www.pequerecetas.com/receta/pak-choi-salteado/",
-  "https://www.pequerecetas.com/receta/croissants-nutella-chocolate-airfryer/"
+  "https://www.pequerecetas.com/receta/croissants-nutella-chocolate-airfryer/",
+  "https://www.abc.es/recetasderechupete/crema-de-setas-y-castanas-un-entrante-de-otono-sin-nata/183291/",
+  "https://www.pequerecetas.com/receta/risotto-de-boletus/",
+  "https://www.pequerecetas.com/receta/lasana-de-berenjenas-airfryer/",
+  "https://www.abc.es/recetasderechupete/brioche-con-anchoa-del-cantabrico-y-mantequilla-de-ajo-asado/184034/",
+  "https://www.pequerecetas.com/escuela-de-cocina/bechamel-para-croquetas/"
  ],
- "generatedAt": "2026-12-22T07:24:46.789Z"
+ "generatedAt": "2026-12-23T07:23:18.935Z"
 }
