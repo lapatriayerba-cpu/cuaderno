@@ -1,61 +1,37 @@
 {
- "day": 20810,
+ "day": 20811,
  "items": [
   {
-   "titulo": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
-   "resumen": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron…",
-   "url": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-21"
+   "titulo": "La Ley de Propiedad Horizontal lo deja claro: el artículo que indica el número mínimo de juntas que cada comunidad de vecinos debe celebrar al año",
+   "resumen": "En las convocatorias de las juntas de vecinos es habitual encontrar dos horas de inicio separadas por treinta minutos. El motivo está en el artículo 16 de la Ley de Propiedad Horizontal…",
+   "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-deja-claro-articulo-que-indica-numero-minimo-juntas-que-cada-comunidad-vecinos-debe-celebrar-al-ano",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
-   "resumen": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?",
-   "url": "https://www.bbc.com/mundo/articles/c6wy9053g2wyo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-19"
+   "titulo": "Endesa empezó 2026 con un ciberataque. Lo va a cerrar con un acceso no autorizado: nombre, teléfono y DNI, robados",
+   "resumen": "El 13 de enero de este año contábamos que Endesa había sufrido un ciberataque . Pues bien, la empresa energética se va a despedir con otro ciberataque, de acuerdo con una carta a sus…",
+   "url": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-24"
   },
   {
-   "titulo": "Un día como hoy, en 1569",
-   "resumen": "en España, el corregidor Juan Rodríguez de Villafuerte Maldonado sale de Granada con 9000 infantes a combatir con los moriscos rebelados, dirigiéndose a Güéjar Sierra.",
-   "url": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
+   "titulo": "¿Y si la salud de tu memoria empezara en el intestino?",
+   "resumen": "La Fundació Rosa Maria Vivar reunió en Tarragona a una investigadora del CSIC y a un experto en psiconeuroinmunología para hablar de una de las ideas más sorprendentes de la ciencia…",
+   "url": "https://muyinteresante.okdiario.com/ciencia/y-si-la-salud-de-tu-memoria-empezara-en-el-intestino.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
-   "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
-   "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+   "titulo": "Las brechas de datos en las empresas se triplican en un año: “Los ciberataques constantes ya son la normalidad”",
+   "resumen": "Dos incidentes sacuden los sistemas de pago en España, ¿por qué se dispara la ciberdelincuencia en los pagos digitales? ¿Están en peligro nuestros pagos con tarjeta?",
+   "url": "https://elpais.com/tecnologia/2026-12-16/las-brechas-de-datos-en-las-empresas-se-triplican-en-un-ano-los-ciberataques-constantes-ya-son-la-normalidad.html",
    "fuente": "El País",
    "tema": "Tecnología",
    "fecha": "2026-12-16"
-  },
-  {
-   "titulo": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
-   "resumen": "¡Ahora sí, SpaceX ha hecho historia! El vuelo 16 de Starship ha completado con éxito sus tres puntos clave: recuperar el propulsor, desplegar los 24 satélites V3 de Starlink que llevaba a…",
-   "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Descubren entre volcanes y salares del desierto de Atacama un peculiar escorpión que permanecía oculto para la ciencia y que resplandece bajo la luz…",
-   "resumen": "Una expedición nocturna descubre en los paisajes volcánicos del altiplano chileno un diminuto escorpión cuya distribución podría ser excepcionalmente reducida.",
-   "url": "https://muyinteresante.okdiario.com/naturaleza/nuevo-escorpion-desierto-atacama-brachistosternus-ascotan.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-21"
-  },
-  {
-   "titulo": "¿Puedo poner protectores en las columnas del garaje para no rayar el coche? La Ley de Propiedad Horizontal aclara la duda",
-   "resumen": "Si queremos instalar un cepo en el centro de nuestra plaza de garaje para evitar que otros vecinos aparquen en ella, en principio bastaría con comunicarlo al presidente de la comunidad…",
-   "url": "https://www.genbeta.com/vivienda/puedo-poner-protectores-columnas-garaje-para-no-rayar-coche-ley-propiedad-horizontal-aclara-duda",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-22"
   },
   {
    "titulo": "Antonis Antoniou, epidemiólogo: “La pregunta fundamental es si la gente quiere conocer su riesgo de cáncer”",
@@ -66,181 +42,205 @@
    "fecha": "2026-12-19"
   },
   {
-   "titulo": "Ahora puedes ejecutar Linux de forma nativa en tu MacBook Neo sin renunciar a macOS",
-   "resumen": "Si tienes un MacBook Neo y le das vueltas a la idea de probar Linux, Aurora Silicon quiere ser tu salvación. La beta pública de este proyecto ya se encuentra disponible y permite elegir…",
-   "url": "https://hipertextual.com/apple/macbook-neo-linux-aurora-silicon/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
+   "titulo": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
+   "resumen": "Otros cuatro hombres también fueron condenados por abusar sexualmente y violar a Young bajo sumisión química.",
+   "url": "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
    "fecha": "2026-12-22"
   },
   {
-   "titulo": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
-   "resumen": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas.",
-   "url": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-21"
-  },
-  {
-   "titulo": "Un día como hoy, en 1933",
-   "resumen": "el rápido de Estrasburgo choca con el expreso de Nancy, causando 210 muertos y 300 heridos.",
-   "url": "https://es.wikipedia.org/wiki/Estrasburgo",
+   "titulo": "Un día como hoy, en 1884",
+   "resumen": "Llega el primer tranvía de mulas a Bogotá",
+   "url": "https://es.wikipedia.org/wiki/Tranv%C3%ADa",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
-   "resumen": "Las herramientas desarrolladas por la inteligencia artificial para enfrentarse a la conjetura de Birch y Swinnerton-Dyer podrían tener implicaciones en la seguridad de las comunicaciones",
-   "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-20"
-  },
-  {
-   "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
-   "resumen": "Cuando Anthropic lanzó Claude Opus 5.5 , me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa tanto, sobre todo comparado con…",
-   "url": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "El maltrato durante la infancia puede dejar una huella cerebral detectable décadas después",
-   "resumen": "¿Qué queda en nuestro cerebro de las experiencias más difíciles de la niñez? Una investigación con casi 2.000 adultos aborda la relación entre los abusos, la negligencia y la salud mental…",
-   "url": "https://muyinteresante.okdiario.com/ciencia/maltrato-infantil-huella-cerebro-decadas-despues.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Ana, 26 años, vive en Aranda de Duero y trabaja en Madrid: “Tardo tres horas, pero me sale mucho más rentable”",
-   "resumen": "Esto es lo que tiene que hacer Ana para llegar a su trabajo. Sale de casa a las 5:30 de la mañana y va a la estación de autobuses de Aranda de Duero. Allí coge el autobús que la lleva a…",
-   "url": "https://www.genbeta.com/protagonista/ana-26-anos-vive-aranda-duero-trabaja-madrid-tardo-tres-horas-me-sale-mucho-rentable",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Por qué queremos crear embriones humanos de 30 días en el laboratorio",
-   "resumen": "El autor valora la extensión de los límites legales para investigar cuestiones fundamentales de la fertilidad",
-   "url": "https://elpais.com/ciencia/2026-12-17/por-que-queremos-crear-embriones-humanos-de-30-dias-en-el-laboratorio.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
-   "resumen": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido…",
-   "url": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
+   "titulo": "Las 10 películas imprescindibles de Clint Eastwood que elevaron su leyenda (y dónde verlas)",
+   "resumen": "Ha muerto Clint Eastwood. Es la noticia que nadie quería dar. Pero todo en la vida llega y, a sus 96 años, la leyenda del cine nos ha dicho adiós para siempre. Mientras le lloramos, por…",
+   "url": "https://hipertextual.com/cine-television/las-10-peliculas-imprescindibles-de-clint-eastwood-que-elevaron-su-leyenda-y-donde-verlas/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "La reflexión de Gerard Piqué: “Siento envidia sana de Madrid. Es un ejemplo para Europa y para el mundo, ya me gustaría a mí que Barcelona estuviera…",
+   "resumen": "Gerard Piqué estaba junto a la estación de Atocha dando una charla sobre el tema del tenis. Era el 3 de noviembre de 2021 y todavía estaba en el Barça. En este evento, Piqué, que presidía…",
+   "url": "https://www.genbeta.com/celebrities/reflexion-gerard-pique-siento-envidia-sana-madrid-ejemplo-para-europa-para-mundo-me-gustaria-a-mi-que-barcelona-estuviera-a-ese-nivel",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Apple ha corregido un fallo en las copias de seguridad del iPhone. Cree que pudo usarse en un ataque \"extremadamente sofisticado\"",
+   "resumen": "Diciembre está dejando una sensación de inseguridad digital difícil de ignorar. En pocas semanas, un ciberataque a Redsys , expuso los datos de unas 500.000 tarjetas. Después, llegaron las…",
+   "url": "https://www.xataka.com/seguridad/apple-ha-corregido-fallo-copias-seguridad-iphone-cree-que-pudo-usarse-ataque-extremadamente-sofisticado",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Los doce días más peligrosos de la Navidad: así protegían sus casas los pueblos balcánicos de los demonios karakondzhuli",
+   "resumen": "Durante los doce días de Navidad, algunas comunidades balcánicas temían a criaturas nocturnas y recurrían a rituales para ahuyentarlas.",
+   "url": "https://muyinteresante.okdiario.com/historia/creencia-espiritus-malignos-12-dias-navidad-balcanes.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
+   "resumen": "También están experimentando problemas otras plataformas como Microsoft Store, EA, Roblox, Minecraft, Fortnite o GTA",
+   "url": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
    "fecha": "2026-12-22"
   },
   {
-   "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-   "resumen": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad.",
-   "url": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-19"
+   "titulo": "Dos tumbas excepcionales apuntan al poder de las mujeres en la sociedad que levantó los dólmenes de Antequera hace 5.000 años",
+   "resumen": "Un estudio internacional desvela que los pobladores de la zona, ahora un yacimiento Patrimonio de la Humanidad, apenas la abandonaban hace 5.000 años, ni siquiera para intercambiar ganado",
+   "url": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-24"
   },
   {
-   "titulo": "Un día como hoy, en 1912",
-   "resumen": "en Egipto se inaugura la presa de Asuán.",
-   "url": "https://es.wikipedia.org/wiki/Egipto",
+   "titulo": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
+   "resumen": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de…",
+   "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Un día como hoy, en 1936",
+   "resumen": "en Cuba, Federico Laredo Brú es elegido presidente.",
+   "url": "https://es.wikipedia.org/wiki/Cuba",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
-   "resumen": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia comportamientos inesperados",
-   "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-21"
+   "titulo": "¿A qué hora se estrena ‘Emily en París’ temporada 6?",
+   "resumen": "Netflix ya tiene listo el estreno de la temporada 6 de Emily en París. La exitosa serie protagonizada por Lily Collins regresa para reencontrarse con sus fans y endulzarles las navidades…",
+   "url": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-emily-en-paris-temporada-6/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "400 buitres llevan años yendo a comer a la misma masía de Teruel. Ahora su dueño se jubila y nadie toma el relevo",
-   "resumen": "El observatorio de Mas de Bunyol está en Valderrobres (Teruel) en la masía familiar de José Ramón Moragrega. Desde 1990, este ingeniero industrial y exmarino mercante ha impulsado este…",
-   "url": "https://www.xataka.com/ecologia-y-naturaleza/400-buitres-llevan-anos-yendo-a-comer-a-masia-teruel-ahora-su-dueno-se-jubila-nadie-toma-relevo",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "El legendario Peugeot 208 GTi regresa convertido en eléctrico y con una solución mecánica que encantará a los más puristas",
-   "resumen": "Cuatro décadas después del nacimiento del Peugeot 205 GTi, la marca francesa lleva sus siglas deportivas más admiradas a la era eléctrica. El nuevo E-208 GTi acelera de 0 a 100 km/h en 5,5…",
-   "url": "https://muyinteresante.okdiario.com/actualidad/peugeot-e-208-gti-281-cv-y-hasta-375-km-de-autonomia.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Manuel Hernández, abogado: “El primer error a la hora de heredar es el clásico, el de la liquidación de los impuestos de sucesiones”",
-   "resumen": "Cuando alguien fallece, surge la necesidad de conocer qué bienes ha dejado y cuáles son sus deudas . Además, hay que determinar quién va a ser responsable de llevar a cabo los distintos…",
-   "url": "https://www.genbeta.com/protagonista/manuel-hernandez-abogado-primer-error-a-hora-heredar-clasico-liquidacion-impuestos-sucesiones",
+   "titulo": "Toshisuke Kanazawa (90 años), deportista japonés: “No como carne, pescado, leche ni yogur. Mis tres comidas diarias se basan en arroz integral…",
+   "resumen": "Toshisuke Kanazawa celebró su 90 cumpleaños y al día siguiente ganó el Campeonato Japonés Máster de Culturismo en la modalidad de 85 años o más . Es su decimonoveno título nacional. Lleva…",
+   "url": "https://www.genbeta.com/protagonista/toshisuke-kanazawa-90-anos-deportista-japones-no-como-carne-pescado-leche-yogur-mis-tres-comidas-diarias-se-basan-arroz-integral-natto-sopa-miso",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "El mapa más detallado del cerebro del ratón revela reglas geométricas ocultas en el órgano del pensamiento",
-   "resumen": "Una iniciativa milmillonaria ilumina los circuitos neuronales de un ser vivo con una profundidad sin precedentes",
-   "url": "https://elpais.com/ciencia/2026-12-16/el-mapa-mas-detallado-del-cerebro-del-raton-revela-reglas-geometricas-ocultas-en-el-organo-del-pensamiento.html",
+   "titulo": "Palma DHS-10, análisis: estos auriculares de alta fidelidad son únicos. Y no solo por ser ‘made in Spain’",
+   "resumen": "Esta es la mejor carta de presentación de estos auriculares: son unos muy dignos herederos de los estupendos Palma DHS-1 , que irrumpieron en el mercado en septiembre de 2024. Aquella…",
+   "url": "https://www.xataka.com/analisis/palma-dhs-10-analisis-caracteristicas-precio-especificaciones",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "La Navidad más extravagante de la historia se vivió en la Inglaterra victoriana: desear felices fiestas podía incluir ranas criminales y hadas…",
+   "resumen": "Los británicos del siglo XIX podían felicitar la Navidad con unas ilustraciones tan extravagantes como perturbadoras que revelan su particular sentido del humor.",
+   "url": "https://muyinteresante.okdiario.com/historia/postales-navidad-victorianas-macabras.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
+   "resumen": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
+   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-24"
+  },
+  {
+   "titulo": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
+   "resumen": "La empresa SpaceX, propiedad de Elon Musk, ha logrado un hito inédito: recuperar tanto el propulsor como la nave de una lanzadera espacial, que además es la mayor y más potente jamás…",
+   "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
    "fuente": "El País",
    "tema": "Ciencia",
+   "fecha": "2026-12-22"
+  },
+  {
+   "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
+   "resumen": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
+   "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Un día como hoy, en 2014",
+   "resumen": "el Tratado de comercio de armas entró en vigor.",
+   "url": "https://es.wikipedia.org/wiki/Tratado_de_comercio_de_armas",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Muere Clint Eastwood a los 96 años: adiós a una de las mayores leyendas de la historia del cine",
+   "resumen": "El actor y director de cine Clint Eastwood ha muerto a los 96 años. Reconocido por su trabajo tanto delante como detrás de las cámaras, se convirtió en una figura clave en Hollywood…",
+   "url": "https://hipertextual.com/cine-television/muere-clint-eastwood-a-los-96-anos/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Arnold Schwarzenegger, actor: “Todo el mundo debería levantar cargas más pesadas al menos una o dos veces por semana”",
+   "resumen": "Arnold Schwarzenegger ha mantenido sus entrenamientos con pesas a sus 79 años de edad . Ha sido protagonista de películas como “Terminator”, “Depredador” o “Comando” e incluso ha ganado…",
+   "url": "https://www.genbeta.com/celebrities/arnold-schwarzenegger-actor-todo-mundo-deberia-levantar-cargas-pesadas-al-dos-veces-semana",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "El milagro que nadie esperaba: cómo Clint Eastwood pasó del cine de serie B a clásicos aclamados por la crítica",
+   "resumen": "Cuando se estrenó 'Harry el Sucio', Roger Ebert escribió que la posición moral de la película era fascista , y es una cantinela con la que esta excelente saga de thrillers protagonizados…",
+   "url": "https://www.xataka.com/cine-y-tv/milagro-que-nadie-esperaba-como-clint-eastwood-paso-cine-serie-b-a-clasicos-aclamados-critica",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Hace 1.560 millones de años ya existían grandes organismos multicelulares en mares casi desprovistos de oxígeno",
+   "resumen": "¿Qué necesitaban para crecer algunos de los primeros seres multicelulares visibles a simple vista? Las rocas del norte de China conservan pistas sobre un ingrediente que rara vez…",
+   "url": "https://muyinteresante.okdiario.com/ciencia/organismos-multicelulares-mares-poco-oxigeno-1560-millones-anos.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+   "resumen": "La demanda judicial contra OpenAI, Anthropic, Google, Meta o SpaceX busca bloquear los modelos de inteligencia artificial de “alto riesgo”",
+   "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
    "fecha": "2026-12-16"
   },
   {
-   "titulo": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
-   "resumen": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA. Investigadores de la Universidad de California en Santa Cruz desarrollaron una…",
-   "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
-   "resumen": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores.",
-   "url": "https://www.bbc.com/mundo/articles/c3y00r85n49lo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
+   "titulo": "SpaceX atrapa el propulsor de Starship y pone en órbita la nave: Musk acaricia su gran hito espacial",
+   "resumen": "La decisiva misión de prueba del mayor cohete de la historia tiene como meta capturar también el vehículo este martes, tras 22 horas y media de vuelo",
+   "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
    "fecha": "2026-12-21"
   },
   {
-   "titulo": "Un día como hoy, en 1715",
-   "resumen": "en Jadraque (Guadalajara) se celebra una entrevista entre la reina de España, Isabel de Farnesio, y la Princesa de los Ursinos.",
-   "url": "https://es.wikipedia.org/wiki/Jadraque",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
-   "resumen": "La revista ‘Science’ elige como avance del año la irrupción de la inteligencia artificial en las matemáticas y destaca además un fármaco contra el cáncer de páncreas, implantes cerebrales…",
-   "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te…",
-   "resumen": "Vivimos en una época en la que nunca había sido tan fácil recibir la aprobación de los demás y, sin embargo, millones de personas se sienten solas . Para Harry Reis , catedrático de…",
-   "url": "https://www.xataka.com/medicina-y-salud/harry-reis-psicologo-mayoria-cree-que-para-sentirse-querido-tiene-que-mostrarse-atractivo-exitoso-posible-eso-solo-logra-que-te-admiren",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Un físico somete la misteriosa estrella de Belén a más de 1.500 millones de simulaciones y descubre un problema difícil de explicar",
-   "resumen": "Una investigación que combina mecánica orbital y lingüística antigua cuestiona las explicaciones astronómicas de uno de los símbolos más reconocibles de la Navidad.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/misterio-estrella-belen-simulaciones-astronomicas.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-22"
+   "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
+   "resumen": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años.",
+   "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-23"
   }
  ],
- "generatedAt": "2026-12-23T07:23:18.935Z"
+ "generatedAt": "2026-12-24T07:23:52.297Z"
 }
