@@ -1,82 +1,138 @@
 {
- "day": 20812,
+ "day": 20813,
  "items": [
   {
-   "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-   "resumen": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a…",
-   "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "Un día como hoy, en 1968",
-   "resumen": "desde una órbita alrededor de la Luna, la nave espacial Apolo 8 realiza la primera maniobra de \"inyección trans-Tierra\", que enviará a la nave en un trayectoria de vuelta a la Tierra.",
-   "url": "https://es.wikipedia.org/wiki/Nave_espacial",
+   "titulo": "Un día como hoy, en 1246",
+   "resumen": "el rey Alfonso X de Castilla se casa con Violante de Aragón en la Colegiata de Valladolid.",
+   "url": "https://es.wikipedia.org/wiki/Alfonso_X_de_Castilla",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Una bacteria deja entrar arsénico por una puerta pensada para un nutriente: ¿cómo asume ese riesgo?",
-   "resumen": "Un equipo ha descubierto que la bacteria del cólera ajusta la producción de un transportador que, por error, deja pasar arseniato tóxico, y que lo hace según la densidad de población y el…",
-   "url": "https://muyinteresante.okdiario.com/ciencia/arseniato-transportador-bacteriano-senales-metabolicas.html",
+   "titulo": "Los genomas de unos gusanos marinos casi inmutables sugieren que perder genes fue una tendencia repetida en la evolución",
+   "resumen": "Los genomas de dos priapúlidos, gusanos marinos de aspecto muy antiguo, indican que otros animales que mudan, como artrópodos o nematodos, perdieron genes y reorganizaron sus cromosomas de…",
+   "url": "https://muyinteresante.okdiario.com/ciencia/genoma-gusanos-priapulidos-origen-evolutivo-animales.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   },
   {
-   "titulo": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-   "resumen": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
-   "url": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
+   "titulo": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+   "resumen": "Los trabajadores sanitarios quieren que haya límites en las responsabilidades que asumen cuando la tecnología haga daño a pacientes y poder optar por no usarla cuando consideren que hay…",
+   "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-21"
+  },
+  {
+   "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
+   "resumen": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
+   "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "La invención del panettone: la obsesión de España por el dulce italiano ya le pisa los talones al tradicional roscón",
-   "resumen": "En la última década, el panetone ha inundado el mercado español, provocando una guerra entre los fabricantes italianos y cambiando sustancialmente algunos de los hábitos más asentados de…",
-   "url": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
+   "titulo": "Casi todos los PC de los 90 tenían un botón \"Turbo\". Su función original era hacerlos más lentos",
+   "resumen": "Si tienes más de 35 años, posiblemente recuerdes que la mayoría de los PC antiguos tenían un botón llamado ' Turbo '. Este adicional, situado generalmente en la parte frontal de la torre…",
+   "url": "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-26"
   },
   {
-   "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
-   "resumen": "Motorola prepara cambios interesantes para una de sus líneas de móviles más vendidas, al menos a nivel de apariencia. El conocido filtrador Evan Blass ha compartido una imagen que…",
-   "url": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
+   "titulo": "La insólita defensa del director de ‘Avengers: Doomsday’ ante las malas críticas: «Son películas para niños»",
+   "resumen": "Las reseñas negativas que ha recibido Avengers: Doomsday desde su estreno siguen generando ruido, aun cuando la película ha superado los 1.000 millones de dólares de recaudación en la…",
+   "url": "https://hipertextual.com/cine-television/avengers-doomsday-joe-russo-peliculas-para-ninos/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
    "fecha": "2026-12-23"
   },
   {
-   "titulo": "La Ley de Propiedad Horizontal lo deja claro: puede prohibirte guardar objetos personales en tu plaza de garaje y lo dicen los artículos 7.1 y 9.1",
-   "resumen": "En una comunidad de vecinos de Guipúzcoa, varios propietarios pidieron al presidente que interviniese para que otros cinco vecinos retiraran los objetos que guardaban en sus plazas de…",
-   "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-deja-claro-puede-prohibirte-guardar-objetos-personales-tu-plaza-garaje-dicen-articulos-7-1-9-1",
+   "titulo": "La 'M-50 del agua' encara su recta final tras lustros de obras: una tubería de 104 km que rodea todo el área metropolitana de Madrid",
+   "resumen": "En diciembre de 2025, los operarios de Canal de Isabel II trabajaban en la instalación de una tubería de 2,2 kilómetros en Boadilla del Monte. Uno de los problemas que debían resolver era…",
+   "url": "https://www.genbeta.com/actualidad/m-50-agua-encara-su-recta-final-lustros-obras-tuberia-104-km-que-rodea-todo-area-metropolitana-madrid",
    "fuente": "Genbeta",
    "tema": "Internet",
    "fecha": "2026-12-24"
   },
   {
-   "titulo": "¿Por qué hay pandas completamente blancos? El hallazgo de dos ejemplares plantea un misterio genético",
-   "resumen": "Científicos documentan por primera vez la llegada a la edad adulta de un macho de unos nueve años y la aparición de una cría, los dos sin la franja negra, avistados en una reserva natural…",
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html",
+   "titulo": "La UE llama a adelantar la prevención cardiovascular: chequeos a partir de los 18 años y pruebas más completas y continuas a partir de los 35",
+   "resumen": "Un estudio ha demostrado que la aterosclerosis puede detectarse en personas adultas jóvenes aparentemente sanas y que su presencia es mucho más frecuente de lo que se pensaba",
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-ue-llama-a-adelantar-la-prevencion-cardiovascular-chequeos-a-partir-de-los-18-anos-y-pruebas-mas-completas-y-continuas-a-partir-de-los-35.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-21"
+  },
+  {
+   "titulo": "Un día como hoy, en 1923",
+   "resumen": "la comisión de reparaciones crea un comité de expertos dirigidos por Charles G. Dawes y Owen D. Young, con objeto de solucionar la incapacidad de Alemania para hacer frente a la deuda…",
+   "url": "https://es.wikipedia.org/wiki/Charles_G._Dawes",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "La Ninja CRISPi Pro baja de precio y se convierte en uno de los regalos estrella de esta Navidad",
+   "resumen": "Con 7 funciones de cocción, placa de parrilla con control de temperatura y un recipiente XL de 5,7 L por sólo 263€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/la-ninja-crispi-pro-baja-de-precio-y-se-convierte-en-uno-de-los-regalos-estrella-de-esta-navidad.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-25"
+  },
+  {
+   "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
+   "resumen": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
+   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-24"
+  },
+  {
+   "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
+   "resumen": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
+   "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-25"
+  },
+  {
+   "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
+   "resumen": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei , CEO de Anthropic, quien, en un ensayo…",
+   "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-25"
+  },
+  {
+   "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
+   "resumen": "Nothing podría estar preparando una muy ambiciosa expansión de su catálogo de dispositivos. Un vídeo promocional de la compañía ha revelado los presuntos planes de la compañía para…",
+   "url": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "La nieve y el hielo del invierno no solo son un problema para los coches, también para los trenes de alta velocidad. Japón tiene una solución tan…",
+   "resumen": "Desde su puesta en marcha en 1964, uno de los rasgos principales del Shinkansen (tren bala) japonés es su alta velocidad. Los primeros trenes del Tokaido alcanzaban los 210 kilómetros por…",
+   "url": "https://www.genbeta.com/innovacion-y-tecnologia/nieve-hielo-invierno-no-solo-problema-para-coches-tambien-para-trenes-alta-velocidad-japon-tiene-solucion-sencilla-como-espectacular",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-24"
+  },
+  {
+   "titulo": "La NASA improvisa una reparación navideña de emergencia: los astronautas intentarán arreglar la avería desde el exterior de la Estación Espacial",
+   "resumen": "La caída del sistema de refrigeración obliga a poner en marcha un paseo espacial que normalmente se prepara con semanas de antelación",
+   "url": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
    "fuente": "El País",
    "tema": "Ciencia",
    "fecha": "2026-12-23"
   },
   {
-   "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
-   "resumen": "El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para…",
-   "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-25"
-  },
-  {
-   "titulo": "Un día como hoy, en 1833",
-   "resumen": "en España ―en el marco de la primera guerra carlista― Baldomero Espartero consigue deshacer la fuerte partida del cabecilla Magranell en Valencia, que dominaba las tierras de Játiva y…",
-   "url": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+   "titulo": "Un día como hoy, en 1997",
+   "resumen": "en la isla de Montserrat (mar Caribe) explota el volcán Soufrière Hills; mueren 19 personas. Se crea un pequeño tsunami, que genera daños en otras islas.",
+   "url": "https://es.wikipedia.org/wiki/Montserrat",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
@@ -90,100 +146,44 @@
    "fecha": "2026-12-24"
   },
   {
-   "titulo": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
-   "resumen": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de…",
-   "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
+   "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+   "resumen": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia comportamientos inesperados",
+   "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-21"
+  },
+  {
+   "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+   "resumen": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
+   "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
-   "fecha": "2026-12-23"
+   "fecha": "2026-12-25"
   },
   {
-   "titulo": "Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante",
-   "resumen": "Pocas veces tiene uno la oportunidad de hacerse con un móvil de apariencia distinta. O algo que se sale de lo común. Con la evolución a smartphone, el dispositivo ha adoptado un uniforme…",
-   "url": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
+   "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
+   "resumen": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía…",
+   "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   },
   {
-   "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
-   "resumen": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA. Un fallo detectado en la aplicación oficial provoca que Windows destine…",
-   "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+   "titulo": "Súper oferta: el MacBook Neo baja su precio por Navidad hasta su mínimo histórico",
+   "resumen": "La llegada del MacBook Neo supuso toda una revolución. Un producto de Apple bien construido, que optimiza los componentes y con un precio muy bajo para lo que nos tiene acostumbrado Apple…",
+   "url": "https://hipertextual.com/ofertas-descuentos/macbook-neo-oferta/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
    "fecha": "2026-12-23"
   },
   {
-   "titulo": "Una familia cambia Madrid por un pueblo de Ciudad Real: “Aquí hemos encontrado calidad de vida”",
-   "resumen": "Madrid era una ciudad que le generaba mucha presión a Soraya por los horarios que tenía allí. Por esta razón, ella y los demás miembros de su familia numerosa decidieron buscar algo más…",
-   "url": "https://www.genbeta.com/protagonista/familia-cambia-madrid-pueblo-ciudad-real-aqui-hemos-encontrado-calidad-vida",
+   "titulo": "A sus 94 años, un jubilado continúa trabajando de forma independiente y transforma los limones de su jardín en ingresos extra",
+   "resumen": "En el patio de la casa de Raúl Salzone, en la localidad argentina de San Martín, hay un limonero que da frutos cuatro veces al año. Son tantos los limones que recoge que este jubilado de…",
+   "url": "https://www.genbeta.com/actualidad/a-sus-94-anos-jubilado-continua-trabajando-forma-independiente-transforma-limones-su-jardin-ingresos-extra",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
-   "resumen": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija…",
-   "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
-   "resumen": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
-   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "Un día como hoy, en 1076",
-   "resumen": "coronación de Boleslao II el Temerario como rey de Polonia.",
-   "url": "https://es.wikipedia.org/wiki/Boleslao_II_el_Temerario",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Un modelo estima que la contaminación asociada a los centros de datos de EE. UU. habría provocado 650 muertes prematuras",
-   "resumen": "Una investigación del MIT revela que la contaminación asociada al consumo eléctrico de los centros de datos puede afectar a poblaciones situadas a cientos de kilómetros.",
-   "url": "https://muyinteresante.okdiario.com/tecnologia/centros-datos-inteligencia-artificial-contaminacion-aire-muertes-prematuras-estudio-mit.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-   "resumen": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
-   "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
-   "resumen": "Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las…",
-   "url": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
-   "resumen": "Nothing podría estar preparando una muy ambiciosa expansión de su catálogo de dispositivos. Un vídeo promocional de la compañía ha revelado los presuntos planes de la compañía para…",
-   "url": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-23"
-  },
-  {
-   "titulo": "Soledad, tripulante de cabina de avión: “Yo era auxiliar de enfermería y cambié de profesión a los 50 años; nunca es tarde para hacer lo que te gusta”",
-   "resumen": "Soledad Navarro llevaba cuatro años trabajando como auxiliar de enfermería en un hospital público en Reino Unido. Tras la pandemia, sintió que estaba llegando al límite en ese puesto y…",
-   "url": "https://www.genbeta.com/protagonista/soledad-tripulante-cabina-avion-yo-era-auxiliar-enfermeria-cambie-profesion-a-50-anos-nunca-tarde-para-hacer-que-te-gusta",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   },
   {
    "titulo": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
@@ -194,6 +194,22 @@
    "fecha": "2026-12-22"
   },
   {
+   "titulo": "Un día como hoy, en 2004",
+   "resumen": "una cadena de maremotos, provocados por un terremoto de magnitud 9,3 cerca de Sumatra afectan, principalmente, a Indonesia, Sri Lanka, India y Tailandia. En todo el índico se contabilizan…",
+   "url": "https://es.wikipedia.org/wiki/Tsunami",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Amazon rebaja su Echo Show 8 y convierte uno de sus altavoces inteligentes más vendidos en un chollo",
+   "resumen": "Con una pantalla táctil HD de 8,7'', tecnología Omnisense, procesador AZ3 Pro, audio espacial envolvente, conectividad WiFi 6 y Bluetooth por sólo 109€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/amazon-rebaja-su-echo-show-8-y-convierte-uno-de-sus-altavoces-inteligentes-mas-vendidos-en-un-chollo.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-25"
+  },
+  {
    "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
    "resumen": "Un estudio en ‘Science’ con 13 modelos muestra que la inteligencia artificial abandona la recomendación más segura en el 82,6% de las conversaciones en cuanto el enfermo protesta. En los…",
    "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
@@ -202,45 +218,29 @@
    "fecha": "2026-12-24"
   },
   {
-   "titulo": "Un día como hoy, en 1000",
-   "resumen": "creación del Reino de Hungría con la coronación de Esteban I (fecha aproximada).",
-   "url": "https://es.wikipedia.org/wiki/Reino_de_Hungr%C3%ADa",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "Recuperan la inscripción fantasma del Coliseo: ¿y si fue el emperador Domiciano quien completó la construcción de la arena?",
-   "resumen": "Un estudio con escáner láser revisa la inscripción perdida del Coliseo y plantea que pudo conmemorar las obras de Domiciano.",
-   "url": "https://muyinteresante.okdiario.com/historia/inscripcion-fantasma-coliseo-domiciano.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
-   "resumen": "¿Te imaginas invitar a un desconocido a pasar la Navidad en tu casa y que nunca más se vaya? Eso le pasó a una joven pareja británica. No te pierdas el primer episodio de nuestro video…",
-   "url": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
+   "titulo": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
+   "resumen": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
+   "url": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
    "fuente": "BBC Mundo",
    "tema": "Mundo",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   },
   {
-   "titulo": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
-   "resumen": "El 23 de diciembre, SpaceX reconoció que en octubre limitó la velocidad de Starlink en Ucrania, después de comprobar que estaban conectándose a su red con drones . Según la compañía de…",
-   "url": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
+   "titulo": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+   "resumen": "Cada vez somos padres y madres más tarde . Y eso si llegamos a serlo algún día, claro. El fenómeno está requeteestudiado y afecta a países de todo el globo, desde la lejana Corea del Sur o…",
+   "url": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   },
   {
-   "titulo": "¿A qué hora se estrena ‘Emily en París’ temporada 6?",
-   "resumen": "Netflix ya tiene listo el estreno de la temporada 6 de Emily en París. La exitosa serie protagonizada por Lily Collins regresa para reencontrarse con sus fans y endulzarles las navidades…",
-   "url": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-emily-en-paris-temporada-6/",
+   "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
+   "resumen": "Motorola prepara cambios interesantes para una de sus líneas de móviles más vendidas, al menos a nivel de apariencia. El conocido filtrador Evan Blass ha compartido una imagen que…",
+   "url": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
    "fecha": "2026-12-23"
   }
  ],
- "generatedAt": "2026-12-25T07:23:23.173Z"
+ "generatedAt": "2026-12-26T07:12:35.657Z"
 }

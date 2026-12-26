@@ -1,93 +1,105 @@
 {
- "period": 20812,
+ "period": 20813,
  "items": [
   {
-   "titulo": "Pasta con alcachofas, una receta para comer pasta sin remordimientos",
-   "resumen": "Prepara pasta con alcachofas fácil y deliciosa, una receta de temporada con pocos ingredientes, ideal para comidas rápidas y llenas de sabor.",
+   "titulo": "Sopa de lentejas rojas árabe",
+   "resumen": "Prepara esta sopa de lentejas rojas al estilo libanés (Shorbat Adas). Cremosa, suave y fácil de preparar, perfecta para toda la familia y para niños.",
    "ingredientes": [
-    "320 g de pasta corta (penne, rigatoni o similar)",
-    "400 g de alcachofas frescas congeladas en cuartos",
-    "2 dientes de ajo",
-    "4 cucharadas de aceite de oliva virgen extra",
-    "60 g de queso parmesano en lascas",
-    "Sal al gusto",
-    "Pimienta negra al gusto",
-    "Perejil fresco picado (opcional)",
-    "1 hoja de albahaca fresca para servir (opcional)"
+    "200 g lentejas rojas",
+    "1 cebolla",
+    "1 diente de ajo",
+    "1 cucharadita de comino molido",
+    "1/2 cucharadita de curcuma",
+    "800 ml de agua o caldo de verdura",
+    "2 cucharadas de aceite de oliva",
+    "Sal",
+    "Zumo de limón"
    ],
    "minutos": 30,
-   "porciones": 2,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/02/pasta-con-alcachofas-frescas.jpg",
-   "url": "https://www.pequerecetas.com/receta/pasta-con-alcachofas/",
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/sopa-lentejas-rojas-arabe-01739.jpg",
+   "url": "https://www.pequerecetas.com/receta/sopa-de-lentejas-rojas-arabe/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "80 recetas para la comida de Navidad, con menús completos",
-   "resumen": "¿Os toca preparar la comida de Navidad este año? ¡Nada de nervios! Aquí tenéis el recetario definitivo para que escojáis vuestro menú navideño completo. Hemos escogido entre todas nuestras…",
+   "titulo": "Coxinhas de pollo, las famosas croquetas brasileñas",
+   "resumen": "Cómo hacer las famosas coxinhas de pollo brasileñas, una de los aperitivos más famosos de Brasil.",
    "ingredientes": [
-    "arroz",
-    "carne",
-    "pavo",
-    "verdura",
-    "pollo"
+    "500 ml de caldo de pollo",
+    "30 g de mantequilla",
+    "250 g de harina de trigo",
+    "300 g de pechuga de pollo",
+    "1 cebolla pequeña",
+    "1 diente de ajo",
+    "2 cucharadas de aceite de oliva",
+    "Sal al gusto",
+    "Pimienta negra al gusto",
+    "Perejil fresco picado",
+    "2 huevos",
+    "Pan rallado",
+    "Aceite abundante para freír"
    ],
-   "minutos": 40,
+   "minutos": 75,
+   "porciones": 20,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/como-hacer-coxinhas-de-pollo.jpg",
+   "url": "https://www.pequerecetas.com/receta/coxinhas-brasilenas/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Pintada rellena de frutos secos",
+   "resumen": "Pintada rellena de frutos secos y manzana. Un asado de fiesta con sus propios jugos y consejos para que el relleno quede en su punto.",
+   "ingredientes": [
+    "1 pintada entera limpia de unos 1,3 kg",
+    "2 manzanas reineta (aprox. 250 g limpias)",
+    "40 g de ciruelas pasas sin hueso",
+    "40 g de orejones de albaricoque",
+    "30 g de nueces peladas",
+    "40 g de miga de pan del día anterior",
+    "1 cebolla (aprox. 150 g limpia)",
+    "200 ml de caldo de pollo",
+    "Hasta 50 ml de agua caliente, solo si se seca el fondo de la fuente",
+    "25 ml de aceite de oliva virgen extra",
+    "Sal y pimienta negra al gusto"
+   ],
+   "minutos": 35,
    "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2021/11/Menu-de-Navidad-barato-con-pollo.jpg",
-   "url": "https://www.abc.es/recetasderechupete/10-menus-de-navidad-para-todos-los-bolsillos/44369/",
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/pintada-rellena-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/pintada-rellena-de-frutos-secos/183554/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Tortitas de avena y plátano BLW con solo 3 ingredientes",
-   "resumen": "Tortitas de avena y plátano BLW con solo 3 ingredientes, sin leche ni harina. Receta fácil para bebés y niños,lista en pocos minutos.",
+   "titulo": "Turrón de nata y nueces, la tableta que todavía apetece al final",
+   "resumen": "Turrón de nata y nueces con almendra molida: cómo preparar la pasta, prensarla y conseguir que la tableta se corte sin deshacerse.",
    "ingredientes": [
-    "2 plátanos maduros (aprox. 250 g)",
-    "2 huevos (tamaño M)",
-    "100 g de copos de avena",
-    "1 cucharadita de canela en polvo (opcional)"
+    "150 g de almendra cruda molida, sin piel",
+    "135 g de azúcar glas",
+    "85 g de nata líquida para montar, con un 35 % de materia grasa",
+    "65 g de nueces peladas"
    ],
    "minutos": 20,
-   "porciones": 8,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/tortitas-platano-avena-blw-01573.jpg",
-   "url": "https://www.pequerecetas.com/receta/tortitas-de-avena-y-platano-blw-con-solo-3-ingredientes/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Salsa de queso manchego",
-   "resumen": "Salsa de queso manchego suave y cremosa, sin harina. Aprende a fundir el queso sin grumos y sírvela con patatas, verduras o pasta.",
-   "ingredientes": [
-    "100 g de queso manchego DOP semicurado de leche pasteurizada, pesados sin corteza",
-    "200 ml de nata líquida para montar, con un 35 % de materia grasa y sin azúcar añadido",
-    "1 pizca de pimienta negra molida",
-    "1 pizca de sal fina, solo si hace falta"
-   ],
-   "minutos": 10,
-   "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-queso-manchego-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/salsa-de-queso-manchego/183908/",
+   "porciones": 10,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/turron-de-nata-y-nueces-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/turron-de-nata-y-nueces-la-tableta-que-todavia-apetece-al-final/183522/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Salmón al horno con limón",
-   "resumen": "Receta fácil de salmón al horno con limón y miel acompañado de patatas al romero. Plato jugoso, rápido y perfecto para comidas diarias o celebraciones especiales.",
+   "titulo": "Té de burbujas con perlas de tapioca (Bubble Tea)",
+   "resumen": "Aprende a preparar bubble tea, el famoso té de burbujas, con té negro, perlas de tapioca y tips caseros para un resultado delicioso.",
    "ingredientes": [
-    "600 g de lomos de salmón",
-    "2 dientes de ajo",
-    "1 limón (zumo y ralladura)",
-    "3 cucharadas de miel",
-    "3 cucharadas de aceite de oliva",
-    "Sal y pimienta al gusto",
-    "Hierbas frescas o un poco de zumo de limón para servir (opcional)",
-    "800 g de patatas baby",
-    "2 cebollas",
-    "1 diente de ajo",
-    "1 cucharada de aceite de oliva",
-    "1 cucharadita de romero seco o 1 ramita de romero fresco"
+    "2 bolsitas de té negro (o 6 g de té negro suelto)",
+    "250 ml de agua",
+    "150 ml de leche (la que uses habitualmente)",
+    "2 cucharaditas de azúcar moreno (ajusta al gusto)",
+    "40 g de perlas de tapioca (puedes comprarlas aquí)",
+    "1 cucharada de azúcar moreno",
+    "50 ml de agua",
+    "Cubos de hielo",
+    "1 cucharadita de miel o sirope (opcional)"
    ],
-   "minutos": 60,
-   "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/salmon-horno-limon-miel.jpg",
-   "url": "https://www.pequerecetas.com/receta/salmon-al-horno-con-limon/",
+   "minutos": 50,
+   "porciones": 2,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/te-boba.jpg",
+   "url": "https://www.pequerecetas.com/receta/bubble-tea-te-de-burbujas/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -156,7 +168,12 @@
   "https://www.abc.es/recetasderechupete/10-menus-de-navidad-para-todos-los-bolsillos/44369/",
   "https://www.pequerecetas.com/receta/tortitas-de-avena-y-platano-blw-con-solo-3-ingredientes/",
   "https://www.abc.es/recetasderechupete/salsa-de-queso-manchego/183908/",
-  "https://www.pequerecetas.com/receta/salmon-al-horno-con-limon/"
+  "https://www.pequerecetas.com/receta/salmon-al-horno-con-limon/",
+  "https://www.pequerecetas.com/receta/sopa-de-lentejas-rojas-arabe/",
+  "https://www.pequerecetas.com/receta/coxinhas-brasilenas/",
+  "https://www.abc.es/recetasderechupete/pintada-rellena-de-frutos-secos/183554/",
+  "https://www.abc.es/recetasderechupete/turron-de-nata-y-nueces-la-tableta-que-todavia-apetece-al-final/183522/",
+  "https://www.pequerecetas.com/receta/bubble-tea-te-de-burbujas/"
  ],
- "generatedAt": "2026-12-25T07:23:23.173Z"
+ "generatedAt": "2026-12-26T07:12:35.657Z"
 }
