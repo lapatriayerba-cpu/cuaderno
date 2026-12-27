@@ -1,105 +1,98 @@
 {
- "period": 20813,
+ "period": 20814,
  "items": [
   {
-   "titulo": "Sopa de lentejas rojas árabe",
-   "resumen": "Prepara esta sopa de lentejas rojas al estilo libanés (Shorbat Adas). Cremosa, suave y fácil de preparar, perfecta para toda la familia y para niños.",
+   "titulo": "Patatas asadas en freidora de aire",
+   "resumen": "Un clásico sin complicaciones: patatas asadas en freidora de aire con corte, tiempos y trucos para que salgan siempre perfectas.",
    "ingredientes": [
-    "200 g lentejas rojas",
-    "1 cebolla",
-    "1 diente de ajo",
-    "1 cucharadita de comino molido",
-    "1/2 cucharadita de curcuma",
-    "800 ml de agua o caldo de verdura",
-    "2 cucharadas de aceite de oliva",
-    "Sal",
-    "Zumo de limón"
+    "4 patatas medianas para asar (aprox. 200 g cada una)",
+    "1 cucharada de aceite de oliva virgen extra",
+    "½ cucharadita sal gruesa",
+    "Pimienta negra recién molida (opcional)",
+    "Hierbas secas al gusto: romero, tomillo o mezcla provenzal (opcional)",
+    "Freidora de aire (p.ej. esta)"
    ],
-   "minutos": 30,
+   "minutos": 40,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/sopa-lentejas-rojas-arabe-01739.jpg",
-   "url": "https://www.pequerecetas.com/receta/sopa-de-lentejas-rojas-arabe/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/patatas-asadas-freidora-de-aire-01404.jpg",
+   "url": "https://www.pequerecetas.com/receta/patatas-asadas-en-freidora-de-aire/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Coxinhas de pollo, las famosas croquetas brasileñas",
-   "resumen": "Cómo hacer las famosas coxinhas de pollo brasileñas, una de los aperitivos más famosos de Brasil.",
+   "titulo": "Corona de hojaldre de salmón con rosas de calabacín. Aperitivo fácil y vistoso para Navidad",
+   "resumen": "Un entrante que no dejará indiferente a nadie. Prepara esta corona de hojaldre de salmón con rosas de calabacín.",
    "ingredientes": [
-    "500 ml de caldo de pollo",
-    "30 g de mantequilla",
-    "250 g de harina de trigo",
-    "300 g de pechuga de pollo",
-    "1 cebolla pequeña",
-    "1 diente de ajo",
-    "2 cucharadas de aceite de oliva",
-    "Sal al gusto",
-    "Pimienta negra al gusto",
-    "Perejil fresco picado",
-    "2 huevos",
-    "Pan rallado",
-    "Aceite abundante para freír"
-   ],
-   "minutos": 75,
-   "porciones": 20,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/como-hacer-coxinhas-de-pollo.jpg",
-   "url": "https://www.pequerecetas.com/receta/coxinhas-brasilenas/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Pintada rellena de frutos secos",
-   "resumen": "Pintada rellena de frutos secos y manzana. Un asado de fiesta con sus propios jugos y consejos para que el relleno quede en su punto.",
-   "ingredientes": [
-    "1 pintada entera limpia de unos 1,3 kg",
-    "2 manzanas reineta (aprox. 250 g limpias)",
-    "40 g de ciruelas pasas sin hueso",
-    "40 g de orejones de albaricoque",
-    "30 g de nueces peladas",
-    "40 g de miga de pan del día anterior",
-    "1 cebolla (aprox. 150 g limpia)",
-    "200 ml de caldo de pollo",
-    "Hasta 50 ml de agua caliente, solo si se seca el fondo de la fuente",
-    "25 ml de aceite de oliva virgen extra",
-    "Sal y pimienta negra al gusto"
-   ],
-   "minutos": 35,
-   "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/pintada-rellena-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/pintada-rellena-de-frutos-secos/183554/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Turrón de nata y nueces, la tableta que todavía apetece al final",
-   "resumen": "Turrón de nata y nueces con almendra molida: cómo preparar la pasta, prensarla y conseguir que la tableta se corte sin deshacerse.",
-   "ingredientes": [
-    "150 g de almendra cruda molida, sin piel",
-    "135 g de azúcar glas",
-    "85 g de nata líquida para montar, con un 35 % de materia grasa",
-    "65 g de nueces peladas"
-   ],
-   "minutos": 20,
-   "porciones": 10,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/turron-de-nata-y-nueces-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/turron-de-nata-y-nueces-la-tableta-que-todavia-apetece-al-final/183522/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Té de burbujas con perlas de tapioca (Bubble Tea)",
-   "resumen": "Aprende a preparar bubble tea, el famoso té de burbujas, con té negro, perlas de tapioca y tips caseros para un resultado delicioso.",
-   "ingredientes": [
-    "2 bolsitas de té negro (o 6 g de té negro suelto)",
-    "250 ml de agua",
-    "150 ml de leche (la que uses habitualmente)",
-    "2 cucharaditas de azúcar moreno (ajusta al gusto)",
-    "40 g de perlas de tapioca (puedes comprarlas aquí)",
-    "1 cucharada de azúcar moreno",
-    "50 ml de agua",
-    "Cubos de hielo",
-    "1 cucharadita de miel o sirope (opcional)"
+    "2 láminas rectangulares de hojaldre",
+    "250 g de salmón ahumado",
+    "2 calabacines medianos",
+    "200 g de queso crema",
+    "1 huevo",
+    "1 limón",
+    "1 cucharada de eneldo fresco picado",
+    "1 cucharada de semillas de sésamo",
+    "Pimienta negra recién molida",
+    "Sal"
    ],
    "minutos": 50,
+   "porciones": 8,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/corona-de-hojaldre-de-salmon-con-roscas-de-calabacin-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/corona-de-hojaldre-de-salmon-con-rosas-de-calabacin-aperitivo-facil-y-vistoso-para-navidad/184107/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Duelos y Quebrantos manchegos, la receta de Don Quijote de la Mancha",
+   "resumen": "Prepara unos auténticos Duelos y Quebrantos manchegos con esta receta tradicional, fácil y muy energética. Un delicioso revuelto de huevo con chorizo, panceta y pan crujiente que encantará…",
+   "ingredientes": [
+    "5 huevos",
+    "2 chorizos",
+    "150 g de panceta",
+    "2 rebanadas de pan asentado (del día anterior)",
+    "Sal",
+    "Pimienta negra molida",
+    "Aceite de oliva virgen extra"
+   ],
+   "minutos": 20,
    "porciones": 2,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/te-boba.jpg",
-   "url": "https://www.pequerecetas.com/receta/bubble-tea-te-de-burbujas/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/receta-manchega-de-duelos-y-quebrantos-.jpg",
+   "url": "https://www.pequerecetas.com/receta/duelos-y-quebrantos-manchegos/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Merluza al cava, y que no se pierda ni una gota",
+   "resumen": "Merluza al cava con patatas y cebolla, en una sola cazuela. Cómo dejar la merluza jugosa y las patatas tiernas, sin que se deshagan.",
+   "ingredientes": [
+    "4 rodajas centrales de merluza con piel y espina (unos 750 g en total)",
+    "475 g de patatas, pesadas una vez peladas",
+    "140 g de cebolla limpia",
+    "30 ml de aceite de oliva virgen extra",
+    "200 ml de cava brut nature",
+    "125 ml de caldo de pescado, mejor si es poco salado",
+    "Sal y pimienta negra al gusto"
+   ],
+   "minutos": 20,
+   "porciones": 4,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/merluza-al-cava-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/merluza-al-cava-y-que-no-se-pierda-ni-una-gota/183780/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Berenjenas a la parmesana",
+   "resumen": "¿Te apetece preparar unas berenjenas a la parmesana caseras como las de los restaurantes italianos? Te enseño la receta paso a paso, fácil y espectacular.",
+   "ingredientes": [
+    "3 berenjenas grandes",
+    "500 g de tomate triturado natural",
+    "200 g de queso mozzarella",
+    "80 g de queso parmesano rallado",
+    "1 diente de ajo",
+    "Aceite de oliva virgen extra",
+    "Sal al gusto",
+    "Pimienta negra recién molida",
+    "Hojas de albahaca fresca"
+   ],
+   "minutos": 65,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/berenjenas-a-la-parmesana.jpg",
+   "url": "https://www.pequerecetas.com/receta/berenjenas-a-la-parmesana/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -173,7 +166,12 @@
   "https://www.pequerecetas.com/receta/coxinhas-brasilenas/",
   "https://www.abc.es/recetasderechupete/pintada-rellena-de-frutos-secos/183554/",
   "https://www.abc.es/recetasderechupete/turron-de-nata-y-nueces-la-tableta-que-todavia-apetece-al-final/183522/",
-  "https://www.pequerecetas.com/receta/bubble-tea-te-de-burbujas/"
+  "https://www.pequerecetas.com/receta/bubble-tea-te-de-burbujas/",
+  "https://www.pequerecetas.com/receta/patatas-asadas-en-freidora-de-aire/",
+  "https://www.abc.es/recetasderechupete/corona-de-hojaldre-de-salmon-con-rosas-de-calabacin-aperitivo-facil-y-vistoso-para-navidad/184107/",
+  "https://www.pequerecetas.com/receta/duelos-y-quebrantos-manchegos/",
+  "https://www.abc.es/recetasderechupete/merluza-al-cava-y-que-no-se-pierda-ni-una-gota/183780/",
+  "https://www.pequerecetas.com/receta/berenjenas-a-la-parmesana/"
  ],
- "generatedAt": "2026-12-26T07:12:35.657Z"
+ "generatedAt": "2026-12-27T07:11:40.945Z"
 }
