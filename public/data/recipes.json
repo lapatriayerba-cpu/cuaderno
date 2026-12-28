@@ -1,99 +1,110 @@
 {
- "period": 20814,
+ "period": 20815,
  "items": [
   {
-   "titulo": "Patatas asadas en freidora de aire",
-   "resumen": "Un clásico sin complicaciones: patatas asadas en freidora de aire con corte, tiempos y trucos para que salgan siempre perfectas.",
+   "titulo": "Hamburguesa de pollo BLW para bebés",
+   "resumen": "Prepara hamburguesa de pollo BLW con avena y verduras, acompañada de arroz y brócoli. Ideal para bebés desde 6 meses.",
    "ingredientes": [
-    "4 patatas medianas para asar (aprox. 200 g cada una)",
+    "250 g de pechuga de pollo (1 pechuga grande)",
+    "30 g de copos de avena suaves (3 cucharadas)",
+    "40 g de zanahoria rallada (media zanahoria)",
+    "40 g de calabacín rallado (medio calabacín pequeño)",
+    "1 huevo M",
     "1 cucharada de aceite de oliva virgen extra",
-    "½ cucharadita sal gruesa",
-    "Pimienta negra recién molida (opcional)",
-    "Hierbas secas al gusto: romero, tomillo o mezcla provenzal (opcional)",
-    "Freidora de aire (p.ej. esta)"
+    "100 g de arroz cocido (½ taza)",
+    "150 g de brócoli en floretes (1 taza)"
    ],
-   "minutos": 40,
+   "minutos": 20,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/patatas-asadas-freidora-de-aire-01404.jpg",
-   "url": "https://www.pequerecetas.com/receta/patatas-asadas-en-freidora-de-aire/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/09/hamburguesa-de-pollo-blw-para-bebes.jpg",
+   "url": "https://www.pequerecetas.com/receta/hamburguesa-de-pollo-blw-para-bebes/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Corona de hojaldre de salmón con rosas de calabacín. Aperitivo fácil y vistoso para Navidad",
-   "resumen": "Un entrante que no dejará indiferente a nadie. Prepara esta corona de hojaldre de salmón con rosas de calabacín.",
+   "titulo": "Christmas pudding británico, el postre navideño de frutas que se cuece al vapor",
+   "resumen": "Christmas pudding británico con frutas, especias y brandy. Cómo prepararlo, cocerlo al vapor y servirlo en Navidad.",
    "ingredientes": [
-    "2 láminas rectangulares de hojaldre",
-    "250 g de salmón ahumado",
-    "2 calabacines medianos",
-    "200 g de queso crema",
-    "1 huevo",
-    "1 limón",
-    "1 cucharada de eneldo fresco picado",
-    "1 cucharada de semillas de sésamo",
-    "Pimienta negra recién molida",
-    "Sal"
+    "200 g de pasas sultanas",
+    "150 g de pasas oscuras sin pepitas",
+    "100 g de orejones de albaricoque, troceados",
+    "1 manzana pequeña (unos 120 g de pulpa), pelada, sin corazón y picada",
+    "1 naranja (ralladura fina y zumo)",
+    "45 ml de brandy, ron o jerez dulce",
+    "75 g de mantequilla sin sal a temperatura ambiente, más unos 10 g para engrasar",
+    "100 g de azúcar moreno fino, preferiblemente tipo muscovado",
+    "2 huevos tamaño L",
+    "100 g de harina bizcochona (harina con levadura incorporada)",
+    "1 cucharadita de mixed spice o especias para repostería (unos 3 g)",
+    "40 g de miga de pan blanco fresco, desmenuzada",
+    "40 g de almendras crudas, picadas"
    ],
-   "minutos": 50,
+   "minutos": 465,
    "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/corona-de-hojaldre-de-salmon-con-roscas-de-calabacin-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/corona-de-hojaldre-de-salmon-con-rosas-de-calabacin-aperitivo-facil-y-vistoso-para-navidad/184107/",
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/christmas-pudding-portad.png",
+   "url": "https://www.abc.es/recetasderechupete/christmas-pudding-britanico-el-postre-navideno-de-frutas-que-se-cuece-al-vapor/180786/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Duelos y Quebrantos manchegos, la receta de Don Quijote de la Mancha",
-   "resumen": "Prepara unos auténticos Duelos y Quebrantos manchegos con esta receta tradicional, fácil y muy energética. Un delicioso revuelto de huevo con chorizo, panceta y pan crujiente que encantará…",
+   "titulo": "Sopa de trucha leonesa, un cuenco del Órbigo",
+   "resumen": "Sopa de trucha leonesa del Órbigo, con pan de hogaza bien empapado y trucha tierna. Un plato de cuchara para hacer en casa.",
    "ingredientes": [
-    "5 huevos",
-    "2 chorizos",
-    "150 g de panceta",
-    "2 rebanadas de pan asentado (del día anterior)",
-    "Sal",
-    "Pimienta negra molida",
-    "Aceite de oliva virgen extra"
-   ],
-   "minutos": 20,
-   "porciones": 2,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2026/01/receta-manchega-de-duelos-y-quebrantos-.jpg",
-   "url": "https://www.pequerecetas.com/receta/duelos-y-quebrantos-manchegos/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Merluza al cava, y que no se pierda ni una gota",
-   "resumen": "Merluza al cava con patatas y cebolla, en una sola cazuela. Cómo dejar la merluza jugosa y las patatas tiernas, sin que se deshagan.",
-   "ingredientes": [
-    "4 rodajas centrales de merluza con piel y espina (unos 750 g en total)",
-    "475 g de patatas, pesadas una vez peladas",
-    "140 g de cebolla limpia",
-    "30 ml de aceite de oliva virgen extra",
-    "200 ml de cava brut nature",
-    "125 ml de caldo de pescado, mejor si es poco salado",
-    "Sal y pimienta negra al gusto"
-   ],
-   "minutos": 20,
-   "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/merluza-al-cava-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/merluza-al-cava-y-que-no-se-pierda-ni-una-gota/183780/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Berenjenas a la parmesana",
-   "resumen": "¿Te apetece preparar unas berenjenas a la parmesana caseras como las de los restaurantes italianos? Te enseño la receta paso a paso, fácil y espectacular.",
-   "ingredientes": [
-    "3 berenjenas grandes",
-    "500 g de tomate triturado natural",
-    "200 g de queso mozzarella",
-    "80 g de queso parmesano rallado",
+    "2 truchas arcoíris de ración, de carne clara (unos 600 g antes de limpiar)",
+    "400 g de pan de hogaza del día anterior",
+    "1 litro de agua",
+    "60 ml de aceite de oliva virgen extra (4 cucharadas)",
+    "½ cebolla",
     "1 diente de ajo",
-    "Aceite de oliva virgen extra",
-    "Sal al gusto",
-    "Pimienta negra recién molida",
-    "Hojas de albahaca fresca"
+    "½ cucharada rasa de pimentón dulce",
+    "Sal fina"
    ],
-   "minutos": 65,
+   "minutos": 20,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/berenjenas-a-la-parmesana.jpg",
-   "url": "https://www.pequerecetas.com/receta/berenjenas-a-la-parmesana/",
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/sopa-de-trucha-leonesap-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/sopa-de-trucha-leonesa-un-cuenco-del-orbigo/183641/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Pato Pekín chino o Pato laqueado a la pekinesa",
+   "resumen": "Pato Pekín casero con piel crujiente, laqueado brillante y tortitas calientes ¡la versión casera del restaurante chino!",
+   "ingredientes": [
+    "1 pato entero de 2–2,5 kg",
+    "2 cucharadas de miel",
+    "2 cucharadas de vinagre de arroz (puedes comprarlo aquí",
+    "1 cucharada de salsa de soja",
+    "1 cucharadita de mezcla de cinco especias chinas (puedes comprarla aquí",
+    "1 trozo de jengibre de 3 cm",
+    "2 dientes de ajo",
+    "1 cucharadita de sal",
+    "100 ml de agua muy caliente",
+    "1 cucharada de vinagre de arroz",
+    "Tortitas u obleas para pato laqueado",
+    "Salsa hoisin (puedes comprarla aquí",
+    "1 pepino",
+    "2 cebolletas tiernas"
+   ],
+   "minutos": 700,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/pato-a-la-pequinesa.jpg",
+   "url": "https://www.pequerecetas.com/receta/pato-pekin-pato-laqueado-a-la-pekinesa/",
    "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Salsa verde a la vasca, de las de mojar pan",
+   "resumen": "Salsa verde a la vasca, ligera y con perejil fresco. Cómo ligarla sin grumos y servirla con pescado, almejas o unas patatas cocidas.",
+   "ingredientes": [
+    "30 ml de aceite de oliva virgen extra (2 cucharadas)",
+    "2 dientes de ajo, unos 10 g una vez pelados",
+    "12 g de harina de trigo",
+    "50 ml de vino blanco seco",
+    "300 ml de caldo de pescado poco salado",
+    "10 g de hojas de perejil fresco",
+    "Hasta 1 g de sal fina, solo si hace falta"
+   ],
+   "minutos": 15,
+   "porciones": 6,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-verde-a-la-vasca-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/salsa-verde-a-la-vasca-de-las-de-mojar-pan/183849/",
+   "fuente": "Recetas de Rechupete"
   }
  ],
  "history": [
@@ -171,7 +182,12 @@
   "https://www.abc.es/recetasderechupete/corona-de-hojaldre-de-salmon-con-rosas-de-calabacin-aperitivo-facil-y-vistoso-para-navidad/184107/",
   "https://www.pequerecetas.com/receta/duelos-y-quebrantos-manchegos/",
   "https://www.abc.es/recetasderechupete/merluza-al-cava-y-que-no-se-pierda-ni-una-gota/183780/",
-  "https://www.pequerecetas.com/receta/berenjenas-a-la-parmesana/"
+  "https://www.pequerecetas.com/receta/berenjenas-a-la-parmesana/",
+  "https://www.pequerecetas.com/receta/hamburguesa-de-pollo-blw-para-bebes/",
+  "https://www.abc.es/recetasderechupete/christmas-pudding-britanico-el-postre-navideno-de-frutas-que-se-cuece-al-vapor/180786/",
+  "https://www.abc.es/recetasderechupete/sopa-de-trucha-leonesa-un-cuenco-del-orbigo/183641/",
+  "https://www.pequerecetas.com/receta/pato-pekin-pato-laqueado-a-la-pekinesa/",
+  "https://www.abc.es/recetasderechupete/salsa-verde-a-la-vasca-de-las-de-mojar-pan/183849/"
  ],
- "generatedAt": "2026-12-27T07:11:40.945Z"
+ "generatedAt": "2026-12-28T07:43:17.042Z"
 }
