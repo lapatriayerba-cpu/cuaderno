@@ -1,110 +1,99 @@
 {
- "period": 20815,
+ "period": 20816,
  "items": [
   {
-   "titulo": "Hamburguesa de pollo BLW para bebés",
-   "resumen": "Prepara hamburguesa de pollo BLW con avena y verduras, acompañada de arroz y brócoli. Ideal para bebés desde 6 meses.",
+   "titulo": "Tarta de queso en microondas",
+   "resumen": "Esta tarta de queso en microondas es cremosa, rápida y perfecta para un postre improvisado. Una receta sencilla con base de galletas y toques personalizados.",
    "ingredientes": [
-    "250 g de pechuga de pollo (1 pechuga grande)",
-    "30 g de copos de avena suaves (3 cucharadas)",
-    "40 g de zanahoria rallada (media zanahoria)",
-    "40 g de calabacín rallado (medio calabacín pequeño)",
-    "1 huevo M",
-    "1 cucharada de aceite de oliva virgen extra",
-    "100 g de arroz cocido (½ taza)",
-    "150 g de brócoli en floretes (1 taza)"
+    "250 g de queso crema tipo Philadelphia",
+    "200 ml de nata líquida para montar (35% MG)",
+    "90 g de azúcar",
+    "2 huevos",
+    "1 cucharada de maicena (10 g)",
+    "1 cucharadita de esencia de vainilla",
+    "Ralladura de ½ limón (o 1 entero si te gusta más aromática)",
+    "120 g de galletas tipo digestive (o María)",
+    "60 g de mantequilla sin sal, derretida",
+    "Salsa de caramelo, mermelada o el topping que quieras",
+    "Molde de silicona desmontable de 15-18 cm como este",
+    "Varillas",
+    "Espátula",
+    "Bol"
    ],
-   "minutos": 20,
-   "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/09/hamburguesa-de-pollo-blw-para-bebes.jpg",
-   "url": "https://www.pequerecetas.com/receta/hamburguesa-de-pollo-blw-para-bebes/",
+   "minutos": 258,
+   "porciones": 6,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/cheesecake-al-microondas.jpg",
+   "url": "https://www.pequerecetas.com/receta/tarta-de-queso-en-microondas/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Christmas pudding británico, el postre navideño de frutas que se cuece al vapor",
-   "resumen": "Christmas pudding británico con frutas, especias y brandy. Cómo prepararlo, cocerlo al vapor y servirlo en Navidad.",
+   "titulo": "Salsa de mostaza, suave sin perder carácter",
+   "resumen": "Salsa de mostaza cremosa para carne, pescado o patatas. Aprende cuándo añadir la Dijon y cómo dejar la salsa en su punto.",
    "ingredientes": [
-    "200 g de pasas sultanas",
-    "150 g de pasas oscuras sin pepitas",
-    "100 g de orejones de albaricoque, troceados",
-    "1 manzana pequeña (unos 120 g de pulpa), pelada, sin corazón y picada",
-    "1 naranja (ralladura fina y zumo)",
-    "45 ml de brandy, ron o jerez dulce",
-    "75 g de mantequilla sin sal a temperatura ambiente, más unos 10 g para engrasar",
-    "100 g de azúcar moreno fino, preferiblemente tipo muscovado",
-    "2 huevos tamaño L",
-    "100 g de harina bizcochona (harina con levadura incorporada)",
-    "1 cucharadita de mixed spice o especias para repostería (unos 3 g)",
-    "40 g de miga de pan blanco fresco, desmenuzada",
-    "40 g de almendras crudas, picadas"
-   ],
-   "minutos": 465,
-   "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/christmas-pudding-portad.png",
-   "url": "https://www.abc.es/recetasderechupete/christmas-pudding-britanico-el-postre-navideno-de-frutas-que-se-cuece-al-vapor/180786/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Sopa de trucha leonesa, un cuenco del Órbigo",
-   "resumen": "Sopa de trucha leonesa del Órbigo, con pan de hogaza bien empapado y trucha tierna. Un plato de cuchara para hacer en casa.",
-   "ingredientes": [
-    "2 truchas arcoíris de ración, de carne clara (unos 600 g antes de limpiar)",
-    "400 g de pan de hogaza del día anterior",
-    "1 litro de agua",
-    "60 ml de aceite de oliva virgen extra (4 cucharadas)",
-    "½ cebolla",
-    "1 diente de ajo",
-    "½ cucharada rasa de pimentón dulce",
-    "Sal fina"
-   ],
-   "minutos": 20,
-   "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/sopa-de-trucha-leonesap-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/sopa-de-trucha-leonesa-un-cuenco-del-orbigo/183641/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Pato Pekín chino o Pato laqueado a la pekinesa",
-   "resumen": "Pato Pekín casero con piel crujiente, laqueado brillante y tortitas calientes ¡la versión casera del restaurante chino!",
-   "ingredientes": [
-    "1 pato entero de 2–2,5 kg",
-    "2 cucharadas de miel",
-    "2 cucharadas de vinagre de arroz (puedes comprarlo aquí",
-    "1 cucharada de salsa de soja",
-    "1 cucharadita de mezcla de cinco especias chinas (puedes comprarla aquí",
-    "1 trozo de jengibre de 3 cm",
-    "2 dientes de ajo",
-    "1 cucharadita de sal",
-    "100 ml de agua muy caliente",
-    "1 cucharada de vinagre de arroz",
-    "Tortitas u obleas para pato laqueado",
-    "Salsa hoisin (puedes comprarla aquí",
-    "1 pepino",
-    "2 cebolletas tiernas"
-   ],
-   "minutos": 700,
-   "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/pato-a-la-pequinesa.jpg",
-   "url": "https://www.pequerecetas.com/receta/pato-pekin-pato-laqueado-a-la-pekinesa/",
-   "fuente": "Pequerecetas"
-  },
-  {
-   "titulo": "Salsa verde a la vasca, de las de mojar pan",
-   "resumen": "Salsa verde a la vasca, ligera y con perejil fresco. Cómo ligarla sin grumos y servirla con pescado, almejas o unas patatas cocidas.",
-   "ingredientes": [
-    "30 ml de aceite de oliva virgen extra (2 cucharadas)",
-    "2 dientes de ajo, unos 10 g una vez pelados",
-    "12 g de harina de trigo",
+    "200 ml de nata líquida con un 35 % de materia grasa",
     "50 ml de vino blanco seco",
-    "300 ml de caldo de pescado poco salado",
-    "10 g de hojas de perejil fresco",
+    "25 g de chalota limpia (una pequeña, aproximadamente)",
+    "12 g de mantequilla sin sal",
+    "25 g de mostaza de Dijon lisa",
+    "1 pizca de pimienta negra molida",
     "Hasta 1 g de sal fina, solo si hace falta"
    ],
-   "minutos": 15,
-   "porciones": 6,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-verde-a-la-vasca-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/salsa-verde-a-la-vasca-de-las-de-mojar-pan/183849/",
+   "minutos": 10,
+   "porciones": 4,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-mostaza-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/salsa-de-mostaza-suave-sin-perder-caracter/183874/",
    "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Canapés de Halloween fáciles y originales para fiestas",
+   "resumen": "Canapés de Halloween fáciles y originales para fiestas: ideas saladas, divertidas y listas en pocos minutos para sorprender a todos.",
+   "ingredientes": [
+    "1 paquete de obleas para empanadillas (o masa quebrada casera si prefieres)",
+    "200 g de salsa de tomate frito",
+    "150 g de queso mozzarella rallado",
+    "Aceitunas negras sin hueso",
+    "Orégano",
+    "Aceite de oliva virgen extra"
+   ],
+   "minutos": null,
+   "porciones": null,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/canapes-faciles-rapidos-halloween.jpg",
+   "url": "https://www.pequerecetas.com/receta/canapes-de-halloween/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "Tiramisú de panettone, postre navideño de mascarpone y café",
+   "resumen": "Tiramisú de panettone con mascarpone, café y cacao. Un postre navideño sin horno, cremoso y perfecto para preparar con antelación.",
+   "ingredientes": [
+    "400 g de panettone clásico con pasas y fruta confitada, sin relleno",
+    "500 g de queso mascarpone",
+    "250 ml de nata para montar, con un 35 % de materia grasa",
+    "60 g de azúcar glas",
+    "160 ml de café fuerte, preparado sin azúcar",
+    "12 g de cacao puro en polvo, sin azúcar"
+   ],
+   "minutos": 30,
+   "porciones": 8,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/tiramisu-de-panettone-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/tiramisu-de-panettone-postre-navideno-de-mascarpone-y-cafe/182941/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "20 galletas de Halloween horripilantes y divertidas",
+   "resumen": "Descubre las mejores galletas de Halloween. Recetas fáciles (mantequilla, chocolate, jengibre), ideas sin moldes y cómo decorarlas con glaseado y fondant.",
+   "ingredientes": [
+    "250 g de harina de trigo de todo uso",
+    "125 g de mantequilla sin sal (a temperatura ambiente)",
+    "125 g de azúcar glas",
+    "1 huevo mediano (también a temperatura ambiente)",
+    "1 cucharadita de extracto de vainilla",
+    "Una pizca de sal"
+   ],
+   "minutos": null,
+   "porciones": null,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/galletas-de-halloween-recetas.jpg",
+   "url": "https://www.pequerecetas.com/receta/galletas-de-halloween/",
+   "fuente": "Pequerecetas"
   }
  ],
  "history": [
@@ -187,7 +176,12 @@
   "https://www.abc.es/recetasderechupete/christmas-pudding-britanico-el-postre-navideno-de-frutas-que-se-cuece-al-vapor/180786/",
   "https://www.abc.es/recetasderechupete/sopa-de-trucha-leonesa-un-cuenco-del-orbigo/183641/",
   "https://www.pequerecetas.com/receta/pato-pekin-pato-laqueado-a-la-pekinesa/",
-  "https://www.abc.es/recetasderechupete/salsa-verde-a-la-vasca-de-las-de-mojar-pan/183849/"
+  "https://www.abc.es/recetasderechupete/salsa-verde-a-la-vasca-de-las-de-mojar-pan/183849/",
+  "https://www.pequerecetas.com/receta/tarta-de-queso-en-microondas/",
+  "https://www.abc.es/recetasderechupete/salsa-de-mostaza-suave-sin-perder-caracter/183874/",
+  "https://www.pequerecetas.com/receta/canapes-de-halloween/",
+  "https://www.abc.es/recetasderechupete/tiramisu-de-panettone-postre-navideno-de-mascarpone-y-cafe/182941/",
+  "https://www.pequerecetas.com/receta/galletas-de-halloween/"
  ],
- "generatedAt": "2026-12-28T07:43:17.042Z"
+ "generatedAt": "2026-12-29T07:35:19.892Z"
 }
