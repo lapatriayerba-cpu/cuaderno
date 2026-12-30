@@ -1,98 +1,99 @@
 {
- "period": 20816,
+ "period": 20817,
  "items": [
   {
-   "titulo": "Tarta de queso en microondas",
-   "resumen": "Esta tarta de queso en microondas es cremosa, rápida y perfecta para un postre improvisado. Una receta sencilla con base de galletas y toques personalizados.",
+   "titulo": "Pan de gambas",
+   "resumen": "Aprende a hacer pan de gambas casero, crujiente y sabroso, paso a paso, con trucos y consejos para que te quede perfecto.",
    "ingredientes": [
-    "250 g de queso crema tipo Philadelphia",
-    "200 ml de nata líquida para montar (35% MG)",
-    "90 g de azúcar",
-    "2 huevos",
-    "1 cucharada de maicena (10 g)",
-    "1 cucharadita de esencia de vainilla",
-    "Ralladura de ½ limón (o 1 entero si te gusta más aromática)",
-    "120 g de galletas tipo digestive (o María)",
-    "60 g de mantequilla sin sal, derretida",
-    "Salsa de caramelo, mermelada o el topping que quieras",
-    "Molde de silicona desmontable de 15-18 cm como este",
-    "Varillas",
-    "Espátula",
-    "Bol"
+    "200 g de gambas peladas crudas",
+    "150 g de fécula de tapioca (o almidón de yuca)",
+    "1 cucharadita de sal",
+    "5 g de sal",
+    "½ cucharadita de azúcar",
+    "1 cucharada de aceite de girasol",
+    "Aceite para freír"
    ],
-   "minutos": 258,
-   "porciones": 6,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/cheesecake-al-microondas.jpg",
-   "url": "https://www.pequerecetas.com/receta/tarta-de-queso-en-microondas/",
+   "minutos": 390,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/pan-de-gambas-casero.jpg",
+   "url": "https://www.pequerecetas.com/receta/pan-de-gambas/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Salsa de mostaza, suave sin perder carácter",
-   "resumen": "Salsa de mostaza cremosa para carne, pescado o patatas. Aprende cuándo añadir la Dijon y cómo dejar la salsa en su punto.",
+   "titulo": "Crema pastelera en microondas",
+   "resumen": "Descubre cómo hacer crema pastelera en microondas en solo 5 minutos: una receta fácil, rápida y perfecta para rellenar postres y tartas.",
    "ingredientes": [
-    "200 ml de nata líquida con un 35 % de materia grasa",
-    "50 ml de vino blanco seco",
-    "25 g de chalota limpia (una pequeña, aproximadamente)",
-    "12 g de mantequilla sin sal",
-    "25 g de mostaza de Dijon lisa",
-    "1 pizca de pimienta negra molida",
-    "Hasta 1 g de sal fina, solo si hace falta"
+    "500 ml de leche entera",
+    "4 yemas de huevo",
+    "100 g de azúcar",
+    "40 g de almidón de maíz (maicena)",
+    "1 cucharadita de esencia de vainilla",
+    "Piel de limón (opcional, pero le da un toque muy rico)"
    ],
    "minutos": 10,
-   "porciones": 4,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/salsa-de-mostaza-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/salsa-de-mostaza-suave-sin-perder-caracter/183874/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Canapés de Halloween fáciles y originales para fiestas",
-   "resumen": "Canapés de Halloween fáciles y originales para fiestas: ideas saladas, divertidas y listas en pocos minutos para sorprender a todos.",
-   "ingredientes": [
-    "1 paquete de obleas para empanadillas (o masa quebrada casera si prefieres)",
-    "200 g de salsa de tomate frito",
-    "150 g de queso mozzarella rallado",
-    "Aceitunas negras sin hueso",
-    "Orégano",
-    "Aceite de oliva virgen extra"
-   ],
-   "minutos": null,
-   "porciones": null,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/canapes-faciles-rapidos-halloween.jpg",
-   "url": "https://www.pequerecetas.com/receta/canapes-de-halloween/",
+   "porciones": 6,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/crema-pastelera-rapida.jpg",
+   "url": "https://www.pequerecetas.com/receta/crema-pastelera-en-microondas/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Tiramisú de panettone, postre navideño de mascarpone y café",
-   "resumen": "Tiramisú de panettone con mascarpone, café y cacao. Un postre navideño sin horno, cremoso y perfecto para preparar con antelación.",
+   "titulo": "Pastel frío de cangrejo y langostinos, tres capas de pan y salsa rosa",
+   "resumen": "Pastel frío de cangrejo y langostinos con pan de molde y salsa rosa. Déjalo hecho con tiempo y sírvelo en seis porciones.",
    "ingredientes": [
-    "400 g de panettone clásico con pasas y fruta confitada, sin relleno",
-    "500 g de queso mascarpone",
-    "250 ml de nata para montar, con un 35 % de materia grasa",
-    "60 g de azúcar glas",
-    "160 ml de café fuerte, preparado sin azúcar",
-    "12 g de cacao puro en polvo, sin azúcar"
+    "220 g de langostinos cocidos y pelados (peso escurrido)",
+    "150 g de palitos de cangrejo (surimi)",
+    "2 huevos grandes",
+    "9 rebanadas de pan de molde sin corteza (unos 210 g)",
+    "150 g de salsa rosa"
    ],
-   "minutos": 30,
-   "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/tiramisu-de-panettone-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/tiramisu-de-panettone-postre-navideno-de-mascarpone-y-cafe/182941/",
+   "minutos": 25,
+   "porciones": 6,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/pastel-frio-de-cangrejo-y-langostinos-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/pastel-frio-de-cangrejo-y-langostinos-tres-capas-de-pan-y-salsa-rosa/183380/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "20 galletas de Halloween horripilantes y divertidas",
-   "resumen": "Descubre las mejores galletas de Halloween. Recetas fáciles (mantequilla, chocolate, jengibre), ideas sin moldes y cómo decorarlas con glaseado y fondant.",
+   "titulo": "Natilla colombiana navideña, el dulce de panela que se corta en porciones",
+   "resumen": "Prepara natilla colombiana navideña con leche, panela y canela. Firme para cortar y perfecta para acompañar buñuelos.",
    "ingredientes": [
-    "250 g de harina de trigo de todo uso",
-    "125 g de mantequilla sin sal (a temperatura ambiente)",
-    "125 g de azúcar glas",
-    "1 huevo mediano (también a temperatura ambiente)",
-    "1 cucharadita de extracto de vainilla",
-    "Una pizca de sal"
+    "1 litro de leche entera",
+    "150 g de fécula o almidón de maíz fino (maicena, no harina de maíz precocida)",
+    "250 g de panela rallada",
+    "25 g de mantequilla sin sal (20 g para la natilla y 5 g para el molde)",
+    "2 astillas o ramas pequeñas de canela",
+    "2 clavos de olor enteros",
+    "1 pizca de sal (aproximadamente 1 g)",
+    "2 g de canela molida para terminar"
+   ],
+   "minutos": 35,
+   "porciones": 8,
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/natilla-colombiana-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/natilla-colombiana-navidena-el-dulce-de-panela-que-se-corta-en-porciones/181315/",
+   "fuente": "Recetas de Rechupete"
+  },
+  {
+   "titulo": "Donuts para Halloween espeluznantes",
+   "resumen": "¿Buscas los mejores donuts para Halloween? Aprende la receta casera más esponjosa y las ideas más originales y fáciles para decorarlos. ¡Triunfa en tu fiesta!",
+   "ingredientes": [
+    "400 g de harina de fuerza",
+    "250 ml de leche",
+    "La piel de una naranja",
+    "½ cucharadita de sal",
+    "2 sobres de levadura de panadero (la seca, deshidratada)",
+    "1 huevo",
+    "50 g de mantequilla",
+    "50 g de azúcar",
+    "Aceite suave para freír los donuts",
+    "200 g de chocolate blanco de cobertura (para los colores naranja y morado)",
+    "100 g de chocolate negro o con leche de cobertura (para los oscuros)",
+    "colorante alimentario en gel de color naranja y morado (mejor si es liposoluble)",
+    "pepitas de chocolate",
+    "sprinkles o bolitas de azúcar para decorar"
    ],
    "minutos": null,
    "porciones": null,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/galletas-de-halloween-recetas.jpg",
-   "url": "https://www.pequerecetas.com/receta/galletas-de-halloween/",
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/halloween-donut.jpg",
+   "url": "https://www.pequerecetas.com/receta/donuts-para-halloween/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -181,7 +182,12 @@
   "https://www.abc.es/recetasderechupete/salsa-de-mostaza-suave-sin-perder-caracter/183874/",
   "https://www.pequerecetas.com/receta/canapes-de-halloween/",
   "https://www.abc.es/recetasderechupete/tiramisu-de-panettone-postre-navideno-de-mascarpone-y-cafe/182941/",
-  "https://www.pequerecetas.com/receta/galletas-de-halloween/"
+  "https://www.pequerecetas.com/receta/galletas-de-halloween/",
+  "https://www.pequerecetas.com/receta/pan-de-gambas/",
+  "https://www.pequerecetas.com/receta/crema-pastelera-en-microondas/",
+  "https://www.abc.es/recetasderechupete/pastel-frio-de-cangrejo-y-langostinos-tres-capas-de-pan-y-salsa-rosa/183380/",
+  "https://www.abc.es/recetasderechupete/natilla-colombiana-navidena-el-dulce-de-panela-que-se-corta-en-porciones/181315/",
+  "https://www.pequerecetas.com/receta/donuts-para-halloween/"
  ],
- "generatedAt": "2026-12-29T07:35:19.892Z"
+ "generatedAt": "2026-12-30T07:24:00.711Z"
 }

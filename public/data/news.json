@@ -1,69 +1,29 @@
 {
- "day": 20816,
+ "day": 20817,
  "items": [
   {
-   "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
-   "resumen": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija…",
-   "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+   "titulo": "Dos astronautas de la Estación Internacional culminan su reparación de emergencia tras tres paseos espaciales",
+   "resumen": "Un conector atascado en Nochebuena obligó al centro de control de Houston a buscar una nueva solución para la avería del sistema de refrigeración",
+   "url": "https://elpais.com/ciencia/2026-12-29/dos-astronautas-de-la-estacion-internacional-culminan-su-reparacion-de-emergencia-tras-tres-paseos-espaciales.html",
    "fuente": "El País",
    "tema": "Ciencia",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-29"
   },
   {
-   "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-   "resumen": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
-   "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "5 películas de Navidad poco convencionales para ver en el catálogo de Netflix ahora mismo",
-   "resumen": "Ver películas de Navidad en y de Netflix se ha convertido en uno de sus hábitos contemporáneos para celebrar las grandes fechas. Ya sea porque toda una nueva generación quiere encontrar…",
-   "url": "https://hipertextual.com/cine-television/5-peliculas-de-navidad-poco-convencionales-para-ver-en-el-catalogo-de-netflix-ahora-mismo/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-28"
-  },
-  {
-   "titulo": "Ricardo, electricista: “Hace diez o doce años instalábamos un enchufe por 30 euros y nos salía rentable. Ahora, no puedo cobrar menos de 50 euros…",
-   "resumen": "Instalar un enchufe en tu hogar puede parecer una tarea sencilla. Pero para el electricista Ricardo Abellán ha cambiado lo que cobra por este tipo de trabajos . Hace diez o doce años…",
-   "url": "https://www.genbeta.com/protagonista/ricardo-electricista-hace-diez-doce-anos-instalabamos-enchufe-30-euros-nos-salia-rentable-ahora-no-puedo-cobrar-50-euros-punto",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-27"
-  },
-  {
-   "titulo": "BookedOS quiere arreglar Android en pantallas de tinta electrónica: un sistema basado en Android 17 y sin Google",
-   "resumen": "Usar apps de Android pensadas para pantallas de móviles en un dispositivo de tinta electrónica implica ghosting , esas estelas del contenido anterior que permanecen en pantalla. Pues bien…",
-   "url": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
-   "fuente": "Xataka",
+   "titulo": "Tim Wu, jurista: “Los líderes tecnológicos se equivocaron al creer que ser amigos de Trump haría que el público les quisiera”",
+   "resumen": "El ex asesor de Joe Biden en materia antimonopolio publica ‘La era de la extracción’, en la que advierte de que el poder de las grandes plataformas tecnológicas se está extendiendo a la IA",
+   "url": "https://elpais.com/tecnologia/2026-12-28/tim-wu-jurista-los-lideres-tecnologicos-se-equivocaron-al-creer-que-ser-amigos-de-trump-haria-que-el-publico-les-quisiera.html",
+   "fuente": "El País",
    "tema": "Tecnología",
    "fecha": "2026-12-28"
   },
   {
-   "titulo": "Samsung hunde el precio de su smartwatch Galaxy Watch 8 para subir posiciones hasta final de año",
-   "resumen": "Con pantalla Super AMOLED de 1,5\", procesador Exynos W1000, GPS multibanda, IA avanzada y resistencia 5 ATM por sólo 179€.",
-   "url": "https://muyinteresante.okdiario.com/bazar/samsung-hunde-el-precio-de-su-smartwatch-galaxy-watch-8-para-subir-posiciones-hasta-final-de-ano.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
+   "titulo": "La Ley de Propiedad Horizontal lo aclara: los propietarios nacidos en 1956 o antes no pueden renunciar sin más a ser presidentes de la comunidad…",
+   "resumen": "Ser presidente de la comunidad de vecinos es una tarea que requiere tiempo, gestiones y roces constantes con los vecinos, por eso hay muchas ocasiones en las que estos no quieren serlo…",
+   "url": "https://www.genbeta.com/hogar/ley-propiedad-horizontal-aclara-propietarios-nacidos-1956-antes-no-pueden-renunciar-a-ser-presidentes-comunidad-articulo-13-2-les-deja-pedir-relevo",
+   "fuente": "Genbeta",
+   "tema": "Internet",
    "fecha": "2026-12-28"
-  },
-  {
-   "titulo": "Un día como hoy, en 1992",
-   "resumen": "en Kenia se celebran las primeras elecciones multipartidistas en 26 años, con afluencia masiva a las urnas.",
-   "url": "https://es.wikipedia.org/wiki/Kenia",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "¿Por qué hay pandas completamente blancos? El hallazgo de dos ejemplares plantea un misterio genético",
-   "resumen": "Científicos documentan por primera vez la llegada a la edad adulta de un macho de unos nueve años y la aparición de una cría, los dos sin la franja negra, avistados en una reserva natural…",
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-23"
   },
   {
    "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
@@ -74,173 +34,213 @@
    "fecha": "2026-12-26"
   },
   {
-   "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
-   "resumen": "Anthropic se ha visto envuelta en una nueva polémica tras revelarse que las apps de escritorio de Claude recopilaban datos de los ordenadores en los que estaba instalada. Un módulo oculto…",
-   "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-28"
-  },
-  {
-   "titulo": "Entró en vigor: el Gobierno cambia las normas, y a partir de ahora prohíbe a los conductores detener su vehículo en el centro del carril cuando se…",
-   "resumen": "Si hay algo peor que quedarse atascado en una retención es que tu vida dependa de poder atravesarlo, que es lo que puede pasar si vas a bordo de una ambulancia o si necesitas que esta…",
-   "url": "https://www.genbeta.com/actualidad/entro-vigor-gobierno-cambia-normas-a-partir-ahora-prohibe-a-conductores-detener-su-vehiculo-centro-carril-cuando-se-encuentren-atasco",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-28"
-  },
-  {
-   "titulo": "He probado un programa que mira la luz de casa para saber cuándo grabaste un vídeo. Con algunos clavó hasta la hora",
-   "resumen": "Por la naturaleza de la corriente eléctrica que pasa por nuestros cables, su frecuencia fluctúa de forma continua. Las fluctuaciones no son constantes, sino que varían dependiendo de la…",
-   "url": "https://www.xataka.com/aplicaciones/cada-vez-que-grabas-video-puedes-estar-dejando-pista-invisible-cuando-hiciste-esta-aplicacion-promete-averiguarlo",
+   "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+   "resumen": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas…",
+   "url": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   },
   {
-   "titulo": "Unas ollas medievales halladas en la provincia de Córdoba revelan las huellas de un centro alfarero desconocido de al-Ándalus",
-   "resumen": "El análisis de 352 piezas cerámicas medievales revela nuevas claves sobre el comercio, la producción artesanal y la vida cotidiana en al-Ándalus.",
-   "url": "https://muyinteresante.okdiario.com/historia/ceramica-medieval-cordoba-economia-rural-al-andalus.html",
-   "fuente": "Muy Interesante",
-   "tema": "Curiosidades",
-   "fecha": "2026-12-28"
-  },
-  {
-   "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
-   "resumen": "La académica australiana, un referente en el análisis del impacto social de esta tecnología, teme sus efectos “en la construcción del yo y del mundo social”",
-   "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-27"
-  },
-  {
-   "titulo": "Un día como hoy, en 1931",
-   "resumen": "en Nueva York, la bailarina española Antonia Mercé «La Argentinita» debuta con gran éxito.",
-   "url": "https://es.wikipedia.org/wiki/Nueva_York",
-   "fuente": "Wikipedia",
-   "tema": "Un día como hoy",
-   "fecha": ""
-  },
-  {
-   "titulo": "¿Deben las máquinas decidir qué investigamos?",
-   "resumen": "La inteligencia artificial ya es capaz de generar cientos de hipótesis en cuestión de días, pero a la comunidad científica no le faltan preguntas. ¿Quién dirá cuáles merecen nuestro…",
-   "url": "https://elpais.com/ciencia/2026-12-22/deben-las-maquinas-decidir-que-investigamos.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
-   "resumen": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
-   "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-23"
-  },
-  {
-   "titulo": "La insólita defensa del director de ‘Avengers: Doomsday’ ante las malas críticas: «Son películas para niños»",
-   "resumen": "Las reseñas negativas que ha recibido Avengers: Doomsday desde su estreno siguen generando ruido, aun cuando la película ha superado los 1.000 millones de dólares de recaudación en la…",
-   "url": "https://hipertextual.com/cine-television/avengers-doomsday-joe-russo-peliculas-para-ninos/",
-   "fuente": "Hipertextual",
-   "tema": "Ciencia y tecnología",
-   "fecha": "2026-12-23"
-  },
-  {
-   "titulo": "David Vázquez, mecánico: “En el 2027 puede que hagan pruebas en la ITV para detectar coches que tienen el filtro de partículas anulado”",
-   "resumen": "Por los problemas con el filtro de partículas, podemos llegar a ver al conductor en el taller varias veces. Esto genera preocupación , sobre todo para aquellos profesionales que dependen…",
-   "url": "https://www.genbeta.com/protagonista/david-vazquez-mecanico-2027-puede-que-hagan-pruebas-itv-para-detectar-coches-que-tienen-filtro-particulas-anulado",
-   "fuente": "Genbeta",
-   "tema": "Internet",
-   "fecha": "2026-12-27"
-  },
-  {
-   "titulo": "Japón necesita extranjeros, pero quiere que antes hagan sus deberes: 620 horas de estudio del idioma para instalarse",
-   "resumen": "Japón lleva años sumido en un invierno demográfico que está drenando su población , envejeciendo la sociedad y lastrando la natalidad , un cóctel explosivo que le obliga a mirar a la…",
-   "url": "https://www.xataka.com/magnet/plan-japon-extranjeros-que-se-mudan-alli-conozcan-pais-que-estudien-idioma-600-horas",
-   "fuente": "Xataka",
-   "tema": "Tecnología",
-   "fecha": "2026-12-28"
-  },
-  {
-   "titulo": "Elaboran mapas de gran precisión que revelan cómo se organiza el cerebro de cada niño",
-   "resumen": "¿Hasta qué punto se parecen los cerebros de dos niños de la misma edad? Para averiguarlo, los científicos deben distinguir una diferencia auténtica de un simple error de medición.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/mapas-cerebrales-organizacion-cerebro-ninos.html",
+   "titulo": "Arqueólogos descubren un gigantesco laberinto de canales medievales en el desierto de China",
+   "resumen": "Una extensa red de canales medievales y un fragmento de caña de hace más de 700 años apuntan a una antigua colonia agrícola militar mongola.",
+   "url": "https://muyinteresante.okdiario.com/historia/canales-medievales-desierto-china-colonia-mongola.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
    "fecha": "2026-12-29"
   },
   {
-   "titulo": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
-   "resumen": "También están experimentando problemas otras plataformas como Microsoft Store, EA, Roblox, Minecraft, Fortnite o GTA",
-   "url": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
-   "fuente": "El País",
-   "tema": "Tecnología",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "Un día como hoy, en 1609",
-   "resumen": "en el Paraguay se funda la ciudad de San Ignacio Guazú.",
-   "url": "https://es.wikipedia.org/wiki/San_Ignacio_Guaz%C3%BA",
+   "titulo": "Un día como hoy, en 1997",
+   "resumen": "en Argelia sucede el peor incidente de la historia de la insurgencia, las masacres de Wilaya de Relizane: 400 personas son asesinadas en cuatro aldeas.",
+   "url": "https://es.wikipedia.org/wiki/Argelia",
    "fuente": "Wikipedia",
    "tema": "Un día como hoy",
    "fecha": ""
   },
   {
-   "titulo": "Una mujer que protegía de las caries con sus besos inspira un dentífrico con bacterias muertas que promete hacer lo mismo",
-   "resumen": "El científico Álex Mira, de un laboratorio público de Valencia, está detrás del lanzamiento internacional de una pasta de dientes diseñada para mantener sana la boca con microbios…",
-   "url": "https://elpais.com/ciencia/2026-12-27/una-mujer-que-protegia-de-las-caries-con-sus-besos-inspira-un-dentifrico-con-bacterias-muertas-que-promete-hacer-lo-mismo.html",
-   "fuente": "El País",
-   "tema": "Ciencia",
-   "fecha": "2026-12-27"
-  },
-  {
-   "titulo": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
-   "resumen": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
-   "url": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
-   "fuente": "BBC Mundo",
-   "tema": "Mundo",
-   "fecha": "2026-12-27"
-  },
-  {
-   "titulo": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
-   "resumen": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control. Según el informe, los mecanismos de seguridad de la compañía no son…",
-   "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
+   "titulo": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
+   "resumen": "Google informó que fue víctima de un hackeo durante las fechas navideñas que derivó en el robo de código perteneciente a dos de sus más recientes modelos de IA: Gemini 4 Hydrogen y Carbon…",
+   "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
    "fuente": "Hipertextual",
    "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "¿Por qué hay pandas completamente blancos? El hallazgo de dos ejemplares plantea un misterio genético",
+   "resumen": "Científicos documentan por primera vez la llegada a la edad adulta de un macho de unos nueve años y la aparición de una cría, los dos sin la franja negra, avistados en una reserva natural…",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
    "fecha": "2026-12-23"
   },
   {
-   "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
-   "resumen": "Juan Castro afirma que está recibiendo solicitudes de trabajo que superan sus posibilidades como electricista. Según afirma, ha trabajado en este sector durante 25 años y considera que…",
-   "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+   "titulo": "¿Por qué la batería del móvil dura cada vez menos si los teléfonos son más inteligentes?",
+   "resumen": "Las pantallas cada vez más grandes, las funciones de IA y la conexión continua explican que no se haya conseguido aumentar la autonomía de nuestros ‘smartphones’",
+   "url": "https://elpais.com/tecnologia/2026-12-30/por-que-la-bateria-del-movil-dura-cada-vez-menos-si-los-telefonos-son-mas-inteligentes.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-30"
+  },
+  {
+   "titulo": "Paz Padilla, 57 años: \"La merluza con esta salsa francesa la preparo muchas veces para cenar. Es superfácil de hacer y lleva mantequilla, chalotas y…",
+   "resumen": "A la hora de preparar la cena, Paz Padilla tiene una receta a la que vuelve una y otra vez. La presentadora, actriz y humorista gaditana de 57 años lo ha contado en un vídeo publicado en…",
+   "url": "https://www.genbeta.com/hogar/paz-padilla-57-anos-merluza-esta-salsa-francesa-preparo-muchas-veces-para-cenar-superfacil-hacer-lleva-mantequilla-chalotas-vino-blanco",
    "fuente": "Genbeta",
    "tema": "Internet",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   },
   {
-   "titulo": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
-   "resumen": "Estados Unidos lleva años intentando taponar todas las rendijas por las que su tecnología llega a China. El pulso arrancó con los vetos a las GPU más potentes de Nvidia y escaló con el…",
-   "url": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+   "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+   "resumen": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
+   "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "Cicerón, sobre envejecer: \"Prefiero ser viejo menos tiempo que serlo antes de tiempo\"",
+   "resumen": "Hay quienes llegan a los 30 años con una actitud apática, cansados, mientras otros, en su tercera edad, siguen afrontando cada día con curiosidad y ganas de descubrir cosas nuevas. Una…",
+   "url": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
    "fuente": "Xataka",
    "tema": "Tecnología",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   },
   {
-   "titulo": "Un fascinante hallazgo en China reúne en menos de 10 metros cuadrados a tres dinosaurios carnívoros que pudieron vivir en grupo",
-   "resumen": "Los restos de tres dinosaurios carnívoros de distintas edades descubiertos en China aportan nuevas pistas sobre la vida social de los grandes depredadores del Jurásico.",
-   "url": "https://muyinteresante.okdiario.com/ciencia/descubrimiento-dinosaurios-carnivoros-jurasico-china-vida-grupo.html",
+   "titulo": "Samsung hunde el precio de su smartwatch Galaxy Watch 8 para subir posiciones hasta final de año",
+   "resumen": "Con pantalla Super AMOLED de 1,5\", procesador Exynos W1000, GPS multibanda, IA avanzada y resistencia 5 ATM por sólo 179€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/samsung-hunde-el-precio-de-su-smartwatch-galaxy-watch-8-para-subir-posiciones-hasta-final-de-ano.html",
    "fuente": "Muy Interesante",
    "tema": "Curiosidades",
    "fecha": "2026-12-28"
   },
   {
-   "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
-   "resumen": "El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York",
-   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+   "titulo": "Un día como hoy, en 1419",
+   "resumen": "en La Rochelle (Francia), las tropas del Reino de Castilla vencen a los ingleses.",
+   "url": "https://es.wikipedia.org/wiki/La_Rochelle",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "Las 5 cosas en las que ‘Avengers: Doomsday’ falla y que ponen en peligro a Marvel como franquicia",
+   "resumen": "Avengers: Doomsday es un éxito y nadie lo duda. Pero uno de los controvertidos. Aunque sigue rompiendo récords de taquilla con cada día que pasa, nadie parece muy satisfecho con la cinta…",
+   "url": "https://hipertextual.com/cine-television/las-5-cosas-en-las-que-avengers-doomsday-falla-y-que-ponen-en-peligro-a-marvel-como-franquicia/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-28"
+  },
+  {
+   "titulo": "Karen Miga, madre del genoma humano: “Habrá personas con peor atención sanitaria porque no tendrán acceso a su propia información genética”",
+   "resumen": "Un consorcio encabezado por la genetista acaba de lograr leer entero el libro de la vida, el ADN completo de una persona, iniciando una revolución en la medicina",
+   "url": "https://elpais.com/ciencia/2026-12-30/karen-miga-madre-del-genoma-humano-habra-personas-con-peor-atencion-sanitaria-porque-no-tendran-acceso-a-su-propia-informacion-genetica.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-30"
+  },
+  {
+   "titulo": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+   "resumen": "El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para…",
+   "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+   "fuente": "El País",
+   "tema": "Tecnología",
+   "fecha": "2026-12-25"
+  },
+  {
+   "titulo": "Juan José Ebenezer, mecánico: “Cuando enciendas el coche, espera entre 30 y 40 segundos mientras te pones el cinturón o haces otra cosa. Esos…",
+   "resumen": "Se suele pensar que, al arrancar el coche y salir lentamente del parking, se está haciendo lo correcto para proteger el motor durante esos primeros metros. Sin embargo, según el mecánico…",
+   "url": "https://www.genbeta.com/protagonista/juan-jose-ebenezer-mecanico-cuando-enciendas-coche-espera-30-40-segundos-te-pones-cinturon-haces-otra-cosa-esos-segundos-pueden-marcar-diferencia-que-motor-se-desgaste",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-27"
+  },
+  {
+   "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
+   "resumen": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la…",
+   "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-28"
+  },
+  {
+   "titulo": "Madrid ya sueña con una M-55 y ha dado el primer paso para construirse la Autopista Madrileña del Suroeste",
+   "resumen": "Ante la negativa del Gobierno a cerrar la M-50 o construir una M-60 en la Comunidad de Madrid, el Gobierno de la región ha decidido que tendrá que construir por sí misma la M-55. Al menos…",
+   "url": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "Google da el último sorpasso del año mediante la liquidación de su smartphone Pixel 11 Pro",
+   "resumen": "Con Tensor G6, pantalla OLED de 6,34\" a 120 Hz, triple cámara con zoom óptico 10x y batería de 4.850 mAh por sólo 764€.",
+   "url": "https://muyinteresante.okdiario.com/bazar/google-da-el-ultimo-sorpasso-del-ano-mediante-la-liquidacion-de-su-smartphone-pixel-11-pro.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "Un día como hoy, en 1983",
+   "resumen": "a 60 km de San Salvador (El Salvador), la guerrilla ocupa el principal cuartel del norte del país.",
+   "url": "https://es.wikipedia.org/wiki/San_Salvador",
+   "fuente": "Wikipedia",
+   "tema": "Un día como hoy",
+   "fecha": ""
+  },
+  {
+   "titulo": "‘Avengers: Secret Wars’ será algo «totalmente inesperado», promete su director",
+   "resumen": "ATENCIÓN: Este artículo incluye spoilers de Avengers: Doomsday y potenciales adelantos de Secret Wars. Continúa leyendo bajo tu propia discreción. Avengers: Doomsday ha recaudado más de…",
+   "url": "https://hipertextual.com/cine-television/avengers-secret-wars-sera-algo-totalmente-inesperado-joe-russo/",
+   "fuente": "Hipertextual",
+   "tema": "Ciencia y tecnología",
+   "fecha": "2026-12-28"
+  },
+  {
+   "titulo": "La NASA improvisa una reparación navideña de emergencia: los astronautas intentarán arreglar la avería desde el exterior de la Estación Espacial",
+   "resumen": "La caída del sistema de refrigeración obliga a poner en marcha un paseo espacial que normalmente se prepara con semanas de antelación",
+   "url": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
+   "fuente": "El País",
+   "tema": "Ciencia",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+   "resumen": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a…",
+   "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
    "fuente": "El País",
    "tema": "Tecnología",
    "fecha": "2026-12-24"
+  },
+  {
+   "titulo": "Joan Manuel Serrat, 82 años, sobre su refugio pesquero de casas blancas en el Mediterráneo: “Fue el lugar en el que se gestó buena parte de este…",
+   "resumen": "Muchas de sus canciones están relacionadas con el mar. Cuando Joan Manuel Serrat habla del origen de su disco “Mediterráneo”, lanzado en 1971 , recurre al nombre de un pueblo de Girona…",
+   "url": "https://www.genbeta.com/celebrities/joan-manuel-serrat-82-anos-su-refugio-pesquero-casas-blancas-mediterraneo-fue-lugar-que-se-gesto-buena-parte-este-disco",
+   "fuente": "Genbeta",
+   "tema": "Internet",
+   "fecha": "2026-12-28"
+  },
+  {
+   "titulo": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los…",
+   "resumen": "El primer libro de Winnie the Pooh de A.A. Milne se publicó hace un siglo y, desde entonces, generaciones de niños lo aman. Pero su inspiración, el propio hijo del autor, le dijo a la BBC…",
+   "url": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
+   "fuente": "BBC Mundo",
+   "tema": "Mundo",
+   "fecha": "2026-12-27"
+  },
+  {
+   "titulo": "La app de Digi gana dos funciones para el router: reinicio a distancia y optimización de los canales Wi-Fi",
+   "resumen": "Digi ha ampliado las posibilidades que abarca Mi DIGI , su app para gestionar la conexión y planes de sus clientes. Tal y como explican desde BandaAncha, ahora sus clientes podrán tanto…",
+   "url": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
+   "fuente": "Xataka",
+   "tema": "Tecnología",
+   "fecha": "2026-12-29"
+  },
+  {
+   "titulo": "Por qué muchas orugas lucen colores llamativos: la estrategia evolutiva del aposematismo",
+   "resumen": "Muchas orugas renuncian al camuflaje y lucen amarillos, negros o rojos muy visibles. Así funciona el aposematismo, cómo aprenden las aves a evitar esas señales y en qué se distinguen los…",
+   "url": "https://muyinteresante.okdiario.com/naturaleza/orugas-colores-llamativos-aposematismo-evolucion.html",
+   "fuente": "Muy Interesante",
+   "tema": "Curiosidades",
+   "fecha": "2026-12-29"
   }
  ],
- "generatedAt": "2026-12-29T07:35:19.892Z"
+ "generatedAt": "2026-12-30T07:24:00.711Z"
 }
