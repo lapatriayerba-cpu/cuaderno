@@ -1,99 +1,103 @@
 {
- "period": 20817,
+ "period": 20818,
  "items": [
   {
-   "titulo": "Pan de gambas",
-   "resumen": "Aprende a hacer pan de gambas casero, crujiente y sabroso, paso a paso, con trucos y consejos para que te quede perfecto.",
+   "titulo": "Tarta Guinness clásica con frosting de queso crema",
+   "resumen": "Cómo hacer la tarta Guinness de cerveza negra con chocolate y frosting de queso. Una deliciosa tarta con un sabor sorprendente, ¡hecha con cerveza!",
    "ingredientes": [
-    "200 g de gambas peladas crudas",
-    "150 g de fécula de tapioca (o almidón de yuca)",
-    "1 cucharadita de sal",
-    "5 g de sal",
-    "½ cucharadita de azúcar",
-    "1 cucharada de aceite de girasol",
-    "Aceite para freír"
+    "250 g de cerveza guinness",
+    "250 g de mantequilla en pomada",
+    "75 g de cacao puro en polvo sin azúcar",
+    "400 g de azúcar moreno",
+    "140 g de crema agria (o 140 g de nata para montar + 2 cucharadas de zumo de limón)",
+    "2 huevos",
+    "1 cucharada de extracto de vainilla",
+    "275 g de harina repostería (o 175 g de harina todo uso y 100 g de harina de maíz tipo maicena)",
+    "2 1/2 cucharaditas de bicarbonato de sodio",
+    "300 g de queso crema (tipo Philadelphia)",
+    "150 g azúcar glas",
+    "125 g nata"
    ],
-   "minutos": 390,
+   "minutos": 120,
+   "porciones": 8,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2018/05/tarta-guinness-de-cerveza-negra-receta.jpg",
+   "url": "https://www.pequerecetas.com/receta/tarta-guinness-de-chocolate/",
+   "fuente": "Pequerecetas"
+  },
+  {
+   "titulo": "20 recetas para la cena de Navidad, escoge tu menú ideal",
+   "resumen": "Os presentamos recetas navideñas fáciles de hacer, incluso que podemos preparar los días previos para evitar las prisas de última hora el 24 de Diciembre ¡Escoge el que más se adapte a ti…",
+   "ingredientes": [
+    "arroz",
+    "carne",
+    "pavo",
+    "marisco",
+    "pescado"
+   ],
+   "minutos": 40,
    "porciones": 4,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/pan-de-gambas-casero.jpg",
-   "url": "https://www.pequerecetas.com/receta/pan-de-gambas/",
-   "fuente": "Pequerecetas"
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2021/12/Menu-Nochebuena-barato.jpg",
+   "url": "https://www.abc.es/recetasderechupete/menu-para-nochebuena/44558/",
+   "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Crema pastelera en microondas",
-   "resumen": "Descubre cómo hacer crema pastelera en microondas en solo 5 minutos: una receta fácil, rápida y perfecta para rellenar postres y tartas.",
+   "titulo": "Rollitos vietnamitas con gambas (receta de Gỏi Cuốn)",
+   "resumen": "Aprende a preparar rollitos vietnamitas con gambas frescos y ligeros, con todos los trucos para que queden perfectos en casa.",
    "ingredientes": [
-    "500 ml de leche entera",
-    "4 yemas de huevo",
-    "100 g de azúcar",
-    "40 g de almidón de maíz (maicena)",
-    "1 cucharadita de esencia de vainilla",
-    "Piel de limón (opcional, pero le da un toque muy rico)"
+    "8–10 hojas de papel de arroz (puedes comprar aquí)",
+    "200 g de gambas cocidas y peladas",
+    "1 lechuga romana o similar",
+    "1 zanahoria",
+    "100 g de col lombarda",
+    "80 g de fideos de arroz finos (puedes comprar aquí)",
+    "Un puñado de hojas de menta fresca",
+    "Un puñado de hojas de cilantro fresco (opcional)",
+    "Pepino u otras verduras crujientes al gusto (opcional)"
    ],
-   "minutos": 10,
-   "porciones": 6,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/11/crema-pastelera-rapida.jpg",
-   "url": "https://www.pequerecetas.com/receta/crema-pastelera-en-microondas/",
+   "minutos": 37,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/12/rollitos-vietnamitas.jpg",
+   "url": "https://www.pequerecetas.com/receta/rollitos-vietnamitas-goi-cuon/",
    "fuente": "Pequerecetas"
   },
   {
-   "titulo": "Pastel frío de cangrejo y langostinos, tres capas de pan y salsa rosa",
-   "resumen": "Pastel frío de cangrejo y langostinos con pan de molde y salsa rosa. Déjalo hecho con tiempo y sírvelo en seis porciones.",
+   "titulo": "Huevo hilado casero, las hebras doradas de los aperitivos navideños",
+   "resumen": "Aprende a preparar huevo hilado casero con yemas, azúcar y agua, y consigue unas hebras finas para acompañar tus platos de fiesta.",
    "ingredientes": [
-    "220 g de langostinos cocidos y pelados (peso escurrido)",
-    "150 g de palitos de cangrejo (surimi)",
-    "2 huevos grandes",
-    "9 rebanadas de pan de molde sin corteza (unos 210 g)",
-    "150 g de salsa rosa"
+    "6 huevos medianos (utilizaremos las yemas)",
+    "600 g de azúcar blanco",
+    "250 ml de agua para el almíbar",
+    "Agua muy fría y cubitos de hielo para enfriar las hebras",
+    "Un poco más de agua caliente, solo si hace falta aligerar el almíbar"
    ],
    "minutos": 25,
    "porciones": 6,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/pastel-frio-de-cangrejo-y-langostinos-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/pastel-frio-de-cangrejo-y-langostinos-tres-capas-de-pan-y-salsa-rosa/183380/",
+   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/12/huevo-hilado-portada.png",
+   "url": "https://www.abc.es/recetasderechupete/huevo-hilado-casero-las-hebras-doradas-de-los-aperitivos-navidenos/183235/",
    "fuente": "Recetas de Rechupete"
   },
   {
-   "titulo": "Natilla colombiana navideña, el dulce de panela que se corta en porciones",
-   "resumen": "Prepara natilla colombiana navideña con leche, panela y canela. Firme para cortar y perfecta para acompañar buñuelos.",
+   "titulo": "Pizza Carbonara al horno o en freidora de aire",
+   "resumen": "Prepara una pizza carbonara casera al horno o en freidora de aire, con nata, bacon y mucho queso. Fácil y cremosa, ideal para una cena rápida.",
    "ingredientes": [
-    "1 litro de leche entera",
-    "150 g de fécula o almidón de maíz fino (maicena, no harina de maíz precocida)",
-    "250 g de panela rallada",
-    "25 g de mantequilla sin sal (20 g para la natilla y 5 g para el molde)",
-    "2 astillas o ramas pequeñas de canela",
-    "2 clavos de olor enteros",
-    "1 pizca de sal (aproximadamente 1 g)",
-    "2 g de canela molida para terminar"
+    "250 g de harina de trigo (aprox. 2 tazas)",
+    "150 ml de agua tibia (⅔ taza)",
+    "1 cucharadita de sal",
+    "10 g de levadura fresca o 3 g de levadura seca",
+    "1 cucharada de aceite de oliva virgen extra",
+    "200 ml de nata líquida para cocinar (¾ taza)",
+    "150 g de bacon en tiras (1 taza aprox.)",
+    "1 cebolla pequeña picada",
+    "150 g de queso mozzarella rallado (1 taza)",
+    "50 g de queso parmesano rallado (½ taza)",
+    "1 yema de huevo (opcional)",
+    "Sal y pimienta negra molida",
+    "Orégano seco al gusto"
    ],
-   "minutos": 35,
-   "porciones": 8,
-   "imagen": "https://www.recetasderechupete.com/wp-content/uploads/2026/11/natilla-colombiana-portada.png",
-   "url": "https://www.abc.es/recetasderechupete/natilla-colombiana-navidena-el-dulce-de-panela-que-se-corta-en-porciones/181315/",
-   "fuente": "Recetas de Rechupete"
-  },
-  {
-   "titulo": "Donuts para Halloween espeluznantes",
-   "resumen": "¿Buscas los mejores donuts para Halloween? Aprende la receta casera más esponjosa y las ideas más originales y fáciles para decorarlos. ¡Triunfa en tu fiesta!",
-   "ingredientes": [
-    "400 g de harina de fuerza",
-    "250 ml de leche",
-    "La piel de una naranja",
-    "½ cucharadita de sal",
-    "2 sobres de levadura de panadero (la seca, deshidratada)",
-    "1 huevo",
-    "50 g de mantequilla",
-    "50 g de azúcar",
-    "Aceite suave para freír los donuts",
-    "200 g de chocolate blanco de cobertura (para los colores naranja y morado)",
-    "100 g de chocolate negro o con leche de cobertura (para los oscuros)",
-    "colorante alimentario en gel de color naranja y morado (mejor si es liposoluble)",
-    "pepitas de chocolate",
-    "sprinkles o bolitas de azúcar para decorar"
-   ],
-   "minutos": null,
-   "porciones": null,
-   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/halloween-donut.jpg",
-   "url": "https://www.pequerecetas.com/receta/donuts-para-halloween/",
+   "minutos": 60,
+   "porciones": 4,
+   "imagen": "https://www.pequerecetas.com/wp-content/uploads/2025/10/como-hacer-pizza-carbonara-facil.jpg",
+   "url": "https://www.pequerecetas.com/receta/pizza-carbonara/",
    "fuente": "Pequerecetas"
   }
  ],
@@ -187,7 +191,12 @@
   "https://www.pequerecetas.com/receta/crema-pastelera-en-microondas/",
   "https://www.abc.es/recetasderechupete/pastel-frio-de-cangrejo-y-langostinos-tres-capas-de-pan-y-salsa-rosa/183380/",
   "https://www.abc.es/recetasderechupete/natilla-colombiana-navidena-el-dulce-de-panela-que-se-corta-en-porciones/181315/",
-  "https://www.pequerecetas.com/receta/donuts-para-halloween/"
+  "https://www.pequerecetas.com/receta/donuts-para-halloween/",
+  "https://www.pequerecetas.com/receta/tarta-guinness-de-chocolate/",
+  "https://www.abc.es/recetasderechupete/menu-para-nochebuena/44558/",
+  "https://www.pequerecetas.com/receta/rollitos-vietnamitas-goi-cuon/",
+  "https://www.abc.es/recetasderechupete/huevo-hilado-casero-las-hebras-doradas-de-los-aperitivos-navidenos/183235/",
+  "https://www.pequerecetas.com/receta/pizza-carbonara/"
  ],
- "generatedAt": "2026-12-30T07:24:00.711Z"
+ "generatedAt": "2026-12-31T07:27:21.563Z"
 }
